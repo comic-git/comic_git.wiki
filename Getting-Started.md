@@ -14,7 +14,7 @@ To use the GitComic setup, visit the repository at [https://github.com/ryanvilbr
 
 Click **Use This Template**. This clones the repository and adds it to your account so that you can use it to create your own webcomic.
 
-![Use This Template](https://cdn.discordapp.com/attachments/659189045070528524/659189156454334478/gitcomic02.jpg)
+![Use This Template](https://cdn.discordapp.com/attachments/659189045070528524/659204061161324544/gitcomic02.jpg)
 
 After clicking **Use This Template**, GitHub asks you to name your personal repository. You can select any name you desire; it may be easiest to use the name of your comic.
 
