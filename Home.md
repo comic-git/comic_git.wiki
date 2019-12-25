@@ -4,6 +4,6 @@ This page will describe how to begin using comic_git even if you have never used
 
 * [Getting Started](Getting-Started)
 * Uploading Comic Pages
-* [Creating Archives]()
+* [Creating Archives](Creating-Archives)
 * Editing CSS
-* [FAQ]()
+* [FAQ](FAQ)
