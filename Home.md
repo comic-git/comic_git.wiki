@@ -6,3 +6,4 @@ This page will describe how to begin using comic_git even if you have never used
 * Uploading Comic Pages
 * Creating Archives
 * Editing CSS
+* [FAQ](https://github.com/ryanvilbrandt/comic_git/wiki/FAQ)
