@@ -4,7 +4,7 @@ In order to use GitComics, you need a GitHub account as well as GitHub Desktop.
 
 Go to [https://github.com](https://github.com). If this is your first time visiting GitHub, it presents you with a sign-up sheet. You can either sign up through the front page or click **Sign Up** to proceed to the main sign-up page.
 
-![GitHub Main Page](https://github.com/ryanvilbrandt/wiki_docs/raw/master/comic_git/gitcomic01.jpeg)
+![GitHub Main Page](raw/docs/docs/img/gitcomic01.jpeg)
 
 Follow the sign-up procedure as provided by GitHub.
 
