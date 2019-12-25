@@ -16,7 +16,7 @@ Click **Use This Template**. This clones the repository and adds it to your acco
 
 ![Use This Template](https://cdn.discordapp.com/attachments/659189045070528524/659204061161324544/gitcomic02.jpg)
 
-After clicking **Use This Template**, GitHub asks you to name your personal repository. You can select any name you desire; it may be easiest to use the name of your comic.
+After clicking **Use This Template**, GitHub asks you to name your new repository. You can select any name you desire; it may be easiest to use the name of your comic. Note that this is the name that will show up in the URL of your website later. (e.g. http://your_name.github.io/comic_name/)
 
 You may add a description if desired, but it is not required.
 
@@ -50,7 +50,7 @@ When sign-in is successful, you are asked to confirm the configure options. Chan
 
 ![Finish GHD](https://cdn.discordapp.com/attachments/659189045070528524/659190903386275841/gitcomic08.jpg)
 
-Once configured, GitHub Desktop asks you whether you would like to asks you to select a repository to clone and begin using. You should see your comic repository on the right side. Click the repository, then click **Clone** in the bottom right.
+Once configured, GitHub Desktop asks you to select a repository to clone and begin using. You should see your comic repository on the right side. Click the repository, then click **Clone** in the bottom right.
 
 ![Select repo to clone](https://cdn.discordapp.com/attachments/659189045070528524/659200367762079754/gitcomic10.jpg)
 
