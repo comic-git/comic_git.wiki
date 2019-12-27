@@ -1,0 +1,101 @@
+When uploading comic pages or making changes to your website in comic_git, you only need to worry about the files in one directory of your repository: the `your_content` directory.
+
+![](main_dir_highlighted.png)
+
+In this directory, you will see a few files and folders.
+
+![](your_content.png)
+
+Open the `comics` directory. When you created your own comic_git repository in [Getting Started](Getting-Started), you created a copy of the original repository. This includes some example comic pages to help you get started.
+
+![](comics_dir.png)
+
+# Creating a New Comic Folder
+
+The easiest way to upload a new comic page is to first make a copy of an existing directory in `your_content/comics`. After you've done that, you can delete the remaining example directories.
+
+![](new_dir.png)
+
+<details><summary>**Important Note About Comic Folder Names**</summary>
+<p>
+> In a later step, you will use a batch script to create a directory list of all your comic pages. On Windows, batch scripts are not very smart about how files are sorted, so if you have files named "1" through "10", Windows will sort them like "1, 10, 2, 3...". To make sure your folders stay in the correct order, it's recommended that you number them with leading zeroes, like 001, 002, 003.
+> 
+> Note that you do not have to only use numbers. You can choose any name for your folders you like that Windows will accept, just be aware of how Windows will sort your folders. It can be useful to start your folder names with numbers with leading zeroes and a more readable name after it. For example, "001 - My First Page", "002 - Meet the Villain".
+</p>
+</details>
+
+Open the new directory you've created, and you should see a few files: `info.json`, `post.html`, and an image file.
+
+![](comic_files.png)
+
+# Copy Your Comic File
+
+First thing's first, delete the existing image file and copy whatever image file you want to use for your comic in its place. Unlike your comic folder name, the name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
+
+![](new_comic_file.png)
+
+# Edit the Comic Data
+
+## Comic Data
+
+Open the `info.json` file in a text editor like Notepad. **Careful:** Double-clicking will likely try to open the file in a web browser or something else.
+
+The file will look something like this:
+
+```
+{
+  "title": "Page 197",
+  "post_date": "November 27, 2019",
+  "filename": "Page_197.png",
+  "alt_text": "Tamberlane, can you sign \"ongoing trauma\"?",
+  "tags": ["Chapter 4 (section 1)", "Avery", "Belfry", "Cur", "Piper", "Tamberlane"]
+}
+```
+
+Edit the values in this file to match the comic you are uploading, making sure to put every value in quotation marks. Note that if you want to put double-quotes in any of the values themselves, you will need to escape the quote like this: `\"`
+
+* Set `title` to be the title of this particular comic page, as it will show up on your website page itself.
+* Set `post_date` to be the date and/or time your comic is posted. This can be any format you like, but it's recommended that you use a similar datetime format across your whole website. **Note:** comic_git will **NOT** delay posting comics for you. This date is purely for display on the website. You are responsible for posting comic pages only when they're ready for the public to view them.
+* Set `filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
+* Set `alt_text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, just leave this value as `""`
+* Set `tags` to be a list of all the tags on your comic, like in the example above. These tags can be any values you want. It's recommended to give each page a chapter tag, as this will be used by the `archive.html` page later. Character names in tags is also recommended.
+
+When you're done, save and close `info.json`.
+
+## Text Post
+
+Open `post.html` in a text editor like Notepad. **Careful:** Double-clicking will likely try to open the file in a web browser or something else.
+
+The file will look something like this:
+
+```
+<p>WHOOPS! Caught red-pawed! ...and poor Tamberlane is having a heck of a time today, isn’t she? 🙁</p>
+
+<p>Thanks again to Chaon for letting me use Cur in his Patreon cameo!</p>
+```
+
+This is the file where you put any text that accompanies your comic upload, like a few snarky comments, or perhaps a news post update. Note that this is an HTML file, so it supports any HTML tags, CSS, or Javascript you may want to add.
+
+If you're adding a single sentence, you don't need to include any HTML tags. However, multiple paragraphs won't register unless you put each paragraph in its own set of `<p> ... </p>` tags.
+
+You can even embed images in this page, like so:
+
+```
+<p>Sorry, guys, I'm sick so no comic today. Please enjoy a sad panda instead.</p>
+
+<p><img src="./your_content/image/sad_panda.png"></p>
+```
+
+# Refresh the Directory List
+
+Once you have all the info for your new comic page updated, the last step is to update the directory list. Do this by going to the `your_content` folder and finding the `rebuild_directory_list.bat` file.
+
+![](rebuild_directory_list.png)
+
+This is a batch script. Running this will update the `directory_list.txt` file to be a list of all the folders in your `comics` folder, sorted by name. To run this batch script, just double-click it. You should see a black Command Prompt window pop up for half a second, then go away. Once that's done, open the `directory_list.txt` file to verify it matches the folders in your `comics` folder.
+
+![](directory_list.png)
+
+# Upload your Comic to Github
+
+The last step is to upload your comic to Github! Make sure to give this update a descriptive commit message, and then push the changes up to Github. You can find instructions on how to do this on the [Getting Started](Getting-Started) page.
