@@ -66,22 +66,4 @@ From here, click **Show in Explorer**. This opens the root folder on your deskto
 
 ![Explorer](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic12-repo-dir.jpeg)
 
-Once you add your files and make your changes to existing files (covered in XXXXX), GitHub Desktop displays which files have been added, changed, or deleted on the left side.
-
-![Changes made](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic13-changes.jpeg)
-
-You can choose to discard any changes you didn't intend by right-clicking the change and clicking **Discard changes...**
-
-When you have finished adding/changing/deleting the files you want to update, type the name of the update in the lower left. As this will be for a regular comic, you may wish to title the update something like "Dec 24 19 Page" or something similar. The name of the update is not used in any code, but will aid you in keeping your comic organized.
-
-Once titled, you may add a description if you like (but is not required).
-
-When you are satisfied, click **Commit to master**. This packages the entire update as a "commit".
-
-![Commit to master](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic14-commit.jpeg)
-
-Click **Push origin**. This is the action that actually sends your files and changes to GitHub. Your files will be automatically updated and incorporated into the website!
-
-![Push origin](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic15-push.jpeg)
-
-Congratulations! You now know how to use GitHub and GitHub Desktop to easily update your webcomic!
+That's it! You're all set up. Follow the instructions in [Uploading Comic Pages](https://github.com/ryanvilbrandt/comic_git/wiki/Uploading-Comic-Pages) to learn how to add pages, metadata, and text to your comic.
