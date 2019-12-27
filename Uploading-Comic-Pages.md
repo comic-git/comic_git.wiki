@@ -10,7 +10,7 @@ Open the `comics` directory. When you created your own comic_git repository in [
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/comics_dir.png)
 
-# Creating a New Comic Folder
+# Create a New Comic Folder
 
 The easiest way to upload a new comic page is to first make a copy of an existing directory in `your_content/comics`. After you've done that, you can delete the remaining example directories.
 
