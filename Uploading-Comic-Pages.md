@@ -32,7 +32,7 @@ Open the new directory you've created, and you should see a few files: `info.jso
 
 # Copy Your Comic File
 
-First thing's first, delete the existing image file and copy whatever image file you want to use for your comic in its place. Unlike your comic folder name, the name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
+First things first, delete the existing image file and copy whatever image file you want to use for your comic in its place. Unlike your comic folder name, the name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/new_comic_file.png)
 
