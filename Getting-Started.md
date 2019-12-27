@@ -30,9 +30,9 @@ GitHub takes a moment to generate the new repository, then displays it. You now 
 
 ![Repo created](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic04-create-new-repository.jpeg)
 
-# Uploading your Files
+# Downloading your Files
 
-How are you supposed to get your files into GitHub? The simplest method is to use GitHub Desktop.
+Now that you have your own GitHub repository, how are you supposed to get to your files? The simplest method is to use GitHub Desktop.
 
 Go to [GitHub Desktop](https://desktop.github.com/). Click the **Download** link to download the app.
 
