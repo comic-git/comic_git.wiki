@@ -9,7 +9,7 @@
 * [Customizing Your Website](Customizing-Your-Website)
   * [Name Your Website](Customizing-Your-Website#name-your-website)
   * [Create a Banner Image](Customizing-Your-Website#create-a-banner-image)
-* [Advanced Tips]
+* [Advanced Tips](Advanced-Tips)
 
 ***
 
