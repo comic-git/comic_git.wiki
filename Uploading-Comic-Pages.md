@@ -16,14 +16,14 @@ The easiest way to upload a new comic page is to first make a copy of an existin
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/new_dir.png)
 
+<div style="background-color: lightgray; border: 3px dotted lightslategray">
 <details>
 <summary><strong>Important Note About Comic Folder Names<strong></summary>
-<div style="background-color: lightgray; border: 3px dotted lightslategray">
 <p>In a later step, you will use a batch script to create a directory list of all your comic pages. On Windows, batch scripts are not very smart about how files are sorted, so if you have files named "1" through "10", Windows will sort them like "1, 10, 2, 3...". To make sure your folders stay in the correct order, it's recommended that you number them with leading zeroes, like 001, 002, 003.</p>
 
 <p>Note that you do not have to only use numbers. You can choose any name for your folders you like that Windows will accept, just be aware of how Windows will sort your folders. It can be useful to start your folder names with numbers with leading zeroes and a more readable name after it. For example, "001 - My First Page", "002 - Meet the Villain".</p>
-</div>
 </details>
+</div>
 
 Open the new directory you've created, and you should see a few files: `info.json`, `post.html`, and an image file.
 
