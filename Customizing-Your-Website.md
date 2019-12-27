@@ -1,4 +1,4 @@
-# Name Your Webpage
+# Name Your Website
 
 If you've been going through these help files in order, you may have noticed that while you have a working website with a comic page of your very own, it still has the wrong title. You can give it the proper title by opening up `your_content/comic_info.json` in a text editor. It will look something like below:
 
