@@ -84,7 +84,7 @@ You can even embed images in this page, like so:
 ```
 <p>Sorry, guys, I'm sick so no comic today. Please enjoy a sad panda instead.</p>
 
-<p><img src="./your_content/image/sad_panda.png"></p>
+<p><img src="your_content/images/sad_panda.png"></p>
 ```
 
 # Refresh the Directory List
