@@ -8,7 +8,7 @@ Fortunately, there are many ways to do this. One of the easiest ways is to insta
 
 Once it's installed, click the `Launch App` button, and a dialog window should come up.
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/web_server_dialog.png)
+![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/web_server_dialog.png width="200px")
 
 Take note of the "CHOOSE FOLDER" button, the switch underneath it, and the hyperlink under "Web Server URL(s)". You do not need to worry about any of the other settings.
 
