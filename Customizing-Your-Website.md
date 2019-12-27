@@ -35,13 +35,12 @@ Open `/yourcontent/archive_sections.txt`. Delete the sample text so you have a b
 
 Next, simply write the different sections you're breaking your comic into. For example:
 
-> Chapter 1
-
-> Chapter 2
-
-> Chapter 3
-
-> Chapter 4
+```
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+```
 
 Save and close the file when you've added your sections.
 
