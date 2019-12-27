@@ -9,7 +9,7 @@ If you've been going through these help files in order, you may have noticed tha
 }
 ```
 
-Update the name to the comic name you want to use. This will show up in the title bar of all your web pages from now on. For example, when browsing through your comic pages, the title bar will say "<name of comic page> - <name of comic>".
+Update `name` to the comic name you want to use. This will show up in the title bar of all your web pages from now on. For example, when browsing through your comic pages, the title bar will say "<name of comic page> - <name of comic>".
 
 # Create a Banner Image
 
