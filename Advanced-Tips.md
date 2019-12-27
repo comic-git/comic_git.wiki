@@ -2,7 +2,7 @@
 
 Making a change to your website, committing the changes, uploading the changes, and waiting for them to show up on github.io can be a long and tedious process, especially when you're making changes that require a lot of tweaking. A better way to develop your website would be if you could see the changes immediately after you make them in your own web browser without having to upload them first.
 
-Unfortunately, modern web browsers have mechanisms in place to prevent what's called [Cross-site Scripting attacks](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)), so you can't just double-click on your index.html file for example and have it work in your web browser. You will need to serve your website in a web browser running on your local machine.
+Unfortunately, modern web browsers have mechanisms in place to prevent what's called [Cross-site Scripting attacks](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)), so you can't just double-click on your index.html file for example and have it work in your web browser. You will need to run an HTTP server on your local machine to serve your website for it to work properly.
 
 Fortunately, there are many ways to do this. One of the easiest ways is to install the [Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb/related?hl=en) extension.
 
