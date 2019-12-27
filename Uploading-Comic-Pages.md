@@ -100,4 +100,24 @@ This is a batch script. Running this will update the `directory_list.txt` file t
 
 # Upload your Comic to Github
 
-The last step is to upload your comic to Github! Make sure to give this update a descriptive commit message, and then push the changes up to Github. You can find instructions on how to do this on the [Getting Started](Getting-Started) page.
+The last step is to upload your comic to Github! Remember that we set up your account in GitHub and GitHub Desktop on the [Getting Started page](https://github.com/ryanvilbrandt/comic_git/wiki/Getting-Started). Open GitHub Desktop.
+
+You should notice that the main screen looks a little different now that you've added your comic pages and accompanying text. The left column on GitHub Desktop displays which files have been added, changed, or deleted on the left side.
+
+![Changes made](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic13-changes.jpeg)
+
+You can choose to discard any changes you didn't intend by right-clicking the change and clicking **Discard changes...**
+
+Type the name of the update in the lower left. As this will be for a regular comic, you may wish to title the update something like "Dec 24 19 Page" or something similar. The name of the update is not used in any code, but will aid you in keeping your comic organized.
+
+Once titled, you may add a description if you like (but is not required).
+
+When you are satisfied, click **Commit to master**. This packages the entire update as a "commit".
+
+![Commit to master](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic14-commit.jpeg)
+
+Click **Push origin**. This is the action that actually sends your files and changes to GitHub.
+
+![Push origin](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic15-push.jpeg)
+
+Once this is complete, your website should now be updated! Go to **https://[your-username].github.io/[your-comic]/** to view the new pages. If you see something that needs tweaking, just follow these same steps to push a new commit to GitHub.
