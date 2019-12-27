@@ -30,7 +30,7 @@ Open the new directory you've created, and you should see a few files: `info.jso
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/comic_files.png)
 
-# Copy Your Comic File
+# Copy your Comic File
 
 First things first, delete the existing image file and copy whatever image file you want to use for your comic in its place. Unlike your comic folder name, the name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
 
@@ -88,7 +88,7 @@ You can even embed images in this page, like so:
 <p><img src="your_content/images/sad_panda.png"></p>
 ```
 
-# Refresh the Directory List
+# Rebuild the Directory List
 
 Once you have all the info for your new comic page updated, the last step is to update the directory list. Do this by going to the `your_content` folder and finding the `rebuild_directory_list.bat` file.
 
@@ -98,9 +98,9 @@ This is a batch script. Running this will update the `directory_list.txt` file t
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/directory_list.png)
 
-# Upload your Comic to Github
+# Upload your Comic to GitHub
 
-The last step is to upload your comic to Github! Remember that we set up your account in GitHub and GitHub Desktop on the [Getting Started page](https://github.com/ryanvilbrandt/comic_git/wiki/Getting-Started). Open GitHub Desktop.
+The last step is to upload your comic to GitHub! Remember that we set up your account in GitHub and GitHub Desktop on the [Getting Started page](https://github.com/ryanvilbrandt/comic_git/wiki/Getting-Started). Open GitHub Desktop.
 
 You should notice that the main screen looks a little different now that you've added your comic pages and accompanying text. The left column on GitHub Desktop displays which files have been added, changed, or deleted on the left side.
 
