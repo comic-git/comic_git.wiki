@@ -10,6 +10,7 @@
   * [Name Your Website](Customizing-Your-Website#name-your-website)
   * [Create a Banner Image](Customizing-Your-Website#create-a-banner-image)
 * [Advanced Tips](Advanced-Tips)
+  * [Testing your Website on your own PC](Advanced-Tips#testing-your-website-on-your-own-pc)
 
 ***
 
