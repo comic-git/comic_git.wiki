@@ -23,13 +23,13 @@ Good news! The archive page is created automatically! Just click the "Archive" l
 
 *How* your archives are displayed takes a little bit of setup. Decide how you want your archives to be categorized, then see below for the instructions on how to do so.
 
-## I want one big list of all my pages.
+### I want one big list of all my pages.
 
 Easy! Just delete `/yourcontent/archive_sections.txt`.
 
 If you think you might want sections later, you can instead open `/yourcontent/archive_sections.txt` and delete the text inside so it's a blank file. This way the file is still there when you want to add sections as shown below.
 
-## I want to categorize by sections / chapters / books / etc.
+### I want to categorize by sections / chapters / books / etc.
 
 Open `/yourcontent/archive_sections.txt`. Delete the sample text so you have a blank file.
 
@@ -58,7 +58,7 @@ Next, the `info.json` file for each of your comic pages must include the section
 
 Do this for each page. Once complete, the archives page will automatically create the sections containing the pages you specified.
 
-## Caveats / TLDR
+### Caveats / TLDR
 
 You must add the section to both `/yourcontent/archive_sections.txt` and as a tag in each `info.json` for the archives to display correctly.
 
