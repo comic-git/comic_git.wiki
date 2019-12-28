@@ -10,7 +10,6 @@
   * [Edit the Comic Data](Uploading-Comic-Pages#edit-the-comic-data)
   * [Rebuild the Directory List](Uploading-Comic-Pages#rebuild-the-directory-list)
   * [Upload your Comic to Github](Uploading-Comic-Pages#upload-your-comic-to-github)
-* [Creating Archives](Creating-Archives)
 * [Customizing Your Website](Customizing-Your-Website)
   * [Name Your Website](Customizing-Your-Website#name-your-website)
   * [Create a Banner Image](Customizing-Your-Website#create-a-banner-image)
