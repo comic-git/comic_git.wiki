@@ -2,7 +2,7 @@ Frequently Asked Questions, and a place where I put random info I learn while I'
 
 # I pushed my comic update to GitHub, but it's not showing up on my GitHub Page.
 
-GitHub Pages takes a few minutes to load your changes once you've pushed them. You can check if your changes have been deployed by clicking the "1 Environment" link at the top of your GitHub page, or going to https://github.com/&lt;username&gt;/&lt;reponame&gt;/deployments
+GitHub Pages takes a few minutes to load your changes once you've pushed them. You can check if your changes have been deployed by clicking the "1 Environment" link at the top of your GitHub page, or going to https://github.com/[username]/[reponame]/deployments
 
 ![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/troubleshooting/github_pages_deployments.png)
 
