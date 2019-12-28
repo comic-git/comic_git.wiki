@@ -19,4 +19,4 @@
 
 ***
 
-* [FAQ](FAQ)
+* [Troubleshooting](Troubleshooting)
