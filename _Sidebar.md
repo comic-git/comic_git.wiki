@@ -1,9 +1,5 @@
 **Quick Nav**
 
-* [Home](Home)
-
-***
-
 * [Getting Started](Getting-Started)
   * [Signing Up For Github](Getting-Started#signing-up-for-github)
   * [Accessing the Repository](Getting-Started#accessing-the-repository)
@@ -27,3 +23,4 @@
 ***
 
 * [Troubleshooting](Troubleshooting)
+* [Home](Home)
