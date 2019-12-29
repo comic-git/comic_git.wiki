@@ -14,12 +14,12 @@ You will also learn through these instructions how to use GitHub and set up GitH
 
 The setup for creating your web comic (aside from creating the comic pages) can be summarized in six steps:
 
-# Click the "Use this template" button at the top of https://github.com/ryanvilbrandt/comic_git
-# Name your repo, and enable GitHub Pages in settings
-# Update `your_content/comic_info.json`
-# Add folders in `your_content/comics` for each comic page you want to upload.
-# Run the batch script at `your_content/rebuild_directory_list.bat`
-# Commit your changes and push to GitHub.
+1. Click the "Use this template" button at the top of https://github.com/ryanvilbrandt/comic_git
+2. Name your repo, and enable GitHub Pages in settings
+3. Update `your_content/comic_info.json`
+4. Add folders in `your_content/comics` for each comic page you want to upload.
+5. Run the batch script at `your_content/rebuild_directory_list.bat`
+6. Commit your changes and push to GitHub.
 
 To get started, you will begin with creating your GitHub repository in [Getting Started](Getting-Started). [Uploading Comic Pages](Uploading-Comic-Pages) will instruct you on how to upload your comic pages. [Customizing Your Website](Customizing-Your-Website) will help you set your website name, create a banner image, and change the colors and layout of your website. [Advanced Tips](Advanced-Tips) provides guidance on setting up extra features for your web comic that require a little more technical work, like creating an RSS feed.
 
