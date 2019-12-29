@@ -1,3 +1,5 @@
+# Welcome to comic_git!
+
 comic_git is a simple website written in HTML, CSS, and vanilla JavaScript that's designed to allow people with NO coding expertise to quickly and easily create a web comic of their own, host it for FREE, and maintain it with minimal work.
 
 # Requirements
