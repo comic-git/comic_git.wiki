@@ -1,3 +1,5 @@
+The tips and instructions given below require more than the basic level of technical knowledge the rest of this projects requires. You will need to be comfortable using unfamiliar programs, editing HTML files, or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
+
 # Testing your Website on your own PC
 
 Making a change to your website, committing the changes, uploading the changes, and waiting for them to show up on github.io can be a long and tedious process, especially when you're making changes that require a lot of tweaking. A better way to develop your website would be if you could see the changes immediately after you make them in your own web browser without having to upload them first.
