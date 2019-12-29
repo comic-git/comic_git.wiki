@@ -65,3 +65,17 @@ You must add the section to both `/yourcontent/archive_sections.txt` and as a ta
 If you add a section but **don't** add the corresponding tag to your pages, you will have an empty section listed on your archives page.
 
 If you add the tag to your pages but **don't** add the section, the pages will not be displayed on the archives page.
+
+# Editing the Colors and Layout of your Website
+
+I did my best at making the default color scheme of comic_git as appealing to as many people as possible, but you will most likely want to change the color scheme to suit your own tastes and better reflect the art of comic you're creating.
+
+To change the colors of your website, you will want to edit the file `your_content/colors_and_layout/your_stylesheet.css`. This is a CSS file, and it is where things text color, background color, font type, font style, and general layout of a website is defined. 
+
+I've put the most basic and (hopefully) easy to understand settings in this file, and described what each does with a comment. Feel free to change these values to your heart's content, as it will be very hard to break your website by changing this file. Worst case, deleting this file will cause your browser to use the default colors for everything, which won't look horrible.
+
+If you wish to change more complex things like the spacing between different elements in your website, you can look at `/dont_touch_this/css/style.css`. This contains all the style definitions that are less clear-cut or changing them and making them look good takes a lot of trial and error.
+
+If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the index.html file directly. On the upside, the index.html file is very simple, and contains simple <divs> that act as placeholders for all the data that gets loaded into the page when it loads, so moving these elements around is easy and worth trying out.
+
+If you wish to change the layout to be anything other than top-to-bottom oriented, I recommend looking into HTML tables and <span> tags.
