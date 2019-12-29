@@ -18,6 +18,7 @@
   * [Name Your Website](Customizing-Your-Website#name-your-website)
   * [Create a Banner Image](Customizing-Your-Website#create-a-banner-image)
   * [Customizing Archives](Customizing-Your-Website#customizing-archives)
+  * [Editing the Colors and Layout of your Website](Customizing-Your-Website#editing-the-colors-and-layout-of-your-website)
 * [Advanced Tips](Advanced-Tips)
   * [Testing your Website on your own PC](Advanced-Tips#testing-your-website-on-your-own-pc)
   * [Adding Social Media previews](Advanced-Tips#adding-social-media-previews)
