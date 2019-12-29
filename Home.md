@@ -14,7 +14,7 @@ You will also learn through these instructions how to use GitHub and set up GitH
 
 # Quickstart
 
-The setup for creating your web comic (aside from creating the comic pages) can be summarized in six steps:
+The setup for creating your web comic (aside from creating the art for the comic itself) can be summarized in six steps:
 
 1. Click the "Use this template" button at the top of https://github.com/ryanvilbrandt/comic_git
 2. Name your repo, and enable GitHub Pages in settings
