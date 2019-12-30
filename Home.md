@@ -23,7 +23,7 @@ The setup for creating your web comic (aside from creating the art for the comic
 5. Run the batch script at `your_content/rebuild_directory_list.bat`
 6. Commit your changes and push to GitHub.
 
-To get started, [Getting Started](Getting-Started) will begin with showing you how to create your GitHub repository. [Uploading Comic Pages](Uploading-Comic-Pages) will instruct you on how to upload your comic pages. [Customizing Your Website](Customizing-Your-Website) will help you set your website name, create a banner image, and change the colors and layout of your website. [Advanced Tips](Advanced-Tips) provides guidance on setting up extra features for your web comic that require a little more technical work, like creating an RSS feed.
+To get started, [Getting Started](Getting-Started) will begin with showing you how to create your GitHub repository. [Uploading Comic Pages](Uploading-Comic-Pages) will instruct you on how to upload your comic pages. [Customizing Your Website](Customizing-Your-Website) will help you set your website name, create a banner image, change the colors and layout of your website, and more. [Advanced Tips](Advanced-Tips) provides guidance on setting up extra features for your web comic that require a little more technical work, like creating an RSS feed.
 
 You can navigate this wiki via the sidebar on the right to access all the instructions available.
 
