@@ -1,4 +1,10 @@
-In order to use GitComics, you need a GitHub account as well as GitHub Desktop.
+In this section, you will learn how to:
+
+* Sign up for a GitHub account
+* Create your own repository to store your comic
+* Enable GitHub Pages for your new repository
+* Download GitHub Desktop
+* Download your newly made repository to your home PC
 
 # Signing up for GitHub
 
@@ -22,11 +28,13 @@ Click **Use This Template**. This clones the repository and adds it to your acco
 
 ![Use This Template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic02-use-this-template.jpeg)
 
-After clicking **Use This Template**, GitHub asks you to name your new repository. You can select any name you desire; it may be easiest to use the name of your comic. Note that this is the name that will show up in the URL of your website later. (e.g. http://your_name.github.io/comic_name/)
+After clicking **Use This Template**, GitHub asks you to name your new repository. You can select any name you desire; it may be easiest to use the name of your comic. Note that this is the name that will show up in the URL of your website later. (In the example in the picture below, the GitHub Pages URL would be http://jacobwg.github.io/sample-comic/)
 
 You may add a description if desired, but it is not required.
 
-Ensure the repository is set to **Public**.
+Make sure the repository is set to **Public**. (You can publish a private repository to GitHub Pages, but it requires a [GitHub Pro](https://github.com/account/upgrade) membership.)
+
+Make sure the **Include all branches** checkbox is selected.
 
 Once you are satisfied with the settings, click **Create repository from template**.
 
@@ -34,7 +42,19 @@ Once you are satisfied with the settings, click **Create repository from templat
 
 GitHub takes a moment to generate the new repository, then displays it. You now have your own comic playground to build how you want!
 
-![Repo created](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic04-create-new-repository.jpeg)
+![Repo created](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/new_repository.png)
+
+# Publishing to GitHub Pages
+
+Now that your repository is created, you can publish your repository to GitHub Pages.
+
+First, go to the **Settings** tab on the GitHub page for your newly created repository.
+
+![Select Settings](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png)
+
+Scroll down to the **GitHub Pages** section. Click on the dropdown under **Source** and select **master branch**.
+
+![Set GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/enable_github_pages.png)
 
 # Downloading your Files
 
