@@ -8,15 +8,11 @@ Go to [https://github.com](https://github.com). If this is your first time visit
 
 Follow the sign-up procedure as provided by GitHub.
 
-<aside class="warning">
-
-**Important Note!**
-
-At some point after signing up, GitHub will send you a verification email. Please verify your email address before moving on from this section. 
-
-Due to security restrictions in GitHub, if you do not verify your email address, comic_git will not be able to generate your website.
-
-</aside>
+> :warning: **Important Note!**
+> 
+> At some point after signing up, GitHub will send you a verification email. Please verify your email address before moving on from this section. 
+> 
+> Due to security restrictions in GitHub, if you do not verify your email address, comic_git will not be able to generate your website.
 
 # Accessing the Repository
 
