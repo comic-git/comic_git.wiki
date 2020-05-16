@@ -62,7 +62,7 @@ Now that you have your own GitHub repository, how are you supposed to get to you
 
 > :information_source: Git clients
 > 
-> GitHub Desktop is not strictly required. If you have another git client you prefer to use, you can use that instead. The only requirement is that GitHub is used as your central repository, as many of the features comic_git uses to function are GitHub specific. (See Technical Notes section for more information)
+> GitHub Desktop is not strictly required for comic_git to work. If you have another git client you prefer to use, you can use that instead. The only requirement is that GitHub is used as your central repository, as many of the features comic_git uses to function are GitHub specific. (See Technical Notes section for more information)
 
 Go to [GitHub Desktop](https://desktop.github.com/). Click the **Download** link to download the app.
 
