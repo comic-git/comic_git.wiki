@@ -60,6 +60,10 @@ Scroll down to the **GitHub Pages** section. Click on the dropdown under **Sourc
 
 Now that you have your own GitHub repository, how are you supposed to get to your files? The simplest method is to use GitHub Desktop.
 
+> :information_source: Git clients
+> 
+> GitHub Desktop is not strictly required. If you have another git client you prefer to use, you can use that instead. The only requirement is that GitHub is used as your central repository, as many of the features comic_git uses to function are GitHub specific. (See Technical Notes section for more information)
+
 Go to [GitHub Desktop](https://desktop.github.com/). Click the **Download** link to download the app.
 
 ![Download GitHub Desktop](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic05-download-gfw.jpeg)
