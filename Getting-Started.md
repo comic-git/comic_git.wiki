@@ -24,7 +24,7 @@ Ensure the repository is set to **Public**.
 
 Once you are satisfied with the settings, click **Create repository from template**.
 
-![Create repo from template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic03-create-new-repository.jpeg)
+![Create repo from template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/create_sample_repository.png)
 
 GitHub takes a moment to generate the new repository, then displays it. You now have your own comic playground to build how you want!
 
@@ -62,8 +62,4 @@ GitHub Desktop will automatically download the repository to your computer. Once
 
 ![Main repo screen](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic11-show-gfw.jpeg)
 
-From here, click **Show in Explorer**. This opens the root folder on your desktop containing all folders and files. **This is where you will put images and files to be added to your comic.**
-
-![Explorer](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic12-repo-dir.jpeg)
-
-That's it! You're all set up. Follow the instructions in [Uploading Comic Pages](https://github.com/ryanvilbrandt/comic_git/wiki/Uploading-Comic-Pages) to learn how to add pages, metadata, and text to your comic.
+That's it! You're all set up. Follow the instructions in [Uploading Comic Pages](https://github.com/ryanvilbrandt/comic_git/wiki/Uploading-Comic-Pages) to learn how to edit your comic, upload your changes, and get them published to the web!
