@@ -1,6 +1,6 @@
 [← Getting Started](Getting-Started) | [Creating your own Repository →](Creating-your-own-Repository)
 
-The first step in getting yourself set up with a comic_git solution of your own is creating your own account in GitHub. If you already have an account, you may log into it and move on to [Creating your own Repository →](Creating-your-own-Repository).
+The first step in getting yourself set up with a comic_git solution of your own is creating your own account in GitHub. If you already have an account, you may log into it and move on to [Creating your own Repository](Creating-your-own-Repository).
 
 Go to [https://github.com](https://github.com). If this is your first time visiting GitHub, it presents you with a sign-up sheet. You can either sign up through the front page or click **Sign Up** to proceed to the main sign-up page.
 
