@@ -10,7 +10,7 @@ Scroll down to the **GitHub Pages** section. Click on the dropdown under **Sourc
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/enable_github_pages.png"></kbd><br>
 
-Once you have that setting enabled, your repository will be automatically published to GitHub Pages! The publishing doesn't happen automatically, as GitHub needs to do some work in the background to make it happen. During that process, there will be a blue box with the URL for your website in the GitHub Pages section of your Settings.
+Once you have that setting enabled, your repository will be automatically published to GitHub Pages! The publishing doesn't happen immediately, as GitHub needs to do some work in the background to make it happen. During that process, there will be a blue box with the URL for your website in the GitHub Pages section of your Settings.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/publishing_to_github_pages.png"></kbd><br>
 
