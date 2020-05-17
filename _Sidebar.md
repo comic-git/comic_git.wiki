@@ -3,6 +3,7 @@
 * [Getting Started](Getting-Started)
   * [Signing Up For Github](Getting-Started#signing-up-for-github)
   * [Accessing the Repository](Getting-Started#accessing-the-repository)
+  * [Publishing to GitHub Pages](Publishing-to-GitHub-Pages)
   * [Installing GitHub Desktop](Installing-GitHub-Desktop)
   * [Downloading your Files](Getting-Started#downloading-your-files)
 * [Uploading your Comic](Uploading-your-Comic)
