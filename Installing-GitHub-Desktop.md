@@ -22,18 +22,4 @@ When sign-in is successful, you are asked to confirm the configure options. Chan
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic08-usage-stats.jpeg"></kbd><br>
 
-Once configured, GitHub Desktop asks you to select a repository to clone and begin using. You should see your comic repository on the right side. Click the repository, then click **Clone** in the bottom right.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic09-clone-repo.jpeg"></kbd><br>
-
-GitHub presents a Clone dialog. You should not need to make any changes here. Click **Clone**.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic10-clone-repo-url.jpeg"></kbd><br>
-
-GitHub Desktop will automatically download the repository to your computer. Once completed, you are presented with this screen:
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic11-show-gfw.jpeg"></kbd><br>
-
-That's it! You're all set up. Follow the instructions in [Uploading your Comic](Uploading-your-Comic) to learn how to edit your comic, upload your changes, and get them published to the web!
-
 [← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Downloading your Files →](Downloading-your-Files)
