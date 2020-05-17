@@ -6,7 +6,7 @@ First, visit the comic_git repository at [https://github.com/ryanvilbrandt/comic
 
 Click **Use This Template**. This creates a brand new, completely independent copy of the comic_git repository that you can use to create your own webcomic.
 
-![Use This Template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic02-use-this-template.jpeg)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic02-use-this-template.png"></kbd><br>
 
 After clicking **Use This Template**, GitHub asks you to name your new repository. You can select any name you desire; it may be easiest to use the name of your comic. Note that this is the name that will show up in the URL of your website later. (In the example in the picture below, the GitHub Pages URL would be http://jacobwg.github.io/sample-comic/)
 
@@ -18,10 +18,10 @@ Make sure the **Include all branches** checkbox is selected.
 
 Once you are satisfied with the settings, click **Create repository from template**.
 
-![Create repo from template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/create_sample_repository.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/create_sample_repository.png"></kbd><br>
 
 GitHub takes a moment to generate the new repository, then displays it. You now have your own comic playground to build how you want!
 
-![Repo created](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/new_repository.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/new_repository.png"></kbd><br>
 
 [← Signing Up for GitHub](Signing-Up-for-GitHub) | [Publishing to GitHub Pages →](Publishing-to-GitHub-Pages)
