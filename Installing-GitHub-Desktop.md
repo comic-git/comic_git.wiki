@@ -1,4 +1,4 @@
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png"></kbd><br>
+[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Downloading your Files →](Downloading-your-Files)
 
 Now that you have your own GitHub repository, how are you supposed to get to your files? The simplest method is to use GitHub Desktop.
 
@@ -34,4 +34,6 @@ GitHub Desktop will automatically download the repository to your computer. Once
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic11-show-gfw.jpeg"></kbd><br>
 
-You need to complete only one more step in the next section before you're ready to start making changes to your website.
+That's it! You're all set up. Follow the instructions in [Uploading your Comic](Uploading-your-Comic) to learn how to edit your comic, upload your changes, and get them published to the web!
+
+[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Downloading your Files →](Downloading-your-Files)
