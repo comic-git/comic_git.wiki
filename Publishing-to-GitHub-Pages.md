@@ -14,7 +14,7 @@ Once you have that setting enabled, your repository will be automatically publis
 
 ![Publishing to GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/publishing_to_github_pages.png)
 
-You can also [view the progress of your GitHub Pages deployments](Checking-Deployment-Progress) in the Deployments tab of your repo.
+(You can also [view the progress of your GitHub Pages deployments](Checking-Deployment-Progress) in the Deployments tab of your repo.)
 
 For this first time, the publishing process shouldn't take more than a minute. Refresh your Settings page, and you should see the box turn green.
 
@@ -37,6 +37,6 @@ Clicking on that URL will take you to your website, hosted from your very own Gi
 > 
 > Your GitHub Pages URL is what you will need to give to anyone who wants to read your comic.
 > 
-> If you like, you can even [set a customer domain](Setting-a-Custom-Domain) rather than using the default one.
+> If you like, you can even [set a custom domain](Setting-a-Custom-Domain) rather than using the default one.
 
 [← Creating your own Repository](Creating-your-own-Repository) | [Downloading your Files →](Downloading-your-Files)
