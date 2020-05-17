@@ -1,4 +1,4 @@
-[← Home](..) | [Uploading your Comic →](Uploading-your-Comic)
+[← Home](.) | [Uploading your Comic →](Uploading-your-Comic)
 
 In this section, you will learn how to:
 
@@ -7,4 +7,4 @@ In this section, you will learn how to:
 * [Enable GitHub Pages for your new repository](Publishing-to-GitHub-Pages)
 * [Download your newly made repository to your home PC](Downloading-your-Files)
 
-[← Home](..) | [Uploading your Comic →](Uploading-your-Comic)
+[← Home](.) | [Uploading your Comic →](Uploading-your-Comic)
