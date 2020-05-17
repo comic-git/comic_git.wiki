@@ -32,10 +32,6 @@ Open GitHub Desktop. You should notice that the main screen looks a little diffe
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/ready_to_commit.png"></kbd><br>
 
-> :information_source: **Tip**
->
-> You can choose to discard any changes you didn't intend by right-clicking the changed file in the left column and clicking **Discard changes...**
-
 > :warning: **DO NOT MOVE PAST THIS POINT IF YOU ARE NOT IN THE WORKING BRANCH**
 >
 > As part of setup during [Downloading your Files](Downloading-your-Files), you should have switched your **Current branch** to **working**. If you haven't yet, you can do that now. Do not continue without switching to your **working** branch first! If you do, comic_git won't work and you won't know why!
@@ -43,6 +39,10 @@ Open GitHub Desktop. You should notice that the main screen looks a little diffe
 The next step is to "commit" your changes. This converts your file changes into a little packet of data called a "commit" that will be uploaded to the server.
 
 Make sure the checkboxes next to the files you want to commit are selected. You can select some or all of the files for each commit, so it's easy to split up files between different commits.
+
+> :information_source: **Tip**
+>
+> You can choose to discard any changes you didn't intend by right-clicking the changed file in the left column and clicking **Discard changes...** This will revert that particular file to what its state was before you made your changes.
 
 Type the name of the commit you're about to make in the lower left. You may name your commit anything you like. It is not used in the code anywhere, but making your commit names descriptive means you can easily look back in your history and see what you've done in the past at a glance. 
 
