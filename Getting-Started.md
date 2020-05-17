@@ -1,6 +1,6 @@
 In this section, you will learn how to:
 
-* Sign up for a GitHub account
+* [Sign up for a GitHub account](Signing-Up-for-GitHub)
 * Create your own repository to store your comic
 * Enable GitHub Pages for your new repository
 * Download GitHub Desktop
@@ -8,17 +8,7 @@ In this section, you will learn how to:
 
 # Signing up for GitHub
 
-Go to [https://github.com](https://github.com). If this is your first time visiting GitHub, it presents you with a sign-up sheet. You can either sign up through the front page or click **Sign Up** to proceed to the main sign-up page.
 
-![GitHub Main Page](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic01-github-signup.jpeg)
-
-Follow the sign-up procedure as provided by GitHub.
-
-> :warning: **Important Note!**
-> 
-> At some point after signing up, GitHub will send you a verification email. Please verify your email address before moving on from this section. 
-> 
-> Due to security restrictions in GitHub, if you do not verify your email address, comic_git will not be able to generate your website.
 
 # Accessing the Repository
 
