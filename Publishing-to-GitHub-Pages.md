@@ -14,7 +14,9 @@ Once you have that setting enabled, your repository will be automatically publis
 
 ![Publishing to GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/publishing_to_github_pages.png)
 
-The publishing process shouldn't take more than a minute. Refresh your Settings page, and you should see the box turn green.
+You can also [view the progress of your GitHub Pages deployments](Checking-Deployment-Progress) in the Deployments tab of your repo.
+
+For this first time, the publishing process shouldn't take more than a minute. Refresh your Settings page, and you should see the box turn green.
 
 ![Published to GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/published_to_github_pages.png)
 
@@ -28,9 +30,9 @@ Clicking on that URL will take you to your website, hosted from your very own Gi
 > 
 > **Example:**
 > 
-> GitHub account name: JacobWG
-> Repository name: sample-comic
-> GitHub repository URL: https://github.com/jacobwg/sample-comic
+> GitHub account name: JacobWG  
+> Repository name: sample-comic  
+> GitHub repository URL: https://github.com/jacobwg/sample-comic  
 > GitHub Pages URL: https://jacobwg.github.io/sample-comic
 > 
 > Your GitHub Pages URL is what you will need to give to anyone who wants to read your comic.
