@@ -42,6 +42,8 @@ Open GitHub Desktop. You should notice that the main screen looks a little diffe
 
 The next step is to "commit" your changes. This converts your file changes into a little packet of data called a "commit" that will be uploaded to the server.
 
+Make sure the checkboxes next to the files you want to commit are selected. You can select some or all of the files for each commit, so it's easy to split up files between different commits.
+
 Type the name of the commit you're about to make in the lower left. You may name your commit anything you like. It is not used in the code anywhere, but making your commit names descriptive means you can easily look back in your history and see what you've done in the past at a glance. 
 
 Once named, you may also add a description if you like (but it is not required).
