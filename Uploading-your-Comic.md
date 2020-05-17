@@ -1,4 +1,4 @@
-[← Uploading your Comic](Uploading-your-Comic) | [Uploading your Changes to GitHub →](Uploading-your-Changes-to-GitHub)
+[← Uploading your Comic](Uploading-your-Comic) | [Adding Comic Pages →](Adding-Comic-Pages)
 
 Now that [you have created your own GitHub repository and downloaded your files to your local PC](Getting-Started), you can start making changes to your comic and see the results get published on the web! This page will walk you through updating the title of your comic as an example, and how to upload that change to GitHub.
 
@@ -63,3 +63,5 @@ Once this is complete, your website should now be updated! Go to **https://[user
 Sometimes it takes a few minutes for the changes to appear, so just be patient.
 
 You can [check the progress of your deployment](Checking-Deployment-Progress) to GitHub Pages. Though even after that finishes, you may need to clear your browser cache to see the change. The easiest way to do this is with a force refresh (Ctrl+F5), or you may need to clear the cache in your browser's settings, or even just wait a minute for the cache to expire and your browser decides to pull the new changes down.
+
+[← Uploading your Comic](Uploading-your-Comic) | [Adding Comic Pages →](Adding-Comic-Pages)
