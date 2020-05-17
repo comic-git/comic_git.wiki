@@ -4,7 +4,7 @@
   * [Signing Up For Github](Getting-Started#signing-up-for-github)
   * [Accessing the Repository](Getting-Started#accessing-the-repository)
   * [Downloading your Files](Getting-Started#downloading-your-files)
-* [Uploading Comic Pages](Uploading-Comic-Pages)
+* [Uploading your Comic](Uploading-your-Comic)
   * [Create a New Comic Folder](Uploading-Comic-Pages#create-a-new-comic-folder)
   * [Copy your Comic File](Uploading-Comic-Pages#copy-your-comic-file)
   * [Edit the Comic Data](Uploading-Comic-Pages#edit-the-comic-data)
