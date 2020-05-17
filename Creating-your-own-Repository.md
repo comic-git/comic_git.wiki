@@ -1,5 +1,7 @@
 [← Signing Up for GitHub](Signing-Up-for-GitHub) | [Publishing to GitHub Pages →](Publishing-to-GitHub-Pages)
 
+In the last section, you created your own GitHub account. In this section, you'll create a copy of comic_git in your GitHub account that you will use to make your own webcomic.
+
 First, visit the comic_git repository at [https://github.com/ryanvilbrandt/comic_git](https://github.com/ryanvilbrandt/comic_git).
 
 Click **Use This Template**. This creates a brand new, completely independent copy of the comic_git repository that you can use to create your own webcomic.
