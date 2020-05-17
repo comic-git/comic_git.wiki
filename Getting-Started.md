@@ -42,7 +42,7 @@ Once you are satisfied with the settings, click **Create repository from templat
 
 GitHub takes a moment to generate the new repository, then displays it. You now have your own comic playground to build how you want!
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/new_repository.png)
+![Create repo from template](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/create_sample_repository.png)
 
 # Publishing to GitHub Pages
 
