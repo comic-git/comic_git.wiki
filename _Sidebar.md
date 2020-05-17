@@ -1,11 +1,11 @@
 **Quick Nav**
 
 * [Getting Started](Getting-Started)
-  * [Signing Up For Github](Getting-Started#signing-up-for-github)
-  * [Accessing the Repository](Getting-Started#accessing-the-repository)
+  * [Signing Up For Github](Signing-Up-for-GitHub)
+  * [Accessing the Repository](Accessing-your-Repository)
   * [Publishing to GitHub Pages](Publishing-to-GitHub-Pages)
   * [Installing GitHub Desktop](Installing-GitHub-Desktop)
-  * [Downloading your Files](Getting-Started#downloading-your-files)
+  * [Downloading your Files](Downloading-your-Files)
 * [Uploading your Comic](Uploading-your-Comic)
   * [Create a New Comic Folder](Uploading-Comic-Pages#create-a-new-comic-folder)
   * [Copy your Comic File](Uploading-Comic-Pages#copy-your-comic-file)
