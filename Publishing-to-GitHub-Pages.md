@@ -5,7 +5,7 @@ Now that your repository is created, you can publish your repository to GitHub P
 First, go to the **Settings** tab on the GitHub page for your newly created repository.
 
 <table border=1>
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png")
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png">
 </table>
 
 Scroll down to the **GitHub Pages** section. Click on the dropdown under **Source** and select **master branch**.
