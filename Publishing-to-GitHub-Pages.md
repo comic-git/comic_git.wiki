@@ -4,27 +4,25 @@ Now that your repository is created, you can publish your repository to GitHub P
 
 First, go to the **Settings** tab on the GitHub page for your newly created repository.
 
-<kbd>
-<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png">
-</kbd>
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/select_settings.png"></kbd><br>
 
 Scroll down to the **GitHub Pages** section. Click on the dropdown under **Source** and select **master branch**.
 
-![Set GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/enable_github_pages.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/enable_github_pages.png"></kbd><br>
 
 Once you have that setting enabled, your repository will be automatically published to GitHub Pages! The publishing doesn't happen automatically, as GitHub needs to do some work in the background to make it happen. During that process, there will be a blue box with the URL for your website in the GitHub Pages section of your Settings.
 
-![Publishing to GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/publishing_to_github_pages.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/publishing_to_github_pages.png"></kbd><br>
 
 (You can also [view the progress of your GitHub Pages deployments](Checking-Deployment-Progress) in the Deployments tab of your repo.)
 
 For this first time, the publishing process shouldn't take more than a minute. Refresh your Settings page, and you should see the box turn green.
 
-![Published to GitHub pages](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/published_to_github_pages.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/published_to_github_pages.png"></kbd><br>
 
 Clicking on that URL will take you to your website, hosted from your very own GitHub account! WOO HOO! It looks exactly like the sample webcomic for now. You will learn how to update your website in a later section.
 
-![Webcomic view](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/viewing_website.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/viewing_website.png"></kbd><br>
 
 > :information_source: Your Two GitHub URLs
 > 
