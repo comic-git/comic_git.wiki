@@ -2,7 +2,7 @@
 
 * [Getting Started](Getting-Started)
   * [Signing Up For Github](Signing-Up-for-GitHub)
-  * [Accessing the Repository](Accessing-your-Repository)
+  * [Creating your own Repository](Creating-your-own-Repository)
   * [Publishing to GitHub Pages](Publishing-to-GitHub-Pages)
   * [Installing GitHub Desktop](Installing-GitHub-Desktop)
   * [Downloading your Files](Downloading-your-Files)
