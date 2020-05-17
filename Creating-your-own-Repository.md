@@ -6,7 +6,7 @@ First, visit the comic_git repository at [https://github.com/ryanvilbrandt/comic
 
 Click **Use This Template**. This creates a brand new, completely independent copy of the comic_git repository that you can use to create your own webcomic.
 
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic02-use-this-template.png"></kbd><br>
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic02-use-this-template.jpeg"></kbd><br>
 
 After clicking **Use This Template**, GitHub asks you to name your new repository. You can select any name you desire; it may be easiest to use the name of your comic. Note that this is the name that will show up in the URL of your website later. (In the example in the picture below, the GitHub Pages URL would be http://jacobwg.github.io/sample-comic/)
 
