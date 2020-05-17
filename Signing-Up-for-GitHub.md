@@ -8,7 +8,7 @@ Follow the sign-up procedure as provided by GitHub.
 
 > :warning: **Important Note!**
 > 
-> At some point after signing up, GitHub will send you a verification email. Please verify your email address before moving on from this section. 
+> At some point after signing up, GitHub will send you a verification email. Please verify your email address before you get to the Uploading Your Comic section.
 > 
 > Due to security restrictions in GitHub, if you do not verify your email address, comic_git will not be able to generate your website.
 
