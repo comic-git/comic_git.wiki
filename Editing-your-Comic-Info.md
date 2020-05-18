@@ -8,6 +8,12 @@ This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that 
 
 Each of the sections and their options are described in more detail below.
 
+**Quick Links**
+
+* [Comic Info](#comic-info)
+  * [Title](#title)
+  * [Author](#author)
+
 ## [Comic Info]
 
 ### Title
