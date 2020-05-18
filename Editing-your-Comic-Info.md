@@ -1,5 +1,9 @@
 [← Learning the File Structure](Learning-the-File-Structure) | [Adding Comic Pages →](Adding-Comic-Pages)
 
+> :information_source: **Quickstart Tip**
+> 
+> If you're setting up comic_git for the first time, and you just want to get started quickly without delving into all comic_git's features, you will only need to edit the [Comic Info] section.
+
 When setting up your web comic, there are some important things you need to do to identify your comic, like give it a name or define what links go in the Links Bar. comic_git also supports a few extra features that can be enabled for your project, like automatically generating thumbnails for your comic pages. All these settings can be adjusted in the `your_content/comic_info.ini` file.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/editing_your_website/comic_info.png"></kbd><br>
@@ -7,8 +11,6 @@ When setting up your web comic, there are some important things you need to do t
 This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that you may have seen elsewhere, if you've ever edited config files for other programs. Its format is very simple: it consists of pairs of options and their values (e.g. Title = Sample Comic), and these options are separate into sections (e.g. [Comic Info]).
 
 Each of the sections and their options are described in more detail below.
-
-> :information_source: If you're looking to get started quickly in comic_git without delving too deeply into its features, you only need to worry about the [Comic Info] section.
 
 **Quick Links**
 
