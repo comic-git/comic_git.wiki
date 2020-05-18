@@ -8,6 +8,8 @@ This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that 
 
 Each of the sections and their options are described in more detail below.
 
+> :information_source: If you're looking to get started quickly in comic_git without delving too deeply into its features, you only need to worry about the [Comic Info] section.
+
 **Quick Links**
 
 * [Comic Info](#comic-info)
@@ -50,7 +52,11 @@ You can also build your own format strings. See https://docs.python.org/3/librar
 
 ## Pages
 
-This is a special section without pre-defined options. 
+This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. For more info on modifying what pages load and how, see [Advanced Editing your Website](Advanced-Editing-your-Website).
+
+**TBC**
+
+------
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/your_content_dir.png"></kbd><br>
 
