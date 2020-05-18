@@ -1,20 +1,10 @@
-[← Getting Started](Getting-Started) | [Adding Comic Pages →](Adding-Comic-Pages)
+[← Getting Started](Getting-Started) | TBD →
 
 Now that [you have created your own GitHub repository and downloaded your files to your local PC](Getting-Started), you can start making changes to your comic and see the results get published on the web! This page will walk you through updating the title of your comic as an example, and how to upload that change to GitHub.
 
 # Editing your Comic Title
 
-When uploading comic pages or making changes to your website in comic_git, you only need to worry about the files in one directory of your repository: the `your_content` directory.
 
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/main_dir_highlighted.png"></kbd><br>
-
-In this directory, you will see a few files and folders.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/your_content_dir.png"></kbd><br>
-
-The **comics** directory is where you will put your comic pages. This is described more in [Adding Comic Pages](Adding-Comic-Pages).
-
-The **colors_and_layouts** and **images** folders are described in [Customizing your Webcomic](Customizing-your-Webcomic).
 
 For now, open the **comic_info.ini** file.
 
