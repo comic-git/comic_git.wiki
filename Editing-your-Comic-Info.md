@@ -15,14 +15,14 @@ Each of the sections and their options are described in more detail below.
 **Quick Links**
 
 * [Comic Info](#comic-info)
-  * [Title](#title)
+  * [Comic name](#comic-name)
   * [Author](#author)
 
 ## [Comic Info]
 
-### Title
+### Comic name
 
-This is the title of your comic. The comic title shows up in the tab every time a page from your website is loaded. (e.g. Page 202 - Sample Comic). It does not have to match the name you gave your repository.
+This is the name of your comic. The comic name shows up in the tab every time a page from your website is loaded. (e.g. Page 202 - Sample Comic). It does not have to match the name you gave your repository.
 
 ### Author
 
