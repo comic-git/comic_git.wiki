@@ -12,25 +12,17 @@ The easiest way to upload a new comic page is to first make a copy of an existin
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_dir.png"></kbd><br>
 
-<details>
-<summary><strong>Important Note About Comic Folder Names<strong></summary>
-
-> In a later step, you will use a batch script to create a directory list of all your comic pages. On Windows, batch scripts are not very smart about how files are sorted, so if you have files named "1" through "10", Windows will sort them like "1, 10, 2, 3...". To make sure your folders stay in the correct order, it's recommended that you number them with leading zeroes, like 001, 002, 003.
-> 
-> Note that you do not have to only use numbers. You can choose any name for your folders you like that Windows will accept, just be aware of how Windows will sort your folders. It can be useful to start your folder names with numbers with leading zeroes and a more readable name after it. For example, "001 - My First Page", "002 - Meet the Villain".
-
-</div>
-</details>
-
 Open the new directory you've created, and you should see a few files: `info.ini`, `post.html`, and an image file.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/comic_files.png"></kbd><br>
 
-# Copy your Comic File
+# Comic File
 
 First things first, delete the existing image file and copy whatever image file you want to use for your comic in its place. The name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_comic_file.png"></kbd><br>
+
+# Page Info
 
 Next, open `info.ini`. The file will look something like this:
 
@@ -47,7 +39,7 @@ Tags = Tag 1, Tag 2, Tag 3
 Edit the values in this file to match the comic you are uploading.
 
 * Set `Title` to be the title of this particular comic page, as it will show up on your website page itself.
-* Set `Post date` to be the date and/or time your comic is posted. This should match the format defined in your `comic_info.ini` file, as described in [Editing your Comic Info](Editing-your-Comic-Info). If you have not changed that option in your `comic_info.ini`, just use the same format already in the file.
+* Set `Post date` to be the date and/or time your comic is posted. This should match the format defined in your `comic_info.ini` file, as described in [Editing your Comic Info](Editing-your-Comic-Info). If you have not changed that option in your `comic_info.ini`, just use the same format already in the file. Note that if you set the Post date to sometime in the future, comic_git will not publish the page until that day comes around.
 * Set `Filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
 * Set `Alt text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, you can leave this value blank.
 * _Optional:_ Set `Storyline` to the name of the current chapter, book, section, or whatever else you use to separate out different parts of your webcomic. This is used when building the Archive page and Infinite Scroll page. If you delete this option or leave it blank, this page will just count as not having a storyline and won't show up on the Archive page.
@@ -56,7 +48,7 @@ Edit the values in this file to match the comic you are uploading.
 
 When you're done, save and close `info.ini`.
 
-## Text Post
+# News Post
 
 Open `post.html` in a text editor like Notepad. **Careful:** Double-clicking will likely try to open the file in a web browser or something else.
 
