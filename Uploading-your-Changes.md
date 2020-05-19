@@ -1,6 +1,6 @@
 [← Customizing your Website](Customizing-your-Website) | [Advanced Tips](Advanced-Tips) →
 
-Now that [you have created your own GitHub repository and downloaded your files to your local PC](Getting-Started), you can start making changes to your comic and see the results get published on the web! This page will walk you through uploading any changes you've made to GitHub.
+So you've made some changes some files in your comic. Maybe you changed the comic name, or uploaded some comic files. You are ready to publish your changes to the web! This page will walk you through uploading any changes you've made to GitHub.
 
 > :information_source: Note
 > The examples on this page assume all you've done is change the name of your comic in your `comic_info.ini`. The pictures will differ slightly depending on what changes you've done, and how many files you've changed.
