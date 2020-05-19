@@ -8,7 +8,7 @@ When setting up your web comic, there are some important things you need to do t
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/editing_your_website/comic_info.png"></kbd><br>
 
-This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that you may have seen elsewhere, if you've ever edited config files for other programs. Its format is very simple: it consists of pairs of options and their values (e.g. Title = Sample Comic), and these options are separate into sections (e.g. [Comic Info]).
+This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that you may have seen elsewhere, if you've ever edited config files for other programs. Its format is very simple: it consists of pairs of options and their values (e.g. `Title = Sample Comic`), and these options are separate into sections (e.g. `[Comic Info]`).
 
 Each of the sections and their options are described in more detail below.
 
