@@ -1,4 +1,4 @@
-[← Creating your own Repository](Creating-your-own-Repository) | [Downloading your Files →](Downloading-your-Files)
+[← Creating your own Repository](Creating-your-own-Repository) | [Installing GitHub Desktop →](Installing-GitHub-Desktop)
 
 Now that your repository is created, you can publish your repository to GitHub Pages.
 
@@ -39,4 +39,4 @@ Clicking on that URL will take you to your website, hosted from your very own Gi
 > 
 > If you like, you can even [set a custom domain](Setting-a-Custom-Domain) rather than using the default one.
 
-[← Creating your own Repository](Creating-your-own-Repository) | [Downloading your Files →](Downloading-your-Files)
+[← Creating your own Repository](Creating-your-own-Repository) | [Installing GitHub Desktop →](Installing-GitHub-Desktop)
