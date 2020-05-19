@@ -14,6 +14,6 @@ The **comics** directory is where you will put your comic pages. This is describ
 
 The **colors_and_layouts** and **images** folders are described in [Customizing your Webcomic](Customizing-your-Webcomic).
 
-For guidance on more advanced changes available to you, see [Advanced Editing your Website](Advanced-Editing-your-Website).
+For guidance on more advanced changes available to you, see [Advanced Tips](Advanced-Tips).
 
 [← Editing your Website](Editing-your-Website) | [Editing your Comic Info →](Editing-your-Comic-Info)
