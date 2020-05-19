@@ -76,6 +76,6 @@ You can even embed images in this page, like so:
 
 And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, fonts, and other layout of your website](Customizing-your-Website).
 
-Adding more pages in the future is just as easy as copying the comic folder, renaming it, and following the same steps as above. If you wish to edit a comic, swap out the image of an existing folder, no need to change.
+Adding more pages in the future is just as easy as copying the comic folder, renaming it, and following the same steps as above. If you wish to edit a comic, swap out the image of an existing folder. If you wish to edit the post or page info of any comic, just edit the files. If you wish to delete a comic, just delete the whole folder.
 
 [← Editing your Comic Info](Editing-your-Comic-Info) | [Customizing your Website →](Customizing-your-Website)
