@@ -1,4 +1,4 @@
-[← Getting Started](Getting-Started) | [Advanced Tips →](Advanced-Tips)
+[← Getting Started](Getting-Started) | [Learning the File Structure →](Learning-the-File-Structure)
 
 > :warning: **DO NOT MOVE PAST THIS POINT IF YOU ARE NOT IN THE WORKING BRANCH**
 >
@@ -14,4 +14,4 @@ Now that [you have created your own GitHub repository and downloaded your files 
 
 The pages in this section are not presented in any particular order, so feel free to jump around.
 
-[← Getting Started](Getting-Started) | [Advanced Tips →](Advanced-Tips)
+[← Getting Started](Getting-Started) | [Learning the File Structure →](Learning-the-File-Structure)
