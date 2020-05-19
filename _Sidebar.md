@@ -10,7 +10,7 @@
   * [Learning the File Structure](Learning-the-File-Structure)
   * [Editing your Comic Info](Editing-your-Comic-Info)
   * [Adding Comic Pages](Adding-Comic-Pages)
-  * [Customizing-Your-Website](Customizing-Your-Website)
+  * [Customizing Your Website](Customizing-Your-Website)
   * [Uploading your Changes](Uploading-your-Changes)
 * [Advanced Tips](Advanced-Tips)
   * [Testing your Website on your own PC](Advanced-Tips#testing-your-website-on-your-own-pc)
