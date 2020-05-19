@@ -1,4 +1,4 @@
-[← Installing GitHub Desktop](Installing-GitHub-Desktop) | [Customizing your Website →](Customizing-your-Website)
+[← Installing GitHub Desktop](Installing-GitHub-Desktop) | [Editing your Website →](Editing-your-Website)
 
 With GitHub Desktop installed, downloading your files to your local PC is very simple.
 
@@ -28,6 +28,6 @@ You will now be in your **working** branch.
 
 This is where you will be doing all your work, and making all your changes to your webcomic. You should **NEVER** make any changes directly to the **master** branch. If you do, they will be deleted the next time you make a change to anything in your **working** branch.
 
-That's it! You are now ready to make changes to create your own webcomic! [Customizing your Website →](Customizing-your-Website) will walk you through making changes to your website like changing the name and adding comic pages, and how to then upload those changes.
+That's it! You are now ready to make changes to create your own webcomic! [Editing your Website →](Editing-your-Website) will walk you through making changes to your website like changing the name and adding comic pages, and how to then upload those changes.
 
-[← Installing GitHub Desktop](Installing-GitHub-Desktop) | [Customizing your Website →](Customizing-your-Website)
+[← Installing GitHub Desktop](Installing-GitHub-Desktop) | [Editing your Website →](Editing-your-Website)
