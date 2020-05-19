@@ -1,30 +1,19 @@
-[← Getting Started](Getting-Started) | TBD →
+[← Customizing your Website](Customizing-your-Website) | [Advanced Tips](Advanced-Tips) →
 
-Now that [you have created your own GitHub repository and downloaded your files to your local PC](Getting-Started), you can start making changes to your comic and see the results get published on the web! This page will walk you through updating the title of your comic as an example, and how to upload that change to GitHub.
+Now that [you have created your own GitHub repository and downloaded your files to your local PC](Getting-Started), you can start making changes to your comic and see the results get published on the web! This page will walk you through uploading any changes you've made to GitHub.
 
-# Editing your Comic Title
+> :information_source: Note
+> The examples on this page assume all you've done is change the name of your comic in your `comic_info.ini`. The pictures will differ slightly depending on what changes you've done, and how many files you've changed.
 
-
-
-For now, open the **comic_info.ini** file.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/editing_comic_info1.png"></kbd><br>
-
-This file contains all the information and settings that define your webcomic as a whole. This is described more in [Editing your Comic Info](Editing-your-Comic-Info).
-
-For now, edit the Title and Author to match your comic. Save the file and close it. _Note: currently the Author setting doesn't have any effect._
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/editing_comic_info2.png"></kbd><br>
-
-# Uploading your Changes to GitHub
-
-Open GitHub Desktop. You should notice that the main screen looks a little different now that you've added your comic pages and accompanying text. The left column on GitHub Desktop displays which files have been added, changed, or deleted. When you select a file (in this case, there's only one), it will show you what changes were made to that file.
+Open GitHub Desktop. You should notice that the main screen looks a little different now that you've made changes to one of the files in your repository. The left column on GitHub Desktop displays which files have been added, changed, or deleted. When you select a file (in this case, there's only one), it will show you what changes were made to that file.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/ready_to_commit.png"></kbd><br>
 
 > :warning: **DO NOT MOVE PAST THIS POINT IF YOU ARE NOT IN THE WORKING BRANCH**
 >
 > As part of setup during [Downloading your Files](Downloading-your-Files), you should have switched your **Current branch** to **working**. If you haven't yet, you can do that now. Do not continue without switching to your **working** branch first! If you do, comic_git won't work and you won't know why!
+>
+> If you do switch branches now, GitHub Desktop will pop up with a **Switch branches** dialog. Select **Bring my changes to working** and click the **Switch branch** button.
 
 The next step is to "commit" your changes. This converts your file changes into a little packet of data called a "commit" that will be uploaded to the server.
 
@@ -54,4 +43,4 @@ Sometimes it takes a few minutes for the changes to appear, so just be patient.
 
 You can [check the progress of your deployment](Checking-Deployment-Progress) to GitHub Pages. Though even after that finishes, you may need to clear your browser cache to see the change. The easiest way to do this is with a force refresh (Ctrl+F5), or you may need to clear the cache in your browser's settings, or even just wait a minute for the cache to expire and your browser decides to pull the new changes down.
 
-[← Getting Started](Getting-Started) | [Adding Comic Pages →](Adding-Comic-Pages)
+[← Customizing your Website](Customizing-your-Website) | [Advanced Tips →](Advanced-Tips)
