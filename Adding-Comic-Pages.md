@@ -1,30 +1,16 @@
 [← Editing your Comic Info](Editing-your-Comic-Info) | [Customizing your Website →](Customizing-your-Website)
 
+Uploading comic pages to your website is as simple as copying the comic image file to a folder and editing a text file!
+
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/your_content_dir.png"></kbd><br>
-
-The **comics** directory is where you will put your comic pages. This is described more in [Adding Comic Pages](Adding-Comic-Pages).
-
-The **colors_and_layouts** and **images** folders are described in [Customizing your Webcomic](Customizing-your-Webcomic).
-
-For now, open the **comic_info.ini** file.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/editing_comic_info1.png"></kbd><br>
-
-This file contains all the information and settings that define your webcomic as a whole. This is described more in [Editing your Comic Info](Editing-your-Comic-Info).
-
-For now, edit the Title and Author to match your comic. Save the file and close it. Note: currently the Author setting doesn't have any effect.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/editing_comic_info2.png"></kbd><br>
 
 Open the `comics` directory. When you created your own comic_git repository in [Getting Started](Getting-Started), you created a copy of the original repository. This includes some example comic pages to help you get started.
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/comics_dir.png)
-
-# Create a New Comic Folder
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/comic_dir.png"></kbd><br>
 
 The easiest way to upload a new comic page is to first make a copy of an existing directory in `your_content/comics`. After you've done that, you can delete the remaining example directories.
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/new_dir.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_dir.png"></kbd><br>
 
 <details>
 <summary><strong>Important Note About Comic Folder Names<strong></summary>
@@ -36,43 +22,39 @@ The easiest way to upload a new comic page is to first make a copy of an existin
 </div>
 </details>
 
-Open the new directory you've created, and you should see a few files: `info.json`, `post.html`, and an image file.
+Open the new directory you've created, and you should see a few files: `info.ini`, `post.html`, and an image file.
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/comic_files.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/comic_files.png"></kbd><br>
 
 # Copy your Comic File
 
-First things first, delete the existing image file and copy whatever image file you want to use for your comic in its place. Unlike your comic folder name, the name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
+First things first, delete the existing image file and copy whatever image file you want to use for your comic in its place. The name of your comic image file can be anything you want, even the same name as other comic image files in other folders.
 
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/new_comic_file.png)
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_comic_file.png"></kbd><br>
 
-# Edit the Comic Data
-
-## Comic Data
-
-Open the `info.json` file in a text editor like Notepad. **Careful:** Double-clicking will likely try to open the file in a web browser or something else.
-
-The file will look something like this:
+Next, open `info.ini`. The file will look something like this:
 
 ```
-{
-  "title": "Page 197",
-  "post_date": "November 27, 2019",
-  "filename": "Page_197.png",
-  "alt_text": "Tamberlane, can you sign \"ongoing trauma\"?",
-  "tags": ["Chapter 4 (section 1)", "Avery", "Belfry", "Cur", "Piper", "Tamberlane"]
-}
+Title = Page 197
+Post date = November 27, 2019
+Filename = Page_197.png
+Alt text = Tamberlane, can you sign "ongoing trauma"?
+Storyline = Chapter 4a
+Characters = Avery, Belfry, Cur, Piper, Tamberlane
+Tags = Tag 1, Tag 2, Tag 3
 ```
 
-Edit the values in this file to match the comic you are uploading, making sure to put every value in quotation marks. Note that if you want to put double-quotes in any of the values themselves, you will need to escape the quote like this: `\"`
+Edit the values in this file to match the comic you are uploading.
 
-* Set `title` to be the title of this particular comic page, as it will show up on your website page itself.
-* Set `post_date` to be the date and/or time your comic is posted. This can be any format you like, but it's recommended that you use a similar datetime format across your whole website. **Note:** comic_git will **NOT** delay posting comics for you. This date is purely for display on the website. You are responsible for posting comic pages only when they're ready for the public to view them.
-* Set `filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
-* Set `alt_text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, just leave this value as `""`
-* Set `tags` to be a list of all the tags on your comic, like in the example above. These tags can be any values you want. It's recommended to give each page a chapter tag, as this will be used by the `archive.html` page later. Character names in tags is also recommended.
+* Set `Title` to be the title of this particular comic page, as it will show up on your website page itself.
+* Set `Post date` to be the date and/or time your comic is posted. This should match the format defined in your `comic_info.ini` file, as described in [Editing your Comic Info](Editing-your-Comic-Info). If you have not changed that option in your `comic_info.ini`, just use the same format already in the file.
+* Set `Filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
+* Set `Alt text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, you can leave this value blank.
+* _Optional:_ Set `Storyline` to the name of the current chapter, book, section, or whatever else you use to separate out different parts of your webcomic. This is used when building the Archive page and Infinite Scroll page. If you delete this option or leave it blank, this page will just count as not having a storyline and won't show up on the Archive page.
+* _Optional:_ Set `Characters` to be a list of characters on this page. Any character names here will turn into a hyerlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
+* _Optional:_ `Tags` works exactly like `Characters` but shows up in a different list on the comic page, so you may keep lists of characters on a page separate from miscellaneous tags, if you prefer. 
 
-When you're done, save and close `info.json`.
+When you're done, save and close `info.ini`.
 
 ## Text Post
 
@@ -98,38 +80,6 @@ You can even embed images in this page, like so:
 <p><img src="your_content/images/sad_panda.png"></p>
 ```
 
-# Rebuild the Directory List
-
-Once you have all the info for your new comic page updated, the last step is to update the directory list. Do this by going to the `your_content` folder and finding the `rebuild_directory_list.bat` file.
-
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/rebuild_directory_list.png)
-
-This is a batch script. Running this will update the `directory_list.txt` file to be a list of all the folders in your `comics` folder, sorted by name. To run this batch script, just double-click it. You should see a black Command Prompt window pop up for half a second, then go away. Once that's done, open the `directory_list.txt` file to verify it matches the folders in your `comics` folder.
-
-![](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_comic_pages/directory_list.png)
-
-# Upload your Comic to GitHub
-
-The last step is to upload your comic to GitHub! Remember that we set up your account in GitHub and GitHub Desktop on the [Getting Started page](https://github.com/ryanvilbrandt/comic_git/wiki/Getting-Started). Open GitHub Desktop.
-
-You should notice that the main screen looks a little different now that you've added your comic pages and accompanying text. The left column on GitHub Desktop displays which files have been added, changed, or deleted on the left side.
-
-![Changes made](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic13-changes.jpeg)
-
-You can choose to discard any changes you didn't intend by right-clicking the change and clicking **Discard changes...**
-
-Type the name of the update in the lower left. As this will be for a regular comic, you may wish to title the update something like "Dec 24 19 Page" or something similar. The name of the update is not used in any code, but will aid you in keeping your comic organized.
-
-Once titled, you may add a description if you like (but is not required).
-
-When you are satisfied, click **Commit to master**. This packages the entire update as a "commit".
-
-![Commit to master](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic14-commit.jpeg)
-
-Click **Push origin**. This is the action that actually sends your files and changes to GitHub.
-
-![Push origin](https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic15-push.jpeg)
-
-Once this is complete, your website should now be updated! Go to **https://[your-username].github.io/[your-comic]/** to view the new pages. If you see something that needs tweaking, just follow these same steps to push a new commit to GitHub.
+And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, fonts, and other layout of your website](Customizing-your-Website).
 
 [← Editing your Comic Info](Editing-your-Comic-Info) | [Customizing your Website →](Customizing-your-Website)
