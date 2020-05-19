@@ -1,4 +1,4 @@
-[← Home](.) | [Editing your Website →](Editing-your-Website)
+[← Home](.) | [Signing Up for GitHub →](Signing Up for GitHub)
 
 In this section, you will learn how to:
 
@@ -10,4 +10,4 @@ In this section, you will learn how to:
 
 These pages walk you through the first steps of getting your own webcomic set up with comic_git, and are intended to be read in order. The steps described in the pages in this section also **must** be completed before any other section, so please be sure to [start at the beginning](Signing-Up-for-GitHub). 
 
-[← Home](.) | [Editing your Website →](Editing-your-Website)
+[← Home](.) | [Signing Up for GitHub →](Signing Up for GitHub)
