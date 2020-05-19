@@ -1,4 +1,4 @@
-[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Downloading your Files →](Downloading-your-Files)
+[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Installing GitHub Desktop →](Installing-GitHub-Desktop)
 
 Now that you have your own GitHub repository, how are you supposed to get to your files? The simplest method is to use GitHub Desktop.
 
@@ -22,4 +22,4 @@ When sign-in is successful, you are asked to confirm the configure options. Chan
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/gitcomic08-usage-stats.jpeg"></kbd><br>
 
-[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Downloading your Files →](Downloading-your-Files)
+[← Publishing to GitHub Pages](Publishing-to-GitHub-Pages) | [Installing GitHub Desktop →](Installing-GitHub-Desktop)
