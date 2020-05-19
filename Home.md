@@ -5,9 +5,10 @@ comic_git is a simple website written in HTML, CSS, and vanilla JavaScript that'
 # Requirements
 
 To use comic_git's most basic functions, you will need to be comfortable with:
+
 * Copying and moving files around your computer
 * Making new folders
-* Editing *.txt and other text files
+* Editing text files in Notepad
 
 You will also learn through these instructions how to use GitHub and set up GitHub Pages to host your webcomic.
 
@@ -21,7 +22,11 @@ The setup for creating your web comic (aside from creating the art for the comic
 4. Add folders in `your_content/comics` for each comic page you want to upload.
 5. Commit your changes and push to GitHub.
 
-To get started, [Getting Started](Getting-Started) will begin with showing you how to create your GitHub repository. [Uploading Comic Pages](Uploading-Comic-Pages) will instruct you on how to upload your comic pages. [Customizing Your Website](Customizing-Your-Website) will help you set your website name, create a banner image, change the colors and layout of your website, and more. [Advanced Tips](Advanced-Tips) provides guidance on setting up extra features for your web comic that require a little more technical work, like creating an RSS feed.
+To get started, [Getting Started](Getting-Started) will begin with showing you how to create your GitHub repository and publish it to GitHub Pages. 
+
+[Editing your Website](Editing-your-Website) will instruct you on how to do things like change your website name, add comic pages, and upload your changes to GitHub. 
+
+[Advanced Tips](Advanced-Tips) provides guidance on setting up extra features for your web comic that require a little more technical work, like creating an RSS feed.
 
 You can navigate this wiki via the sidebar on the right to access all the instructions available.
 
