@@ -8,9 +8,11 @@ Open the `comics` directory. When you created your own comic_git repository in [
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/comic_dir.png"></kbd><br>
 
-The easiest way to upload a new comic page is to first make a copy of an existing directory in `your_content/comics`. After you've done that, you can delete the remaining example directories.
+The easiest way to upload a new comic page is to first make a copy of an existing directory in `your_content/comics`. After you've done that, you can delete the remaining example directories. 
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_dir.png"></kbd><br>
+
+You can name the directory whatever you want, but be aware that it will show up in the URL for that page. E.g. **https://<username>.github.io/<repo name>/comic/Page 1.html** 
 
 Open the new directory you've created, and you should see a few files: `info.ini`, `post.html`, and an image file.
 
@@ -73,5 +75,7 @@ You can even embed images in this page, like so:
 ```
 
 And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, fonts, and other layout of your website](Customizing-your-Website).
+
+Adding more pages in the future is just as easy as copying the comic folder, renaming it, and following the same steps as above. If you wish to edit a comic, swap out the image of an existing folder, no need to change.
 
 [← Editing your Comic Info](Editing-your-Comic-Info) | [Customizing your Website →](Customizing-your-Website)
