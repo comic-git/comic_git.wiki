@@ -8,6 +8,8 @@ Go to [https://github.com](https://github.com). If this is your first time visit
 
 Follow the sign-up procedure as provided by GitHub.
 
+When picking your username, be aware that your username will be in the URL of your webcomic. For example, if you chose the username JacobWG, your URL would start with http://jacobwg.github.io/
+
 > :warning: **Important Note!**
 > 
 > At some point after signing up, GitHub will send you a verification email. Please verify your email address before you get to the Uploading Your Comic section.
