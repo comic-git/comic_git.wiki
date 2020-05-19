@@ -30,7 +30,7 @@ This is the name of your comic. The comic name shows up in the tab every time a 
 
 ### Author
 
-Whatever name or credit your wish to give for the creation of your comic. It can be a single name, a list of names, a sentence, whatever you want. _Note: Not currently in use._
+Whatever name or credit you wish to give for the creation of your comic. It can be a single name, a list of names, a sentence, whatever you want. _Note: Not currently in use._
 
 ## [Comic Settings]
 
