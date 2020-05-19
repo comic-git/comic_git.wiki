@@ -1,3 +1,5 @@
+[← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
+
 # Creating a Banner Image
 
 The first thing your users see when they come to your website is the banner at the top of the screen. You should probably make one of your own. When you do, save it as a PNG, name it "banner.png", and copy it into the `your_content/images/` folder. That filename is case-sensitive, so make sure you name it exactly that.
@@ -33,3 +35,5 @@ If you wish to change more complex things like the spacing between different ele
 If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the index.html file directly. On the upside, the index.html file is very simple, and contains simple <divs> that act as placeholders for all the data that gets loaded into the page when it loads, so moving these elements around is easy and worth trying out.
 
 If you wish to change the layout to be anything other than top-to-bottom oriented, I recommend looking into HTML tables and <span> tags.
+
+[← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
