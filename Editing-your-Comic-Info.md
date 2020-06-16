@@ -32,6 +32,10 @@ This is the name of your comic. The comic name shows up in the tab every time a 
 
 Whatever name or credit you wish to give for the creation of your comic. It can be a single name, a list of names, a sentence, whatever you want. _Note: Not currently in use._
 
+### Description
+
+A short, one-sentence description of your web comic. This will show up in your RSS feed and social media previews.
+
 ## [Comic Settings]
 
 ### Delete scheduled posts
@@ -56,10 +60,80 @@ The following table is a list of common date format strings. You can copy/paste 
 
 You can also build your own format strings. See https://docs.python.org/3/library/time.html#time.strftime for the list of %-substitutions you can use.
 
+### Timezone
+
+The timezone for all the dates in your comic. This is important for when comic_git is determining when scheduled posts should be published. For example, if you push out an update at 9pm your time just before the midnight deadline, you don't want comic_git to publish the page right away just because it's past midnight in some other timezone!
+
+All timezones found in the "TZ database name" column on [this page](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) are allowed.
+
 ## [Pages]
 
 This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. For more info on modifying what pages load and how, see [Advanced Editing your Website](Advanced-Editing-your-Website).
 
-# TBC
+## [Links Bar]
+
+This is another special section without pre-defined options. This section tells comic_git how to build out the Links Bar. To the left of the equals sign is the name of the link as it should show up on the website, to the right is the URL it links to. Any values that start with `/` will link to a page on your website. All other links will be treated as external links to other websites.
+
+## [Archive]
+
+### Use thumbnails
+
+When this value is False, the Archive page will display all the comics in your archive in an [unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul), broken up by storyline. When this value is True, the Archive page will display all the comics in your archive in a grid of comic thumbnails.
+
+When looking for thumbnails, the Archive page will check the info.ini file for the Filename for a given comic, then look for the thumbnail image by replacing the normal file extension with `_thumbnail.jpg`. For example, a thumbnail for `Page_197.png` should be found in the same folder with the name `Page_197_thumbnail.jpg`.
+
+You can either create your own thumbnails, or use comic_git's built-in thumbnail generation, described in the [Image Reprocessing] section below.
+
+### Date format
+
+This is the format that post dates will be displayed in when `Use thumbnails` is set to True. This is defined separately because longer post dates can screw up the spacing of the thumbnails in the grid. It accepts the same inputs as the `Date format` in the [Comic Settings] section.
+
+## [Image Reprocessing]
+
+### Create thumbnails
+
+If set to True, thumbnails will be generated for each comic page. They'll be named the same as the comic page, except replacing the normal file extension with `_thumbnail.jpg`. For example, a thumbnail for `Page_197.png` will be found in the same folder with the name `Page_197_thumbnail.jpg`.
+
+### Thumbnail size
+
+The size of the thumbnail to be generated. This can be either a width/height pair in pixels like `100, 36` or a percentage of the size of the original image like `10%`.
+
+### Create low-quality versions of images
+
+If set to True, lower quality versions of each comic page will be generated. They'll be named the same as the comic page, except adding `_low_quality` before the file extension, and possibly using a new file extension depending on what you have set for "Low-quality file type" below. For example, a low quality version of `Page_197.png` will be found in the same folder with the possible name `Page_197_low_quality.jpg`.
+
+*Note: Not yet in use.*
+
+### Low-quality file type
+
+The file type to use for the low quality version of the image. All major image formats are supported, like PNG, JPG, and GIF. JPG is recommended, as it provides the lowest file sizes without sacrificing too much image quality.
+
+### Low-quality DPI
+
+The [DPI](https://en.wikipedia.org/wiki/Dots_per_inch) to use for the low quality version of the image. A lower value means a lower quality image, but a smaller file size.
+
+### Overwrite existing images
+
+If this is set to False, and a thumbnail or low quality image file already exists in the comic page's folder, comic_git will not attempt to recreate the thumbnail/low quality image. If set to True, comic_git will always attempt to generate a thumbnail or low quality image, assuming creating these files is enabled via one of the options above.
+
+## [RSS Feed]
+
+See [Adding an RSS Feed](Advanced-Tips#adding-an-rss-feed)
+
+## [Transcripts]
+
+### Enable transcripts
+
+If set to True, comic_git will attempt to create a Transcripts section below every comic that has transcripts files provided for it. A transcript file is a text file with the name of the language as its filename, e.g. `English.txt`. The transcript file can contain plain text, unicode (for those fancy accents and non-roman alphabets) and HTML tags.
+
+### Transcripts folder
+
+If this value is empty, comic_git will search in each comic folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts. If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`.
+
+## [Google Analytics]
+
+### Tracking ID
+
+If you have set up a [Google Analytics](https://analytics.google.com) for your comic, you can put the Tracking ID here (e.g. UA-123456789-0) and comic_git will automatically insert the analytics tracking code on all pages of your website.
 
 [← Learning the File Structure](Learning-the-File-Structure) | [Adding Comic Pages →](Adding-Comic-Pages)
