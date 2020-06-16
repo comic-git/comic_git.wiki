@@ -21,6 +21,23 @@ Each of the sections and their options are described in more detail below.
   * [Delete scheduled posts](#delete-scheduled-posts)
   * [Date format](#date-format)
 * [Pages](#pages)
+* [Links Bar](#links-bar)
+* [Archive](#archive)
+  * [Use thumbnails](#use-thumbnails)
+  * [Date format](#date-format)
+* [Image Reprocessing](#image-reprocessing)
+  * [Create thumbnails](#create-thumbnails)
+  * [Thumbnail size](#thumbnail-size)
+  * [Create low-quality versions of images](#create-low-quality-versions-of-images)
+  * [Low-quality file type](#low-quality-file-type)
+  * [Low-quality DPI](#low-quality-dpi)
+  * [Overwrite existing images](#overwrite-existing-images)
+* [RSS Feed](#rss-feed)
+* [Transcripts]
+  * [Enable transcripts](#enable-transcripts)
+  * [Transcripts folder](#transcripts-folder)
+* [Google Analytics]
+  * [Tracking ID](#tracking-id)
 
 ## [Comic Info]
 
@@ -30,7 +47,7 @@ This is the name of your comic. The comic name shows up in the tab every time a 
 
 ### Author
 
-Whatever name or credit you wish to give for the creation of your comic. It can be a single name, a list of names, a sentence, whatever you want. _Note: Not currently in use._
+Whatever name or credit you wish to give for the creation of your comic. It can be a single name, a list of names, a sentence, whatever you want. It's currently only used when generating your RSS Feed.
 
 ### Description
 
