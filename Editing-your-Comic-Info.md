@@ -33,10 +33,10 @@ Each of the sections and their options are described in more detail below.
   * [Low-quality DPI](#low-quality-dpi)
   * [Overwrite existing images](#overwrite-existing-images)
 * [RSS Feed](#rss-feed)
-* [Transcripts]
+* [Transcripts](#transcripts)
   * [Enable transcripts](#enable-transcripts)
   * [Transcripts folder](#transcripts-folder)
-* [Google Analytics]
+* [Google Analytics](#google-analytics)
   * [Tracking ID](#tracking-id)
 
 ## [Comic Info]
