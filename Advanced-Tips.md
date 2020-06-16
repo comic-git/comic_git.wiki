@@ -59,7 +59,6 @@ Look for the `[RSS Feed]` section in your comic_info.ini file. It should look so
 ```
 [RSS Feed]
 Build RSS feed = False
-Description = This is a comic about a girl who knows a lot of animals.
 Language = en-us
 Image = your_content/images/banner.png
 Image width = 100
