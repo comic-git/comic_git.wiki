@@ -17,6 +17,7 @@ Each of the sections and their options are described in more detail below.
 * [Comic Info](#comic-info)
   * [Comic name](#comic-name)
   * [Author](#author)
+  * [Description](#description)
 * [Comic Settings](#comic-settings)
   * [Delete scheduled posts](#delete-scheduled-posts)
   * [Date format](#date-format)
