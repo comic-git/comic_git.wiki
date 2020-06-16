@@ -83,7 +83,7 @@ It doesn't matter what theme you choose, as it is not used by comic_git, but for
 
 ## Add a way for users to subscribe to your feed
 
-The most common way is a simple [RSS feed symbol](https://www.google.com/search?q=rss+feed+symbol) somewhere on your home page, linking to your feed.xml file.
+The most common way is to add a link in your Links Bar to the feed.xml file. The text can be simply `RSS` or a [RSS feed symbol](https://www.google.com/search?q=rss+feed+symbol).
 
 ## Publish your comic
 
