@@ -54,6 +54,26 @@ Whatever name or credit you wish to give for the creation of your comic. It can 
 
 A short, one-sentence description of your web comic. This will show up in your RSS feed and social media previews.
 
+### Comic domain (optional)
+
+If this value is set, it will override the default `http://<name>.github.io/` domain for your website when providing links to your website in your RSS feed and social media previews. This is necessary if you've provided a custom domain to link to your GitHub Pages. 
+
+It's also necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD).
+
+This option should include your website's entire domain, including the `http` at the front, subdomain, and top-level domain. Do not include the slash at the end.
+
+Examples: `http://ryanvilbrandt.github.io`, `https://www.tamberlanecomic.com`
+
+### Comic subdirectory (optional)
+
+If this value is set, it will override the default subdirectory name in the `http://<name>.github.io/<subdirectory>` part of your website's URL. This is only necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD). 
+
+This is NOT necessary if you're using a custom domain.
+
+This option should not include leading or trailing slashes.
+
+Examples: `comic_git`, `tamberlane`
+
 ## [Comic Settings]
 
 ### Delete scheduled posts
