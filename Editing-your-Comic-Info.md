@@ -18,6 +18,8 @@ Each of the sections and their options are described in more detail below.
   * [Comic name](#comic-name)
   * [Author](#author)
   * [Description](#description)
+  * [Comic domain](#comic-domain-optional)
+  * [Comic subdirectory](#comic-subdirectory-optional)
 * [Comic Settings](#comic-settings)
   * [Delete scheduled posts](#delete-scheduled-posts)
   * [Date format](#date-format)
