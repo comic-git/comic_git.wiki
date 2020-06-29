@@ -14,8 +14,6 @@ You may add a description if desired, but it is not required.
 
 Make sure the repository is set to **Public**. (You can publish a private repository to GitHub Pages, but it requires a [GitHub Pro](https://github.com/account/upgrade) membership.)
 
-Make sure the **Include all branches** checkbox is selected.
-
 Once you are satisfied with the settings, click **Create repository from template**.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/create_sample_repository.png"></kbd><br>
