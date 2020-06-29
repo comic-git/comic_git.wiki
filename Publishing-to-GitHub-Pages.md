@@ -16,7 +16,7 @@ Once you have that setting enabled, your repository will be automatically publis
 
 (You can also [view the progress of your GitHub Pages deployments](Checking-Deployment-Progress) in the Deployments tab of your repo.)
 
-For this first time, the publishing process shouldn't take more than a minute. Refresh your Settings page, and you should see the box turn green.
+For this first time, the publishing process could take a few minutes. Go get a coffee, hit the can, call your mother... and when you come back, refresh your Settings page, and you should see the box turn green.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/published_to_github_pages.png"></kbd><br>
 
