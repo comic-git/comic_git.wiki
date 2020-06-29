@@ -27,7 +27,14 @@ Then click on *build (3.8)* to view the logs for that Action.
 Each GitHub Action is broken into many different steps, each of which can succeed or fail, as marked by the green checkmark or red X next to each one. The most common step that breaks is the *Run python build script* step, and you can view the logs for that step by clicking on it. A failed step will have an error in it like this:
 
 ```
-Traceback here
+Traceback (most recent call last):
+  File "src/scripts/build_site.py", line 440, in <module>
+    main()
+  File "src/scripts/build_site.py", line 419, in main
+    "comic_title": comic_info.get("Comic Info", "Comic name"),
+  File "/opt/hostedtoolcache/Python/3.8.3/x64/lib/python3.8/configparser.py", line 792, in get
+    raise NoOptionError(option, section)
+configparser.NoOptionError: No option 'Comic name' in section: 'Comic Info'
 ```
 
 This is called a "Traceback" and it looks very intimidating, but the only part you should concern yourself with are the last two lines. This explains the error the script is running into, and hints at what you can do to fix it. I've provided a few common errors, their most common causes, and the recommended fix.
