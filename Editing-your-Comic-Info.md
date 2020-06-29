@@ -70,7 +70,7 @@ Examples: `http://ryanvilbrandt.github.io`, `https://www.tamberlanecomic.com`
 
 If this value is set, it will override the default subdirectory name in the `http://<name>.github.io/<subdirectory>` part of your website's URL. This is only necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD). 
 
-If you're using a custom domain, you should leave this option BLANK.
+If you're using a custom domain, you should leave this option BLANK or not include it.
 
 This option should not include leading or trailing slashes.
 
