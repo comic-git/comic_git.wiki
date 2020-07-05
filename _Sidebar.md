@@ -12,6 +12,9 @@
   * [Adding Comic Pages](Adding-Comic-Pages)
   * [Customizing Your Website](Customizing-Your-Website)
   * [Uploading your Changes](Uploading-your-Changes)
+* [Extra Features](Extra-Features)
+  * [Adding Social Media Previews](Extra-Features#Adding-Social-Media-Previews)
+  * [Adding an RSS feed](Extra-Features#Adding-an-RSS-Feed)
 * [Advanced Tips](Advanced-Tips)
 
 ***
