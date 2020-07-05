@@ -13,8 +13,6 @@
   * [Customizing Your Website](Customizing-Your-Website)
   * [Uploading your Changes](Uploading-your-Changes)
 * [Advanced Tips](Advanced-Tips)
-  * [Testing your Website on your own PC](Advanced-Tips#testing-your-website-on-your-own-pc)
-  * [Adding Social Media previews](Advanced-Tips#adding-social-media-previews)
 
 ***
 
