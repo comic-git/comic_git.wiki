@@ -1,4 +1,6 @@
-* [Testing your Website on your own PC](#Testing your Website on your own PC)
+* [Testing your Website on your own PC](##testing-your-website-on-your-own-pc)
+* [Adding Social Media Previews](#adding-social-media-previews)
+* [Adding an RSS feed](#adding-an-rss-feed)
 
 The tips and instructions given below require more than the basic level of technical knowledge the rest of this projects requires. You will need to be comfortable using unfamiliar programs, editing HTML files, or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
