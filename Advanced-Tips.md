@@ -1,4 +1,4 @@
-* [Testing your Website on your own PC](##testing-your-website-on-your-own-pc)
+* [Testing your Website on your own PC](#testing-your-website-on-your-own-pc)
 * [Adding Social Media Previews](#adding-social-media-previews)
 * [Adding an RSS feed](#adding-an-rss-feed)
 
