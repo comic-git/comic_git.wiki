@@ -21,10 +21,10 @@ Next, verify that Python is installed and working on your machine.
 
 ### Windows 
 
-Open the Command Prompt. Type in `python --version`:
+Open the Command Prompt. Type in the following command, and you should get back the version of Python currently installed on your PC.
 
 ```
-C:\Users\JohnSmith>python
+C:\Users\JohnSmith>python --version
 Python 3.8.2
 ```
 
