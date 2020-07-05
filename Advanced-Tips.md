@@ -1,16 +1,113 @@
-* [Testing your Website on your own PC](#testing-your-website-on-your-own-pc)
-* [Adding Social Media Previews](#adding-social-media-previews)
-* [Adding an RSS feed](#adding-an-rss-feed)
+* [Building your Website on your own PC](#building-your-website-on-your-own-pc)
+* [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
 
-The tips and instructions given below require more than the basic level of technical knowledge the rest of this projects requires. You will need to be comfortable using unfamiliar programs, editing HTML files, or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
+The tips and instructions given below are very useful for doing work on your website, but require more than the basic level of technical knowledge that's been required up to this point. You will need to be comfortable using unfamiliar programs or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
 # Building your Website on your own PC
 
-While it's very convenient that GitHub can build and deploy your website itself with no further required input from you, 
+While it's very convenient that GitHub can build and deploy your website itself with no further required input from you, trying to make changes to the design or layout of your website can be very tedious. You have to make a change, then commit the change, then push, then wait for GitHub Pages to rebuild... then do that over and over until your website looks how you want. It can be VERY tedious and unpleasant.
 
-# Testing your Website on your own PC
+Fortunately, it's possible to build your website locally without pushing to GitHub! This is very useful for testing changes to your website quickly and efficiently. This section will walk you through that.
 
-Making a change to your website, committing the changes, uploading the changes, and waiting for them to show up on github.io can be a long and tedious process, especially when you're making changes that require a lot of tweaking. A better way to develop your website would be if you could see the changes immediately after you make them in your own web browser without having to upload them first.
+## Install Python 3.8
+
+The main brain of the comic_git workflow is a Python script that is run whenever you push a change to GitHub, so to build your website locally, you will need to run that script.
+
+First, [download the most recent version of Python](https://www.python.org/downloads/) from the Python website. comic_git requires Python 3.8 or greater.
+
+Install Python on your computer, and follow the instructions. If there are options to add Python to your PATH, enable it.
+
+Next, verify that Python is installed and working on your machine. 
+
+### Windows 
+
+Open the Command Prompt. Type in `python`, and you should see something like below:
+
+```
+C:\Users\JohnSmith>python
+Python 3.8.2 (tags/v3.8.2:7b3ab59, Feb 25 2020, 23:03:10) [MSC v.1916 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+```
+
+If you're on Windows 7 or lower and the install didn't work properly, you'll see something like below. If you are on Windows 10, Windows may automatically open up the Windows Store to download Python. If it does, close it and move on.
+
+```
+C:\Users\JohnSmith>python
+'python' is not recognized as an internal or external command,
+operable program or batch file.
+```
+
+In this case, check that Python was installed by finding the python.exe file, which will usually be found at `C:\Users\<username>\AppData\Local\Programs\Python\Python38\python.exe`. If you cannot find this file, try reinstalling Python.
+
+Otherwise, Python was not added to your PATH properly. You can do so yourself by following [these instructions](https://geek-university.com/python/add-python-to-the-windows-path/). You may need to restart your PC afterwards.
+
+### Mac
+
+TBC
+
+### Linux
+
+If you're using Linux, you probably know what to do here. You don't need my help.
+
+## Install the required libraries
+
+Your next step is to install the libraries needed for comic_git to build your website. Fortunately, Python comes with a tool that can automatically do this for you called *pip*.
+
+Open up your Command Prompt/Terminal in your `comic_git` directory and type the following command.
+
+```
+D:\Github\comic_git>python -m pip install -r src\scripts\requirements.txt
+```
+
+pip will then install a number of Python packages on your computer. Once it's done, you'll see something like below:
+
+```
+Successfully installed Jinja2-2.11.2 MarkupSafe-1.1.1 Pillow-7.2.0 markdown2-2.3.9 pytz-2020.1
+```
+
+## Update your comic_info.ini
+
+There is some information that GitHub provides to comic_git that it needs to run that is not available on your local machine. You will need to provide this info in the comic_info.ini file.
+
+Edit your comic_info.ini file to add two new options at the bottom of the [Comic Info] section.
+
+```
+[Comic Info]
+...
+Comic domain = https://username.github.io
+Comic subdirectory = repo_name
+```
+
+`username` should be your GitHub username, and `repo_name` should be the name of the GitHub repo you created. However, if you set up your GitHub Pages to serve from a custom domain, replace everything in `Comic domain` with that and leave `Comic subdirectory` blank.
+
+## Run the build_site.py script
+
+Once this is done, you can call the Python script that builds your website directly on your own PC using the following command.
+
+```
+D:\Github\comic_git>python src\scripts\build_site.py
+```
+
+comic_git will then take over and build your site for you.
+
+```
+Local time is 2020-07-05 13:27:40.954881-07:00
+Running on GitHub: False
+...
+Write HTML files: 143.65 ms
+Total time: 1444.15 ms
+```
+
+And now you're ready to build your website locally! Any time you make a change to comic_info.ini, any of the info.ini files, any of the *.tpl files, any of the Python scripts, or if you add or delete a comic page folder, you will need to run Python script again.
+
+You do NOT need to run the script again if you update any of the CSS or Javascript files. These can be reloaded just by refreshing your web browser.
+
+Do NOT edit any of the HTML files that are generated. If you do, any of your changes will be overwritten the next time the Python script is run. If you wish to edit the HTML of any of the pages, edit the appropriate *.TPL file in src\views\.
+
+# Viewing your Website on your own PC
+
+You've learned how to build your website on your local PC. However, you also need to be able to view your website, and that also takes a little bit of work.
 
 Unfortunately, modern web browsers have mechanisms in place to prevent what's called [Cross-site Scripting attacks](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)), so you can't just double-click on your index.html file for example and have it work in your web browser. You will need to run an HTTP server on your local machine to serve your website for it to work properly.
 
@@ -29,70 +126,3 @@ Click the **CHOOSE FOLDER** button, and navigate to where you have your comic re
 Once you've selected your folder, click the switch to turn it blue again. Then click the hyperlink under **Web Server URL(s)**. This will open up a web browser pointing to http://127.0.0.1:8887/. Add your comic name on the end (e.g. http://127.0.0.1:8887/my_comic/) and you should see your web comic appear.
 
 Voila! Now as soon as you save changes to any of your website files, you should be able to refresh that web page and see them without having to upload to GitHub. If you make changes to any CSS or Javascript files, you may need to **force refresh** the page to force your browser to load those files again. This is usually done with Ctrl-F5.
-
-# Adding Social Media Previews
-
-Have you ever shared a link on Facebook, Twitter, Discord, etc. and a preview of the page appeared below the link? You can do the same thing with your comic!
-
-The method of doing this is defined by the [Open Graph Protocol](https://ogp.me/). Unfortunately, the method by which comic_git loads its data means this cannot be done automatically for you. Fortunately, adding this info to your own comic is very simple.
-
-You will have to edit your index.html file and add a `prefix` attribute to the `html` tag, as well as several `meta` tags in the `head` block defining the metadata. It will look something like below:
-
-```
-<html lang="en" prefix="og: http://ogp.me/ns#">
-<head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="dont_touch_this/css/style.css">
-    <meta property="og:title" content="My Comic" />
-    <meta property="og:description" content="A comic I decided to make because I was bored" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://username.github.io/comic_name/" />
-    <meta property="og:image" content="https://username.github.io/comic_name/your_content/images/preview_image.png" />
-    <meta property="og:image:width" content="100px" />
-    <meta property="og:image:height" content="100px" />
-```
-
-`og:image` should be a small image to represent the webcomic at a glance, often a close-up of the main character or the logo. If you want it to be a thumbnail of the current comic page, you will need to make the file yourself and upload it to a static location, for example `your_content/images/latest_comic_thumbnail.png`.
-
-You can see an example of how the preview of your comic will be presented by plugging your URL into [Facebook's Sharing Debugger](https://developers.facebook.com/tools/debug/sharing/).
-
-# Adding an RSS feed
-
-Many users prefer to read their web comics through an RSS feed. Building an RSS feed as part of publishing your comic is simple.
-
-## Edit your comic_info.ini file
-
-Look for the `[RSS Feed]` section in your comic_info.ini file. It should look something like below:
-
-```
-[RSS Feed]
-Build RSS feed = False
-Language = en-us
-Image = your_content/images/banner.png
-Image width = 100
-Image height = 36
-```
-
-Set `Build RSS Feed` to `True`. Fill out all the other fields as needed:
-
-* **Description:** A short description, no more than a few sentences. This will appear underneath the name of your comic in RSS feed readers.
-* **Language:** The language your comic is written in, usually the two-letter code for your language. For example, "English" would be "en", or "United States English" for "en-US". See a list of acceptable language codes [here](http://backend.userland.com/stories/storyReader$16).
-* **Image:** The relative path to an image you want to represent your website. A banner can do, but something small around 100x100 px is best.
-* **Image width:** The width of the image defined in the Image option above.
-* **Image height:** The height of the image defined in the Image option above.
-
-## Enable your RSS feed on GitHub pages
-
-To let other websites access your feed.xml file, you need to set a Theme for your GitHub Page, in your GitHub repository settings, just beneath where you first enabled publishing your repository to GitHub Pages.
-
-<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/choose_a_theme.png"></kbd><br>
-
-It doesn't matter what theme you choose, as it is not used by comic_git, but for some weird reason GitHub Pages requires it anyways to properly serve your feed.xml file.
-
-## Add a way for users to subscribe to your feed
-
-The most common way is to add a link in your Links Bar to the feed.xml file. The text can be simply `RSS` or a [RSS feed symbol](https://www.google.com/search?q=rss+feed+symbol).
-
-## Publish your comic
-
-And you're done! Your RSS feed file will be created the next time you update your comic, and it will be kept automatically updated alongside your comic.
