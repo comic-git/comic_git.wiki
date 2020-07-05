@@ -21,19 +21,17 @@ Next, verify that Python is installed and working on your machine.
 
 ### Windows 
 
-Open the Command Prompt. Type in `python`, and you should see something like below:
+Open the Command Prompt. Type in `python --version`:
 
 ```
 C:\Users\JohnSmith>python
-Python 3.8.2 (tags/v3.8.2:7b3ab59, Feb 25 2020, 23:03:10) [MSC v.1916 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license" for more information.
->>>
+Python 3.8.2
 ```
 
 If you're on Windows 7 or lower and the install didn't work properly, you'll see something like below. If you are on Windows 10, Windows may automatically open up the Windows Store to download Python. If it does, close it and move on.
 
 ```
-C:\Users\JohnSmith>python
+C:\Users\JohnSmith>python --version
 'python' is not recognized as an internal or external command,
 operable program or batch file.
 ```
