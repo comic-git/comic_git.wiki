@@ -1,5 +1,6 @@
 * [Building your Website on your own PC](#building-your-website-on-your-own-pc)
 * [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
+* [Changing your Website URL](#changing-your-website-url)
 
 The tips and instructions given below are very useful for doing work on your website, but require more than the basic level of technical knowledge that's been required up to this point. You will need to be comfortable using unfamiliar programs or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
@@ -124,3 +125,27 @@ Click the **CHOOSE FOLDER** button, and navigate to where you have your comic re
 Once you've selected your folder, click the switch to turn it blue again. Then click the hyperlink under **Web Server URL(s)**. This will open up a web browser pointing to http://127.0.0.1:8887/. Add your comic name on the end (e.g. http://127.0.0.1:8887/my_comic/) and you should see your web comic appear.
 
 Voila! Now as soon as you save changes to any of your website files, you should be able to refresh that web page and see them without having to upload to GitHub. If you make changes to any CSS or Javascript files, you may need to **force refresh** the page to force your browser to load those files again. This is usually done with Ctrl-F5.
+
+# Changing your Website URL
+
+When you create your GitHub Pages website for the first time, its URL is decided by your GitHub username, and the name of the repo you've created. For example, if your username is `bigchungus`, and you named your repo `my_favorite_things`, then the URL for your website will be http://bigchungus.github.io/my_favorite_things/.
+
+There are two ways to change the URL for your web page: Change your username/repo name, or assign a custom domain to your website.
+
+## Changing your Username
+
+Changing your username will change the part of the URL right before `.github.io`. It will also change the username you will have to use to login to GitHub, and you will have to relogin to GitHub Desktop. To change it, click your icon in the top right corner of any GitHub page, and then click **Settings**.
+
+[]
+
+In the list of options on the left, click **Account**. On the right, there will be a "Change Username" button. Click this and follow the steps GitHub gives you.
+
+[]
+
+## Changing your Repo Name
+
+Changing the name of your webcomic's repository will change the last part of your URL. To change it, go to the main page of your repository and click the Settings link near the top.
+
+[]
+
+The very first option on the right will have a button that says "Rename". Click this and follow the steps GitHub gives you to change the name of your repo.
