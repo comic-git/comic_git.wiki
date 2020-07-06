@@ -14,7 +14,7 @@ The easiest way to upload a new comic page is to first make a copy of an existin
 
 You can name the directory whatever you want, but be aware that it will show up in the URL for that page. E.g. **https://[username].github.io/[repo name]/comic/Page 1.html** 
 
-Open the new directory you've created, and you should see a few files: `info.ini`, `post.html`, and an image file.
+Open the new directory you've created, and you should see a few files: `info.ini`, `post.txt`, and an image file.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/comic_files.png"></kbd><br>
 
@@ -45,37 +45,35 @@ Edit the values in this file to match the comic you are uploading.
 * Set `Filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
 * Set `Alt text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, you can leave this value blank.
 * _Optional:_ Set `Storyline` to the name of the current chapter, book, section, or whatever else you use to separate out different parts of your webcomic. This is used when building the Archive page and Infinite Scroll page. If you delete this option or leave it blank, this page will just count as not having a storyline and won't show up on the Archive page.
-* _Optional:_ Set `Characters` to be a list of characters on this page. Any character names here will turn into a hyerlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
+* _Optional:_ Set `Characters` to be a comma-separated list of characters on this page. Any character names here will turn into a hyerlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
 * _Optional:_ `Tags` works exactly like `Characters` but shows up in a different list on the comic page, so you may keep lists of characters on a page separate from miscellaneous tags, if you prefer. 
 
 When you're done, save and close `info.ini`.
 
 # News Post
 
-Open `post.html` in a text editor like Notepad. **Careful:** Double-clicking will likely try to open the file in a web browser or something else.
-
-The file will look something like this:
+Open `post.txt` in a text editor like Notepad. The file will look something like this:
 
 ```
-<p>WHOOPS! Caught red-pawed! ...and poor Tamberlane is having a heck of a time today, isn’t she? 🙁</p>
+WHOOPS! Caught red-pawed! ...and poor Tamberlane is having a heck of a time today, isn’t she? 🙁
 
-<p>Thanks again to Chaon for letting me use Cur in his Patreon cameo!</p>
+Thanks again to Chaon for letting me use Cur in his Patreon cameo!
 ```
 
-This is the file where you put any text that accompanies your comic upload, like a few snarky comments, or perhaps a news post update. Note that this is an HTML file, so it supports any HTML tags, CSS, or Javascript you may want to add.
+This is the file where you put any text that accompanies your comic upload, like a few snarky comments, or perhaps a news post update. This file supports both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting including any CSS or Javascript you may want to add.
 
-If you're adding a single sentence, you don't need to include any HTML tags. However, multiple paragraphs won't register unless you put each paragraph in its own set of `<p> ... </p>` tags.
+Note that all paragraphs must have two line breaks (e.g. a blank line) between them. Single line breaks will be ignored and converted into spaces.
 
 You can even embed images in this page, like so:
 
 ```
-<p>Sorry, guys, I'm sick so no comic today. Please enjoy a sad panda instead.</p>
+Sorry, guys, I'm sick so no comic today. Please enjoy a sad panda instead.
 
-<p><img src="your_content/images/sad_panda.png"></p>
+<img src="your_content/images/sad_panda.png">
 ```
 
-And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, fonts, and other layout of your website](Customizing-your-Website).
+And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, images, and other layout of your website](Customizing-your-Website).
 
-Adding more pages in the future is just as easy as copying the comic folder, renaming it, and following the same steps as above. If you wish to edit a comic, swap out the image of an existing folder. If you wish to edit the post or page info of any comic, just edit `info.ini` or `post.html`. If you wish to delete a comic, just delete the whole folder.
+Adding more pages in the future is just as easy as copying the comic folder, renaming it, and following the same steps as above. If you wish to edit a comic, swap out the image of an existing folder. If you wish to edit the post or page info of any comic, just edit `info.ini` or `post.txt`. If you wish to delete a comic, just delete the whole folder.
 
 [← Editing your Comic Info](Editing-your-Comic-Info) | [Customizing your Website →](Customizing-your-Website)
