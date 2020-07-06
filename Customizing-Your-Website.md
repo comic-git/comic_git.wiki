@@ -14,26 +14,30 @@ comic_git comes with a favicon already created and configured. It's recommended 
 
 Once the favicon is generated, make sure it's named `favicon.ico` and replace the file of the same name with that one in the root directory of your website. Then, you're done!
 
-# Creating your own Webpages
-
-The index, archive, and tagged pages are fine and dandy, but you'll probably want extra web pages on your site. An example "extra" page has been provided to help: `cast.html`. This file is almost completely static, meaning it doesn't do as much "smart" loading of content as other pages do, like `index.html` or `archive.html`. What's in the HTML file is what is shown in the browser. 
-
-There are a few exceptions. The HTML file uses the `load_title()` and `load_links_bar()` JavaScript functions to load the web page title and links bar respectively. It also includes the `init_accordions()` text which allows the collapsible text on the page to work.
-
-If you wish to make your own webpage, it's recommended that you copy `cast.html` and use that as a template. If you end up not using collapsible text, you can delete `init_accordion()` from the file. However, you can also delete the `<script>` block itself entirely if you wish, and define the webpage title and links bar in the file itself. It's your website, no one can tell you what to do!
-
 # Editing the Colors and Layout of your Website
 
 I did my best at making the default color scheme of comic_git as appealing to as many people as possible, but you will most likely want to change the color scheme to suit your own tastes and better reflect the art of comic you're creating.
 
-To change the colors of your website, you will want to edit the file `your_content/colors_and_layout/your_stylesheet.css`. This is a CSS file, and it is where things text color, background color, font type, font style, and general layout of a website is defined. 
+To change the colors of your website, you will want to edit the file `your_content/colors_and_layout/your_stylesheet.css`. This is a CSS file, and it is where things text color, background color, font type, font style, and general layout of a website is defined. You can even define the width/height of your comic images here.
 
 I've put the most basic and (hopefully) easy to understand settings in this file, and described what each does with a comment. Feel free to change these values to your heart's content, as it will be very hard to break your website by changing this file. Worst case, deleting this file will cause your browser to use the default colors for everything, which won't look horrible.
 
 If you wish to change more complex things like the spacing between different elements in your website, you can look at `/dont_touch_this/css/style.css`. This contains all the style definitions that are less clear-cut or changing them and making them look good takes a lot of trial and error.
 
-If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the index.html file directly. On the upside, the index.html file is very simple, and contains simple <divs> that act as placeholders for all the data that gets loaded into the page when it loads, so moving these elements around is easy and worth trying out.
+If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the files in the `src/views/` directory directly. These are what's called Jinja2 templates, and they're used by the comic_git Python script to generate the HTML files you see when your website is fully published. 
 
-If you wish to change the layout to be anything other than top-to-bottom oriented, I recommend looking into HTML tables and <span> tags.
+# Adding Text Before or After Each Comic Post
+
+Each comic page allows for its own text post to accompany the comic below the image. However, you may prefer if every comic page was accompanied by some common text, like a plea to your readers to support you on Patreon. Fortunately, comic_git supports this out of the box.
+
+To add some text that will show up before every comic post, add a `before post text.txt` file to the `your_content` directory. To add some text that will show up before every comic post, add an `after post text.txt` file to the `your_content` directory. Both files support both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting.
+
+# Creating your own Webpages
+
+The index, archive, and tagged pages are fine and dandy, but you'll probably want extra web pages on your site. Doing so is relatively easy. The simplest method is to create a regular page out of HTML, place it in the `src/templates/` directory, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = `.
+
+However, if you wish to make use of the true power of comic_git, you'll want to make a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
+
+The easiest way to make your own Jinja template is to copy an existing template file like `comic.tpl`, rename it, edit it to what you like, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file.
 
 [← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
