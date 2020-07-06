@@ -149,3 +149,5 @@ Changing the name of your webcomic's repository will change the last part of you
 []
 
 The very first option on the right will have a button that says "Rename". Click this and follow the steps GitHub gives you to change the name of your repo.
+
+[]
