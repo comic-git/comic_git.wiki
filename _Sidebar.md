@@ -19,5 +19,6 @@
 
 ***
 
+* [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
 * [Home](Home)
