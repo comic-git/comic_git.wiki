@@ -108,7 +108,9 @@ All timezones found in the "TZ database name" column on [this page](https://en.w
 
 ## [Pages]
 
-This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. For more info on modifying what pages load and how, see [Advanced Editing your Website](Advanced-Editing-your-Website).
+This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. If you wish to remove a default web page like tagged pages or the Latest page, delete that line from this section.
+
+For more info on adding pages to your website, see [Creating your Own Webpages](Customizing-Your-Website#creating-your-own-webpages).
 
 ## [Links Bar]
 
