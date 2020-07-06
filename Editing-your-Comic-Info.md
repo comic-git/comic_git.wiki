@@ -18,11 +18,12 @@ Each of the sections and their options are described in more detail below.
   * [Comic name](#comic-name)
   * [Author](#author)
   * [Description](#description)
-  * [Comic domain](#comic-domain-optional)
-  * [Comic subdirectory](#comic-subdirectory-optional)
 * [Comic Settings](#comic-settings)
   * [Delete scheduled posts](#delete-scheduled-posts)
   * [Date format](#date-format)
+  * [Timezone](#timezone)
+  * [Comic domain](#comic-domain-optional)
+  * [Comic subdirectory](#comic-subdirectory-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -56,26 +57,6 @@ Whatever name or credit you wish to give for the creation of your comic. It can 
 
 A short, one-sentence description of your web comic. This will show up in your RSS feed and social media previews.
 
-### Comic domain (optional)
-
-If this value is set, it will override the default `http://<name>.github.io/` domain for your website when providing links to your website in your RSS feed and social media previews. This is necessary if you've provided a custom domain to link to your GitHub Pages. 
-
-It's also necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD).
-
-This option should include your website's entire domain, including the `http` at the front, subdomain, and top-level domain. Do not include the slash at the end.
-
-Examples: `http://ryanvilbrandt.github.io`, `https://www.tamberlanecomic.com`
-
-### Comic subdirectory (optional)
-
-If this value is set, it will override the default subdirectory name in the `http://<name>.github.io/<subdirectory>` part of your website's URL. This is only necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD). 
-
-If you're using a custom domain, you should leave this option BLANK or not include it.
-
-This option should not include leading or trailing slashes.
-
-Examples: `comic_git`, `tamberlane`
-
 ## [Comic Settings]
 
 ### Delete scheduled posts
@@ -105,6 +86,26 @@ You can also build your own format strings. See https://docs.python.org/3/librar
 The timezone for all the dates in your comic. This is important for when comic_git is determining when scheduled posts should be published. For example, if you push out an update at 9pm your time just before the midnight deadline, you don't want comic_git to publish the page right away just because it's past midnight in some other timezone!
 
 All timezones found in the "TZ database name" column on [this page](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) are allowed.
+
+### Comic domain (optional)
+
+If this value is set, it will override the default `http://<name>.github.io/` domain for your website when providing links to your website in your RSS feed and social media previews. This is necessary if you've provided a custom domain to link to your GitHub Pages. 
+
+It's also necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD).
+
+This option should include your website's entire domain, including the `http` at the front, subdomain, and top-level domain. Do not include the slash at the end.
+
+Examples: `http://ryanvilbrandt.github.io`, `https://www.tamberlanecomic.com`
+
+### Comic subdirectory (optional)
+
+If this value is set, it will override the default subdirectory name in the `http://<name>.github.io/<subdirectory>` part of your website's URL. This is only necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD). 
+
+If you're using a custom domain, you should leave this option BLANK or not include it.
+
+This option should not include leading or trailing slashes.
+
+Examples: `comic_git`, `tamberlane`
 
 ## [Pages]
 
