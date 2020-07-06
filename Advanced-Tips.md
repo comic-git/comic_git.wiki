@@ -151,3 +151,11 @@ Changing the name of your webcomic's repository will change the last part of you
 The very first option on the right will have a button that says "Rename". Click this and follow the steps GitHub gives you to change the name of your repo.
 
 []
+
+# Hosting comic_git Outside of GitHub Pages
+
+It is possible, and in fact quite easy, to use comic_git outside of GitHub. You may prefer this if you have your own hosting you're already paying for, or if you've [exceeded GitHub Pages' usage limits](https://docs.github.com/en/github/working-with-github-pages/about-github-pages#usage-limits).
+
+Moving GitHub Pages to another website is as simple as [running the website building script locally on your own PC](Advanced-Tips#building-your-website-on-your-own-pc) and then uploading those files to your web host via whatever method they prefer. The most common method will be SFTP, which your web host's documentation will hopefully help you get set up.
+
+After comic_git's scripts are run, your website is nothing more than HTML, CSS, and a little Javascript, so any basic web server will be able to host it. 
