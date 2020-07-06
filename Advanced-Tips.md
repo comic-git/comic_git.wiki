@@ -137,21 +137,21 @@ There are two ways to change the URL for your web page: Change your username/rep
 
 Changing your username will change the part of the URL right before `.github.io`. It will also change the username you will have to use to login to GitHub, and you will have to relogin to GitHub Desktop. To change it, click your icon in the top right corner of any GitHub page, and then click **Settings**.
 
-[]
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change-username-01.png">
 
 In the list of options on the left, click **Account**. On the right, there will be a "Change Username" button. Click this and follow the steps GitHub gives you.
 
-[]
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change-username-02.png">
 
 ## Changing your Repo Name
 
 Changing the name of your webcomic's repository will change the last part of your URL. To change it, go to the main page of your repository and click the Settings link near the top.
 
-[]
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change-reponame-01.png">
 
-The very first option on the right will have a button that says "Rename". Click this and follow the steps GitHub gives you to change the name of your repo.
+The very first option on the right will show your repo name. Click in the text box, make your desired changes, then click **Rename**.
 
-[]
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change-reponame-02.png">
 
 # Hosting comic_git Outside of GitHub Pages
 
