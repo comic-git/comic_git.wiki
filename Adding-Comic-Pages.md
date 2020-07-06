@@ -50,6 +50,10 @@ Edit the values in this file to match the comic you are uploading.
 
 When you're done, save and close `info.ini`.
 
+> :information_source: **Scheduled Posts**
+> 
+> Any comic with a Post Date set in the future (according to the [Timezone](Editing-your-Comic-Info#timezone) you have set in your comic_info.ini file) will be "scheduled" for later, meaning it will not be published at that point in time. By default, comic_git reruns every morning at 8:00 AM UTC to publish any comic posts that may have been scheduled previously.
+
 # News Post
 
 Open `post.txt` in a text editor like Notepad. The file will look something like this:
