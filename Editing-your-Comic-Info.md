@@ -24,6 +24,7 @@ Each of the sections and their options are described in more detail below.
   * [Timezone](#timezone)
   * [Comic domain](#comic-domain-optional)
   * [Comic subdirectory](#comic-subdirectory-optional)
+  * [Use https when building comic URL](#use-https-when-building-comic-URL-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -89,23 +90,23 @@ All timezones found in the "TZ database name" column on [this page](https://en.w
 
 ### Comic domain (optional)
 
-If this value is set, it will override the default `http://<name>.github.io/` domain for your website when providing links to your website in your RSS feed and social media previews. This is necessary if you've provided a custom domain to link to your GitHub Pages. 
+If you are building your website locally, and you haven't configured a custom domain, you must set this so that comic_git knows what domain to use to build the URL to link to your comic, for the purposes of things like your RSS feed and your social media preview links. For more details, see [Building Your Website Locally](Advanced-Tips#building-your-website-on-your-own-pc).
 
-It's also necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD).
+This option should include your website's entire domain, subdomain, and top-level domain. Do not include the slash at the end. You may include the "http://" or "https://" if you wish.
 
-This option should include your website's entire domain, including the `http` at the front, subdomain, and top-level domain. Do not include the slash at the end.
-
-Examples: `http://ryanvilbrandt.github.io`, `https://www.tamberlanecomic.com`
+Examples: `http://ryanvilbrandt.github.io`, `www.tamberlanecomic.com`
 
 ### Comic subdirectory (optional)
 
-If this value is set, it will override the default subdirectory name in the `http://<name>.github.io/<subdirectory>` part of your website's URL. This is only necessary if you are building your website on your local machine. For more details, see [Building Your Website Locally](TBD). 
-
-If you're using a custom domain, you should leave this option BLANK or not include it.
+If you are building your website locally, and you have not set a custom domain, you must set this to the name of your GitHub repository. This allows most of the links on your website to function properly. For more details, see [Building Your Website Locally](Advanced-Tips#building-your-website-on-your-own-pc).
 
 This option should not include leading or trailing slashes.
 
 Examples: `comic_git`, `tamberlane`
+
+### Use https when building comic URL (optional)
+
+If you are building your website locally, or you've set up a custom domain, this will force any URLs pointing to your website to use `https://` instead of `http://`.
 
 ## [Pages]
 
