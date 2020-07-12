@@ -106,7 +106,7 @@ Examples: `comic_git`, `tamberlane`
 
 ### Use https when building comic URL (optional)
 
-If you are building your website locally, or you've set up a custom domain, this will force any URLs pointing to your website to use `https://` instead of `http://`.
+If you are building your website locally, or you've set up a custom domain, setting this to `True` will force any URLs pointing to your website to use `https://` instead of `http://`.
 
 ## [Pages]
 
