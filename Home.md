@@ -1,4 +1,4 @@
-> ℹ️  Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.
+<div style="background-color: lightblue;">ℹ️ Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.</div>
 
 # Welcome to comic_git!
 
