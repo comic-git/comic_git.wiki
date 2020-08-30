@@ -1,7 +1,5 @@
-```diff
-! Having issues with comic_git? Check the FAQ in the sidebar for help with common problems, 
-! or our Troubleshooting page.
-```
+## 💡 Having issues with comic_git? 
+Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.
 
 # Welcome to comic_git!
 
