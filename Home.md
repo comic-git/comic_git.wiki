@@ -1,4 +1,6 @@
-<div class="text-red bg-red-light mb-2">Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.</div>
+```diff
+! Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.
+```
 
 # Welcome to comic_git!
 
