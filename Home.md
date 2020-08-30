@@ -1,4 +1,4 @@
-> :information: Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.
+> ℹ️  Having issues with comic_git? Check the [FAQ](FAQ) for help with common problems, or our [Troubleshooting](Troubleshooting) page.
 
 # Welcome to comic_git!
 
