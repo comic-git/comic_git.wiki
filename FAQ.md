@@ -1,3 +1,7 @@
+# I've installed GitHub Desktop. How do I use it to organize my comic files?
+
+GitHub Desktop is only used to publish your changes to GitHub, and thus to your website. All organization of your files will happen in the file browser on your PC (for Windows, that's File Explorer). However, comic_git makes this organization easy! Every comic page has its own folder, and every folder only needs a few files. See [Adding Comic Pages](Adding-Comic-Pages) for more information.
+
 # I pushed my comic update to GitHub, but it's not showing up on my GitHub Page.
 
 Your first step should be to [check for errors when building your website](#Check-for-Errors-While-Building-Your-Site). Then, [check if your changes have been deployed to GitHub Pages yet](#Check-if-GitHub-Pages-Has-Deployed). Finally, you may just need to [force refresh your browser](#Force-Refresh-your-Browser) to see the changes.
