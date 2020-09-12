@@ -44,4 +44,8 @@ Sometimes it takes a few minutes for the changes to appear, so just be patient.
 
 You can [check the progress of your deployment](Checking-Deployment-Progress) to GitHub Pages. Though even after that finishes, you may need to clear your browser cache to see the change. The easiest way to do this is with a force refresh (Ctrl+F5), or you may need to clear the cache in your browser's settings, or even just wait a minute for the cache to expire and your browser decides to pull the new changes down.
 
+> :information_source: Publishing Changes
+>
+> Every time comic_git runs, it regenerates your website. It runs automatically whenever you upload changes to GitHub, but it also runs every morning at 8am UTC. See [Scheduled Posts](Advanced Tips#scheduled-posts) for more information.
+
 [← Customizing your Website](Customizing-your-Website) | [Advanced Tips →](Advanced-Tips)
