@@ -2,6 +2,7 @@
 * [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
 * [Changing your Website URL](#changing-your-website-url)
 * [Hosting comic_git Outside of GitHub Pages](#hosting-comic_git-outside-of-github-pages)
+* [Changing Archive Headers to Banner Images](#changing-archive-headers-to-banner-images)
 
 The tips and instructions given below are very useful for doing work on your website, but require more than the basic level of technical knowledge that's been required up to this point. You will need to be comfortable using unfamiliar programs or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
@@ -168,3 +169,20 @@ It is possible, and in fact quite easy, to use comic_git outside of GitHub. You 
 Moving GitHub Pages to another website is as simple as [running the website building script locally on your own PC](Advanced-Tips#building-your-website-on-your-own-pc) and then uploading those files to your web host via whatever method they prefer. The most common method will be SFTP, which your web host's documentation will hopefully help you get set up.
 
 After comic_git's scripts are run, your website is nothing more than HTML, CSS, and a little Javascript, so any basic web server will be able to host it. 
+
+# Changing Archive Headers to Banner Images
+
+One option that's frequently requested by creators is being able to provide header images for their archive pages rather than the text-only headers that come default with comic_git.
+
+This is fortunately very easy to do! You can use CSS to replace the `<h2>` tags that represent the headers with images! For example, if you create a `Ch3.png` file in the `/your_content/images/` directory, you can replace your "Chapter 3" header with the following CSS in `your_stylesheet.css`:
+
+```
+#archive-section-Chapter-3 {
+    display: inline-block;
+    color: transparent;
+    background: url("../../your_content/images/Ch3.png") no-repeat;
+    background-size: contain;
+    width: 100px;
+    height: 100px;
+}
+```
