@@ -46,6 +46,6 @@ You can [check the progress of your deployment](Checking-Deployment-Progress) to
 
 > :information_source: Publishing Changes
 >
-> Every time comic_git runs, it regenerates your website. It runs automatically whenever you upload changes to GitHub, but it also runs every morning at 8am UTC. See [Scheduled Posts](Advanced Tips#scheduled-posts) for more information.
+> Every time comic_git runs, it regenerates your website. It runs automatically whenever you upload changes to GitHub, but it also runs every morning at 8am UTC. See [Scheduled Posts](Advanced-Tips#scheduled-posts) for more information.
 
 [← Customizing your Website](Customizing-your-Website) | [Advanced Tips →](Advanced-Tips)
