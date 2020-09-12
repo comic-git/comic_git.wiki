@@ -190,3 +190,17 @@ This is fortunately very easy to do! You can use CSS to replace the `<h2>` tags 
 You can do the same thing for the chapter link on the infinite scroll page using `#infinite-scroll-Chapter-3` instead.
 
 For both archive sections and infinite scroll links, be sure to set `width` and `height` to match the dimensions of the image you've provided.
+
+# Scheduled Posts
+
+If you set the Post Date for a comic page for a future date or time (according to the [Timezone](Editing-your-Comic-Info#timezone) you have set in your comic_info.ini file), comic_git will not create that page when you push your changes to GitHub. However, the comic data (image file, info.ini file, etc.) are not gone, and the next time comic_git runs, that comic page may be created if it's no longer set for a future date.
+
+By default, comic_git reruns every morning at 8:00 AM UTC to publish any comic posts that may have been scheduled previously. That is either 12am or 1am Pacific/West Coast (depending on Daylight Savings Time). If you wish to change this update schedule, you can do so by updating the following line in your `.github/workflows/main.yaml` file:
+
+```
+    - cron: '0 8 * * *'  # Runs at 8:00 AM UTC every day
+```
+
+The text `0 8 * * *` is what's called a "cron string" and it is a common way to tell computers when to perform automated tasks. This is a very powerful expression, but can be a little opaque. Fortunately, https://crontab.guru/ is an excellent resource for generating the correct cron string to represent whatever update schedule you want.
+
+Note that the cron string is processed by GitHub assuming it's in UTC time. This means the update time changes with respect to most American timezones whenever Daylight Savings Time begins or ends. Unfortunately, there's no way to change this, so it's recommended that you either pick an update time in the middle of the night where your readers won't notice if the comic uploads one hour earlier for half of the year, or change the cron string whenever Daylight Savings Time changes.
