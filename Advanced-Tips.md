@@ -186,3 +186,5 @@ This is fortunately very easy to do! You can use CSS to replace the `<h2>` tags 
     height: 100px;
 }
 ```
+
+You can do the same thing for the chapter link on the infinite scroll page using `#infinite-scroll-Chapter-3` instead.
