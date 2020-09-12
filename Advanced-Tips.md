@@ -3,6 +3,7 @@
 * [Changing your Website URL](#changing-your-website-url)
 * [Hosting comic_git Outside of GitHub Pages](#hosting-comic_git-outside-of-github-pages)
 * [Changing Archive Headers to Banner Images](#changing-archive-headers-to-banner-images)
+* [Scheduled Posts](#scheduled-posts)
 
 The tips and instructions given below are very useful for doing work on your website, but require more than the basic level of technical knowledge that's been required up to this point. You will need to be comfortable using unfamiliar programs or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
