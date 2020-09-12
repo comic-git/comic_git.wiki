@@ -41,6 +41,7 @@ Each of the sections and their options are described in more detail below.
 * [Transcripts](#transcripts)
   * [Enable transcripts](#enable-transcripts)
   * [Transcripts folder](#transcripts-folder)
+  * [Default language](#default-language)
 * [Google Analytics](#google-analytics)
   * [Tracking ID](#tracking-id)
 
@@ -173,6 +174,10 @@ If set to True, comic_git will attempt to create a Transcripts section below eve
 ### Transcripts folder
 
 If this value is empty, comic_git will search in each comic folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts. If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`.
+
+### Default language 
+
+If defined, any transcript *.txt file will be moved to the top of the list of transcripts, and thus will automatically be loaded whenever the comic page is loaded. The default value for this is "English".
 
 ## [Google Analytics]
 
