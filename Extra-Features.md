@@ -73,6 +73,6 @@ And you're done! Your RSS feed file will be created the next time you update you
 
 # Google Analytics
 
-comic_git supports Google Analytics right out of the box! After you've signed up for [Google Analytics]() and generated the tracking ID for your webpage (looks like this: UA-123456789-0), you just need to add it to the `Tracking ID` option in the `[Google Analytics]` section of your `comic_info.ini` file.
+comic_git supports Google Analytics right out of the box! After you've signed up for [Google Analytics](https://analytics.google.com/) and generated the tracking ID for your webpage (looks like this: UA-123456789-0), you just need to add it to the `Tracking ID` option in the `[Google Analytics]` section of your `comic_info.ini` file.
 
 Don't know what Google Analytics is or how to use it? [Google Analytics for Beginners](https://analytics.google.com/analytics/academy/course/6) has you covered!
