@@ -2,6 +2,10 @@
 
 Your first step should be to [check for errors when building your website](#Check-for-Errors-While-Building-Your-Site). Then, [check if your changes have been deployed to GitHub Pages yet](#Check-if-GitHub-Pages-Has-Deployed). Finally, you may just need to [force refresh your browser](#Force-Refresh-your-Browser) to see the changes.
 
+# How do I test my website before publishing it on GitHub Pages?
+
+The easiest way is to [build your website on your own computer](Advanced-Tips#building-your-website-on-your-own-pc). You can then [view that website on your own computer](Advanced-Tips#viewing-your-website-on-your-own-pc) as if it were a full webpage.
+
 # How do I change my comic URL/my GitHub username/the name of my webcomic repository?
 
 [Changing your Website URL](Advanced-Tips#changing-your-website-url) has you covered.
