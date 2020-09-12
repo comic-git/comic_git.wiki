@@ -172,7 +172,7 @@ After comic_git's scripts are run, your website is nothing more than HTML, CSS, 
 
 # Changing Archive Headers to Banner Images
 
-One option that's frequently requested by creators is being able to provide header images for their archive pages rather than the text-only headers that come default with comic_git.
+One option creators frequently request is providing header images for their archive pages rather than the default text-only headers that come with comic_git.
 
 This is fortunately very easy to do! You can use CSS to replace the `<h2>` tags that represent the headers with images! For example, if you create a `Ch3.png` file in the `/your_content/images/` directory, you can replace your "Chapter 3" header with the following CSS in `your_stylesheet.css`:
 
@@ -188,3 +188,5 @@ This is fortunately very easy to do! You can use CSS to replace the `<h2>` tags 
 ```
 
 You can do the same thing for the chapter link on the infinite scroll page using `#infinite-scroll-Chapter-3` instead.
+
+For both archive sections and infinite scroll links, be sure to set `width` and `height` to match the dimensions of the image you've provided.
