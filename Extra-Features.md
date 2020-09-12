@@ -1,5 +1,6 @@
 * [Adding Social Media Previews](#adding-social-media-previews)
 * [Adding an RSS feed](#adding-an-rss-feed)
+* [Google Analytics](#google-analytics)
 
 In previous pages, you've walked through how to make a very basic webcomic website using comic_git. However, comic_git supports many other features that are not described in the basic instructions. Some of these features were described in [Editing your Comic Info](Editing-your-Comic-Info) when the comic_info.ini file was described. More complex features are described below.
 
@@ -69,3 +70,9 @@ The most common way is to add a link in your Links Bar to the feed.xml file. The
 ## Publish your comic
 
 And you're done! Your RSS feed file will be created the next time you update your comic, and it will be kept automatically updated alongside your comic.
+
+# Google Analytics
+
+comic_git supports Google Analytics right out of the box! After you've signed up for [Google Analytics]() and generated the tracking ID for your webpage (looks like this: UA-123456789-0), you just need to add it to the `Tracking ID` option in the `[Google Analytics]` section of your `comic_info.ini` file.
+
+Don't know what Google Analytics is or how to use it? [Google Analytics for Beginners](https://analytics.google.com/analytics/academy/course/6) has you covered!
