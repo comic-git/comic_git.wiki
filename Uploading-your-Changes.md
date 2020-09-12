@@ -10,12 +10,6 @@ Open GitHub Desktop. You should notice that the main screen looks a little diffe
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/ready_to_commit.png"></kbd><br>
 
-> :warning: **DO NOT MOVE PAST THIS POINT IF YOU ARE NOT IN THE WORKING BRANCH**
->
-> As part of setup during [Downloading your Files](Downloading-your-Files), you should have switched your **Current branch** to **working**. If you haven't yet, you can do that now. Do not continue without switching to your **working** branch first! If you do, comic_git won't work and you won't know why!
->
-> If you do switch branches now, GitHub Desktop will pop up with a **Switch branches** dialog. Select **Bring my changes to working** and click the **Switch branch** button.
-
 The next step is to "commit" your changes. This converts your file changes into a little packet of data called a "commit" that will be uploaded to the server.
 
 Make sure the checkboxes next to the files you want to commit are selected. You can select some or all of the files for each commit, so it's easy to split up files between different commits.
