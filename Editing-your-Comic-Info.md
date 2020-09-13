@@ -169,7 +169,7 @@ If this is set to False, and a thumbnail or low quality image file already exist
 
 ## [RSS Feed]
 
-See [Adding an RSS Feed](Advanced-Tips#adding-an-rss-feed)
+See [Adding an RSS Feed](Extra-Features#Adding-an-RSS-Feed)
 
 ## [Transcripts]
 
