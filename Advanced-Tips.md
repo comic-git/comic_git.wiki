@@ -1,3 +1,5 @@
+[← Uploading your Changes](Uploading-your-Changes) | [FAQ →](FAQ)
+
 * [Building your Website on your own PC](#building-your-website-on-your-own-pc)
 * [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
 * [Changing your Website URL](#changing-your-website-url)
@@ -302,3 +304,5 @@ In addition to the above information, the information for the most recent comic 
 * **tags**: A list of the comic's Tags, as defined in the comic's `info.ini` file.
 * **post_html**: The contents of the `post.txt` file for the current comic, after being run through a Markdown parser to make it pure HTML.
 * **transcripts**: A dictionary of the transcripts for this comic, of the format `{"<language>": "<transcript text>"}`. See [this page](Extra-Features#transcripts) for more info.
+
+[← Uploading your Changes](Uploading-your-Changes) | [FAQ →](FAQ)
