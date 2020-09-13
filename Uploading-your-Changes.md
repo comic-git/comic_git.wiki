@@ -1,4 +1,4 @@
-[← Customizing your Website](Customizing-your-Website) | [Advanced Tips](Advanced-Tips) →
+[← Customizing your Website](Customizing-your-Website) | [Advanced Tips →](Advanced-Tips)
 
 So you've made some changes some files in your comic. Maybe you changed the comic name, or uploaded some comic files. You are ready to publish your changes to the web! This page will walk you through uploading any changes you've made to GitHub.
 
