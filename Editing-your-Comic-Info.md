@@ -97,7 +97,7 @@ All timezones found in the "TZ database name" column on [this page](https://en.w
 
 ### Comic domain (optional)
 
-If you are building your website locally, and you haven't configured a custom domain, you must set this so that comic_git knows what domain to use to build the URL to link to your comic, for the purposes of things like your RSS feed and your social media preview links. For more details, see [Building Your Website Locally](Advanced-Tips#building-your-website-on-your-own-pc).
+If you are building your website locally, and you haven't configured a custom domain, you must set this so that comic_git knows what domain to use to build the URL to link to your comic, for the purposes of things like your RSS feed and your social media preview links. For more details, see [Building your Website on your own PC](Advanced-Tips#building-your-website-on-your-own-pc).
 
 This option should include your website's entire domain, subdomain, and top-level domain. Do not include the slash at the end. You may include the "http://" or "https://" if you wish.
 
@@ -105,7 +105,7 @@ Examples: `http://ryanvilbrandt.github.io`, `www.tamberlanecomic.com`
 
 ### Comic subdirectory (optional)
 
-If you are building your website locally, and you have not set a custom domain, you must set this to the name of your GitHub repository. This allows most of the links on your website to function properly. For more details, see [Building Your Website Locally](Advanced-Tips#building-your-website-on-your-own-pc).
+If you are building your website locally, and you have not set a custom domain, you must set this to the name of your GitHub repository. This allows most of the links on your website to function properly. For more details, see [Building your Website on your own PC](Advanced-Tips#building-your-website-on-your-own-pc).
 
 This option should not include leading or trailing slashes.
 
