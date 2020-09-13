@@ -12,7 +12,7 @@ The easiest way to upload a new comic page is to first make a copy of an existin
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/adding_comic_pages/new_dir.png"></kbd><br>
 
-You can name the directory whatever you want, but be aware that it will show up in the URL for that page. E.g. **https://[username].github.io/[repo name]/comic/Page 1.html** 
+You can name the directory whatever you want, but be aware that it will show up in the URL for that page. E.g. **https://[username].github.io/[repo name]/comic/Page 1/** 
 
 Open the new directory you've created, and you should see a few files: `info.ini`, `post.txt`, and an image file.
 
