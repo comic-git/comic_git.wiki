@@ -12,7 +12,7 @@ The **comic_info.ini** file contains some site-wide info for your website, as we
 
 The **comics** directory is where you will put your comic pages. This is described more in [Adding Comic Pages](Adding-Comic-Pages).
 
-The **colors_and_layouts** and **images** folders are described in [Customizing your Webcomic](Customizing-your-Webcomic).
+The **colors_and_layouts** and **images** folders are described in [Customizing your Website](Customizing-your-Website).
 
 For guidance on more advanced changes available to you, see [Extra Features](Extra-Features) and [Advanced Tips](Advanced-Tips).
 
