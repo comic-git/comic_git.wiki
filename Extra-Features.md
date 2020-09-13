@@ -1,3 +1,5 @@
+[← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
+
 * [Adding Social Media Previews](#adding-social-media-previews)
 * [Adding an RSS feed](#adding-an-rss-feed)
 * [Google Analytics](#google-analytics)
@@ -87,3 +89,5 @@ For example, if you want to add an English transcript to your comic, you simply 
 Transcript files support [markdown](https://daringfireball.net/projects/markdown/syntax) and HTML syntax.
 
 For more options, like disabling transcripts, changing the transcripts folder, and the default language, see the [Editing your Comic Info](Editing-your-Comic-Info#transcripts) page.
+
+[← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
