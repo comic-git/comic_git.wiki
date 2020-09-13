@@ -143,7 +143,7 @@ Voila! Now as soon as you save changes to any of your website files, you should 
 
 # Changing your Website URL
 
-When you create your GitHub Pages website for the first time, its URL is decided by your GitHub username, and the name of the repo you've created. For example, if your username is `JacobWG`, and you named your repo `sample-comic`, then the URL for your website will be http://bigchungus.github.io/my_favorite_things/.
+When you create your GitHub Pages website for the first time, its URL is decided by your GitHub username, and the name of the repo you've created. For example, if your username is `JacobWG`, and you named your repo `sample-comic`, then the URL for your website will be http://JacobWG.github.io/sample-comic/.
 
 There are two ways to change the URL for your web page: Change your username/repo name, or assign a custom domain to your website.
 
