@@ -1,4 +1,4 @@
-[← Uploading your Changes](Uploading-your-Changes) | [FAQ →](FAQ)
+[← Extra Features](Extra-Features) | [FAQ →](FAQ)
 
 * [Building your Website on your own PC](#building-your-website-on-your-own-pc)
 * [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
@@ -305,4 +305,4 @@ In addition to the above information, the information for the most recent comic 
 * **post_html**: The contents of the `post.txt` file for the current comic, after being run through a Markdown parser to make it pure HTML.
 * **transcripts**: A dictionary of the transcripts for this comic, of the format `{"<language>": "<transcript text>"}`. See [this page](Extra-Features#transcripts) for more info.
 
-[← Uploading your Changes](Uploading-your-Changes) | [FAQ →](FAQ)
+[← Extra Features](Extra-Features) | [FAQ →](FAQ)
