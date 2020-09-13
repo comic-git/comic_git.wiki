@@ -276,7 +276,7 @@ Assuming you want to create your own Jinja2 templates (see [Customizing Your Web
 * **comic_title**: The comic name, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
 * **comic_author**: The comic name, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
 * **comic_description**: The comic description, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
-* **comic_url**: The URL of the homepage of your website, e.g. https://ryanvilbrandt.github.io/comic_git/. See [Changing You Website URL](Advanced-Tips#changing-your-website-url) for information about changing this value, or you host your webcomic from a [custom domain](#hosting-on-a-custom-domain).
+* **comic_url**: The URL of the homepage of your website, e.g. https://ryanvilbrandt.github.io/comic_git/. See [Changing You Website URL](Advanced-Tips#changing-your-website-url) for information about changing this value, or you can host your webcomic from a [custom domain](#moving-to-a-custom-domain).
 * **base_dir**: The base directory for your comic, aka your repository name while you're hosting from a GitHub Pages URL. It is important that all URLs that reference the root directory of your website use this variable, or have the correct root directory hardcoded in the template file.
 * **links**: The list of links that make up the Links Bar on your website, partially defined by the `[Links Bar]` section of the `comic_info.ini` file. This is a list of dictionaries, each with the format `{"name": "<link name>", "url": "<link url>"}`
 * **use_thumbnails**: The boolean value of the `Use thumbnails` option, and defined in the `[Archive]` section of the `comic_info.ini` file.
