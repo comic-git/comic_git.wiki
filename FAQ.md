@@ -1,3 +1,5 @@
+[← Advanced Tips](Advanced-Tips) | [Troubleshooting →](Troubleshooting)
+
 # I've installed GitHub Desktop. How do I use it to organize my comic files?
 
 GitHub Desktop is only used to publish your changes to GitHub, and thus to your website. All organization of your files will happen in the file browser on your PC (for Windows, that's File Explorer). However, comic_git makes this organization easy! Every comic page has its own folder, and every folder only needs a few files. See [Adding Comic Pages](Adding-Comic-Pages) for more information.
@@ -35,3 +37,5 @@ However, GitHub Pages has [limits](https://docs.github.com/en/github/working-wit
 I cannot stop you from publishing any content you want with comic_git. Whatever you do with my software is your own choice, and I promise no liability or responsibility on my part for your actions while using it.
 
 GitHub Pages' terms of use are a little more restrictive, however. [Their documentation goes into more detail here](https://docs.github.com/en/github/working-with-github-pages/about-github-pages#prohibited-uses), but porn, commercial websites, and illegal content are prohibited. If your website falls under any of those categories, you can still use comic_git [with another hosting service](Advanced-Tips#hosting-comic_git-outside-of-github-pages).
+
+[← Advanced Tips](Advanced-Tips) | [Troubleshooting →](Troubleshooting)
