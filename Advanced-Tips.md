@@ -199,7 +199,7 @@ In your repository, create a new file called `CNAME` with no extension. In the f
 
 ## Edit Your comic_info.ini
 
-Open `comic_info.ini` and add the `Comic domain` to the `[Comic Settings]` section with your new domain as its value. Add `Comic subdirectory` but leave the value blank. Example below:
+Open `comic_info.ini` and add the `Comic domain` option to the `[Comic Settings]` section with your new domain as its value. Add `Comic subdirectory` as well but leave the value blank. Example below:
 
 ```
 [Comic Settings]
