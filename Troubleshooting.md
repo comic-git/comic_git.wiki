@@ -1,3 +1,5 @@
+[← FAQ](FAQ) | [Home →](Home)
+
 # Checking the Progress of Your Deployment
 
 If your website doesn't update after you push a change, there's a chance something went wrong during the deployment to GitHub. There are a few things you should do:
@@ -64,3 +66,5 @@ Here you will see a list of all the times your repo has been deployed to GitHub 
 If you see a recent GitHub Pages deployment on this page but your website hasn't updated, it may be that your browser still has the old version cached, and you just need to force refresh your browser. The easiest way to do this is with Ctrl+F5. Otherwise, you may need to clear your browser's cache before refreshing the page.
 
 Here are instructions on how to do that in [Firefox](https://support.mozilla.org/en-US/kb/how-clear-firefox-cache), [Chrome](https://support.google.com/accounts/answer/32050), [Internet Explorer](https://support.microsoft.com/en-us/help/17438/windows-internet-explorer-view-delete-browsing-history), and [Microsoft Edge](https://support.microsoft.com/en-us/help/10607/microsoft-edge-view-delete-browser-history).
+
+[← FAQ](FAQ) | [Home →](Home)
