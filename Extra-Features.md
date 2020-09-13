@@ -75,7 +75,7 @@ comic_git includes support for transcripts on every comic page! Just drop your t
 
 For example, if you want to add an English transcript to your comic, you simply need to make a file named `English.txt` in the comic folder that contains the transcript text, and it will show up on the comic page when your website is built.
 
-Transcript files support [markdown](https://daringfireball.net/projects/markdown/syntax) and HTML syntax.
+Transcript files support [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML syntax.
 
 For more options, like disabling transcripts, changing the transcripts folder, and the default language, see the [Editing your Comic Info](Editing-your-Comic-Info#transcripts) page.
 
