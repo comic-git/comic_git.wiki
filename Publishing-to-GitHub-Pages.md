@@ -37,6 +37,6 @@ Clicking on that URL will take you to your website, hosted from your very own Gi
 > 
 > Your GitHub Pages URL is what you will need to give to anyone who wants to read your comic.
 > 
-> If you like, you can even [set a custom domain](Setting-a-Custom-Domain) rather than using the default one.
+> If you like, you can even [set a custom domain](Advanced-Tips#moving-to-a-custom-domain) rather than using the default one.
 
 [← Creating your own Repository](Creating-your-own-Repository) | [Installing GitHub Desktop →](Installing-GitHub-Desktop)
