@@ -14,6 +14,6 @@ GitHub Desktop will automatically download the repository to your computer. Once
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/no_changes.png"></kbd><br>
 
-That's it! You are now ready to make changes to create your own webcomic! [Editing your Website →](Editing-your-Website) will walk you through making changes to your website like changing the name and adding comic pages, and how to then upload those changes.
+That's it! You are now ready to make changes to create your own webcomic! [Editing your Website](Editing-your-Website) will walk you through making changes to your website like changing the name and adding comic pages, and how to then upload those changes.
 
 [← Installing GitHub Desktop](Installing-GitHub-Desktop) | [Editing your Website →](Editing-your-Website)
