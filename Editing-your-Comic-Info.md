@@ -65,9 +65,13 @@ A short, one-sentence description of your web comic. This will show up in your R
 
 When comic_git encounters a comic with a Post Date set in the future, it will not generate an HTML file for that particular comic. However, if someone understands the layout of comic_git and can guess the pattern you use for naming your comic pages, they can navigate to and pull down things like your comic image file and the meta data that goes with it (e.g., alt text, text post) before the comic is supposed to go live.
 
-If you set **Delete scheduled posts** to True, comic_git will delete the folder for all scheduled posts before it publishes to GitHub Pages. This will NOT delete the folder in the **working** branch, so you're not at risk of losing any work through normal use of comic_git.
+By default, this value is set to `Github`, meaning that the folders (and all image and data files in the folders) for your scheduled posts will be deleted only when built on GitHub. If you [build your website locally](Advanced-Tips#building-your-website-on-your-own-pc), these files will not be deleted. Note that **this only applies to the files published on GitHub Pages**. Your GitHub repository and your local copy will still have these files, so you are not at risk of losing any of your work.
 
-This value defaults to False, because it is possible to run the script that builds your website on your local machine (see [Generating your Website Yourself](Generating-your-Website-Yourself)), which increases the risk of irretrievably losing data if this option isn't changed before building locally.
+If you set this value to `Always`, the folders for your scheduled posts will be deleted whenever the website is built, even if it's built locally. This can be useful if you are [deploying your website somewhere other than GitHub Pages](Advanced-Tips#hosting-comic_git-outside-of-github-pages), but it is risky as you risk losing some work.
+
+> ℹ️ Hiding Your Comic
+> 
+> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
 
 ### Date format
 
