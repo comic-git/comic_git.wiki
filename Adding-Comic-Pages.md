@@ -73,7 +73,7 @@ You can even embed images in this page, like so:
 ```
 Sorry, guys, I'm sick so no comic today. Please enjoy a sad panda instead.
 
-<img src="your_content/images/sad_panda.png">
+<img src="../../your_content/images/sad_panda.png">
 ```
 
 And you're done! You've now created your first comic page! If you like, you can [upload your changes now and see them on the web](Uploading-your-Changes). Or if you prefer, you can first spend some time [changing the colors, images, and other layout of your website](Customizing-your-Website).
