@@ -11,25 +11,14 @@ In previous pages, you've walked through how to make a very basic webcomic websi
 
 Have you ever shared a link on Facebook, Twitter, Discord, etc. and a preview of the page appeared below the link? You can do the same thing with your comic!
 
-The method of doing this is defined by the [Open Graph Protocol](https://ogp.me/). Unfortunately, the method by which comic_git loads its data means this cannot be done automatically for you. Fortunately, adding this info to your own comic is very simple.
+The method of doing this is defined by the [Open Graph Protocol](https://ogp.me/). comic_git provides some OGP data for every one of your pages by default. However, the one thing it can't automatically create for you is a preview image.
 
-You will have to edit your index.html file and add a `prefix` attribute to the `html` tag, as well as several `meta` tags in the `head` block defining the metadata. It will look something like below:
+A preview image is the small image that shows up alongside the title and description of a link that shows up as part of the link preview, usually 100px wide and 100px high. To create your own preview image, create a file named `preview_image.png` and put it in the `your_content/images/` directory. If your preview image's dimensions are different than 100px by 100px, you must edit the following lines in the `src/templates/base.tpl` file.
 
 ```
-<html lang="en" prefix="og: http://ogp.me/ns#">
-<head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="dont_touch_this/css/style.css">
-    <meta property="og:title" content="My Comic" />
-    <meta property="og:description" content="A comic I decided to make because I was bored" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://username.github.io/comic_name/" />
-    <meta property="og:image" content="https://username.github.io/comic_name/your_content/images/preview_image.png" />
     <meta property="og:image:width" content="100px" />
     <meta property="og:image:height" content="100px" />
 ```
-
-`og:image` should be a small image to represent the webcomic at a glance, often a close-up of the main character or the logo. If you want it to be a thumbnail of the current comic page, you will need to make the file yourself and upload it to a static location, for example `your_content/images/latest_comic_thumbnail.png`.
 
 You can see an example of how the preview of your comic will be presented by plugging your URL into [Facebook's Sharing Debugger](https://developers.facebook.com/tools/debug/sharing/).
 
