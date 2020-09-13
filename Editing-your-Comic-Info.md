@@ -69,9 +69,11 @@ By default, this value is set to `Github`, meaning that the folders (and all ima
 
 If you set this value to `Always`, the folders for your scheduled posts will be deleted whenever the website is built, even if it's built locally. This can be useful if you are [deploying your website somewhere other than GitHub Pages](Advanced-Tips#hosting-comic_git-outside-of-github-pages), but it is risky as you risk losing some work.
 
-> ℹ️ Hiding Your Comic
+> ℹ️ Hiding Your Scheduled Posts
 > 
-> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
+> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. 
+> 
+> To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
 
 ### Date format
 
