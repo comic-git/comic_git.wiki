@@ -14,6 +14,16 @@ The easiest way is to [build your website on your own computer](Advanced-Tips#bu
 
 [Changing your Website URL](Advanced-Tips#changing-your-website-url) has you covered.
 
+# I'm reading through comic_git's template files trying to understand how it works, but these files are too confusing!
+
+The templates in `src/templates/` make use of a somewhat advanced feature of Jinja2 that lets them "extend" the base.tpl template. This makes it easier for me to manage and update these files for core comic_git, but can make them difficult for Jinja2 novices to understand and edit if they want to make more complicated changes to their website than the base comic_git functions allow.
+
+I've included simplified version of the comic.tpl file at `src/extras/comic_minimal.tpl` for anyone who wants to edit their comic page and start from a cleaner slate. This same file can also be used to create other custom pages by replacing everything in the `container` div and writing either plain HTML or your own Jinja2 template. Though if you do that, I request that you please keep the `powered-by` div at the bottom so people know how to make their own cool web comics just like you did. 😃
+
+# I don't want my webcomic's home page to be the latest comic. How do I change that?
+
+I've created a sample, very simple landing page at `src/extras/index_home_page.tpl`. To use this page instead of your latest comic page as your website's home page, delete the existing `index.tpl` file in the `src/templates/` directory, copy `src/extras/index_home_page.tpl` into the `src/templates/` directory, and rename it to `index.tpl`. This file is very straightforward (compared to the rest of comic_git's template files) and should hopefully be enough to get you started with making your own custom home page!
+
 # Are there any size/traffic limits on comic_git?
 
 comic_git itself is highly performant. For a small webcomic, it will build the whole site in less than a second. For a major webcomic with over 200 pages, its build time has been known to range from 1 second to 10 seconds, depending on computer load at the time. In terms of serving the website, that is entirely reliant on the abilities of the web server comic_git is hosted on.
