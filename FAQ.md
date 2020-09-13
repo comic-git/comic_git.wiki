@@ -6,7 +6,7 @@ GitHub Desktop is only used to publish your changes to GitHub, and thus to your 
 
 # I pushed my comic update to GitHub, but it's not showing up on my GitHub Page.
 
-Your first step should be to [check for errors when building your website](#Check-for-Errors-While-Building-Your-Site). Then, [check if your changes have been deployed to GitHub Pages yet](#Check-if-GitHub-Pages-Has-Deployed). Finally, you may just need to [force refresh your browser](#Force-Refresh-your-Browser) to see the changes.
+Your first step should be to [check for errors when building your website](Troubleshooting#Check-for-Errors-While-Building-Your-Site). Then, [check if your changes have been deployed to GitHub Pages yet](Troubleshooting#Check-if-GitHub-Pages-Has-Deployed). Finally, you may just need to [force refresh your browser](Troubleshooting#Force-Refresh-your-Browser) to see the changes.
 
 # How do I test my website before publishing it on GitHub Pages?
 
