@@ -66,7 +66,7 @@ Thanks again to Chaon for letting me use Cur in his Patreon cameo!
 
 This is the file where you put any text that accompanies your comic upload, like a few snarky comments, or perhaps a news post update. This file supports both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting including any CSS or Javascript you may want to add.
 
-Note that all paragraphs must have two line breaks (e.g. a blank line) between them. Single line breaks will be ignored and converted into spaces.
+Note that all paragraphs must have two line breaks (i.e. a blank line) between them. Single line breaks will be ignored and converted into spaces.
 
 You can even embed images in this page, like so:
 
