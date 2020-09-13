@@ -1,6 +1,7 @@
 * [Building your Website on your own PC](#building-your-website-on-your-own-pc)
 * [Viewing your Website on your own PC](#viewing-your-website-on-your-own-pc)
 * [Changing your Website URL](#changing-your-website-url)
+* [Moving to a Custom Domain](#moving-to-a-custom-domain)
 * [Hosting comic_git Outside of GitHub Pages](#hosting-comic_git-outside-of-github-pages)
 * [Changing Archive Headers to Banner Images](#changing-archive-headers-to-banner-images)
 * [Scheduled Posts](#scheduled-posts)
@@ -163,6 +164,49 @@ Changing the name of your webcomic's repository will change the last part of you
 The very first option on the right will show your repo name. Click in the text box, make your desired changes, then click **Rename**.
 
 <img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change-reponame-02.png">
+
+# Moving to a Custom Domain
+
+At some point, you will likely want to your reader to not having to visit github.io to view your comic, but rather provide your own customer URL. Fortunately, GitHub Pages supports this! 
+
+## Change your GitHub Pages Settings
+
+First, go to the Settings page of your repository.
+
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/settings.png">
+
+Scroll down to the GitHub Pages section on this page, and find the Custom Domain option. 
+
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/custom_domain.png">
+
+Fill out the text field for the Custom Domain to match whatever custom domain you want to assign to your website, then click Save.
+
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/set_custom_domain.png">
+
+The page will reload with a blue banner that says `Custom domain "<domain name>" saved.`
+
+Scroll down to the GitHub Pages section. You may see a yellow banner with an informational message about your domain like below:
+
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/custom_domain_is_set.png">
+
+Do whatever you need to do with your registrar to resolve any issues listed here. GitHub provides support articles for this process here: https://docs.github.com/en/github/working-with-github-pages/configuring-a-custom-domain-for-your-github-pages-site
+
+Any further issues you have with this process is beyond the extent of this document. Good luck and godspeed.
+
+## Create a CNAME file in your Repository 
+
+In your repository, create a new file called `CNAME` with no extension. In the file, add only a single line with your new domain, e.g. `www.epilepsystories.com`
+
+## Edit Your comic_info.ini
+
+Open `comic_info.ini` and add the `Comic domain` to the `[Comic Settings]` section with your new domain as its value. Add `Comic subdirectory` but leave the value blank. Example below:
+
+```
+[Comic Settings]
+Comic domain = www.epilepsystories.com
+Comic subdirectory = 
+...
+```
 
 # Hosting comic_git Outside of GitHub Pages
 
