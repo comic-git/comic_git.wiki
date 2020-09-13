@@ -66,7 +66,7 @@ Once the favicon is generated, make sure it's named `favicon.ico` and replace th
 
 # Creating your own Webpages
 
-The index, archive, and tagged pages are fine and dandy, but you'll probably want extra web pages on your site. Doing so is relatively easy. The simplest method is to create a regular page out of HTML, place it in the `src/templates/` directory, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = `.
+The index, archive, and tagged pages are fine and dandy, but you'll probably want extra web pages on your site. Doing so is relatively easy. The simplest method is to create a regular page out of HTML, place it in the `src/templates/` directory, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = Cast Page`.
 
 However, if you wish to make use of the true power of comic_git, you'll want to make a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful tool that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
 
