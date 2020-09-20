@@ -19,12 +19,12 @@ Each of the sections and their options are described in more detail below.
   * [Author](#author)
   * [Description](#description)
 * [Comic Settings](#comic-settings)
-  * [Delete scheduled posts](#delete-scheduled-posts)
   * [Date format](#date-format)
   * [Timezone](#timezone)
   * [Comic domain](#comic-domain-optional)
   * [Comic subdirectory](#comic-subdirectory-optional)
   * [Use https when building comic URL](#use-https-when-building-comic-URL-optional)
+  * [Delete scheduled posts](#delete-scheduled-posts-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -60,22 +60,6 @@ Whatever name or credit you wish to give for the creation of your comic. It can 
 A short, one-sentence description of your web comic. This will show up in your RSS feed and social media previews.
 
 ## [Comic Settings]
-
-### Delete scheduled posts
-
-When comic_git encounters a comic with a Post Date set in the future, it will not generate an HTML file for that particular comic. However, if someone understands the layout of comic_git and can guess the pattern you use for naming your comic pages, they can navigate to and pull down things like your comic image file and the meta data that goes with it (e.g., alt text, text post) before the comic is supposed to go live.
-
-By default, this value is set to `Github`, meaning that the folders (and all image and data files in the folders) for your scheduled posts will be deleted only when built on GitHub. If you [build your website locally](Advanced-Tips#building-your-website-on-your-own-pc), these files will not be deleted. Note that **this only applies to the files published on GitHub Pages**. Your GitHub repository and your local copy will still have these files, so you are not at risk of losing any of your work.
-
-If you set this value to `Always`, the folders for your scheduled posts will be deleted whenever the website is built, even if it's built locally. This can be useful if you are [deploying your website somewhere other than GitHub Pages](Advanced-Tips#hosting-comic_git-outside-of-github-pages), but it is risky as you risk losing some work.
-
-For more information about scheduled posts, like when comic_git automatically rebuilds your website, see the [Advanced Tips](Advanced-Tips#scheduled-posts) page.
-
-> ℹ️ Hiding Your Scheduled Posts
-> 
-> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. 
-> 
-> To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
 
 ### Date format
 
@@ -116,6 +100,20 @@ Examples: `comic_git`, `tamberlane`
 ### Use https when building comic URL (optional)
 
 If you are building your website locally, or you've set up a custom domain, setting this to `True` will force any URLs pointing to your website to use `https://` instead of `http://`.
+
+### Delete scheduled posts
+
+When comic_git encounters a comic with a Post Date set in the future, it will not generate an HTML file for that particular comic. However, if someone understands the layout of comic_git and can guess the pattern you use for naming your comic pages, they can navigate to and pull down things like your comic image file and the meta data that goes with it (e.g., alt text, text post) before the comic is supposed to go live.
+
+When the comic_git build script is run on GitHub, it's run with the command line argument `--delete-scheduled-posts`, which means the folders (and all image and data files in the folders) for your scheduled posts will be deleted when built on GitHub. If you [build your website locally](Advanced-Tips#building-your-website-on-your-own-pc) and wish to delete these files when running build_site.py, you can either set this option in comic_info.ini, or use the `--delete-scheduled-posts` command line argument.
+
+For more information about scheduled posts, like when comic_git automatically rebuilds your website, see the [Advanced Tips](Advanced-Tips#scheduled-posts) page.
+
+> ℹ️ Hiding Your Scheduled Posts
+> 
+> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. 
+> 
+> To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
 
 ## [Pages]
 
