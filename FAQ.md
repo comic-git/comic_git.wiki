@@ -38,4 +38,10 @@ I cannot stop you from publishing any content you want with comic_git. Whatever 
 
 GitHub Pages' terms of use are a little more restrictive, however. [Their documentation goes into more detail here](https://docs.github.com/en/github/working-with-github-pages/about-github-pages#prohibited-uses), but porn, commercial websites, and illegal content are prohibited. If your website falls under any of those categories, you can still use comic_git [with another hosting service](Advanced-Tips#hosting-comic_git-outside-of-github-pages).
 
+# I just realized that people can see pages before they are posted to my website by going to my GitHub repository! Can I make my GitHub repository private and still publish my website to GitHub Pages?
+
+You absolutely can! However, publishing a private GitHub repo is not an option available on a free GitHub account. To do this, you will need to update your account to a [GitHub Pro](https://github.com/account/upgrade) account. This only costs $4 per month, and if you compare this to equivalent services you'd be using otherwise, like Squarespace at $12 per month, it's very affordable. 
+
+Follow [these instructions](Advanced-Tips#switching-from-a-public-to-a-private-repo) to switch your repository from Public to Private. You can even [use a hosting service other than GitHub Pages](Advanced-Tips#hosting-comic_git-outside-of-github-pages) if you prefer, to avoid having to upgrade to GitHub Pro.
+
 [← Advanced Tips](Advanced-Tips) | [Troubleshooting →](Troubleshooting)
