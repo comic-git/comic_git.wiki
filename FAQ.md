@@ -1,5 +1,15 @@
 [← Advanced Tips](Advanced-Tips) | [Troubleshooting →](Troubleshooting)
 
+* [I've installed GitHub Desktop. How do I use it to organize my comic files?](#ive-installed-github-desktop-how-do-i-use-it-to-organize-my-comic-files)
+* [I pushed my comic update to GitHub, but it's not showing up on my GitHub Page.](#i-pushed-my-comic-update-to-github-but-its-not-showing-up-on-my-github-page)
+* [How do I test my website before publishing it on GitHub Pages?](#how-do-i-test-my-website-before-publishing-it-on-github-pages)
+* [How do I change my comic URL/my GitHub username/the name of my webcomic repository?](#how-do-i-change-my-comic-urlmy-github-usernamethe-name-of-my-webcomic-repository)
+* [I'm reading through comic_git's template files trying to understand how it works, but these files are too confusing!](#im-reading-through-comic_gits-template-files-trying-to-understand-how-it-works-but-these-files-are-too-confusing)
+* [I don't want my webcomic's home page to be the latest comic. How do I change that?](#i-dont-want-my-webcomics-home-page-to-be-the-latest-comic-how-do-i-change-that
+* [Are there any size/traffic limits on comic_git?](#are-there-any-sizetraffic-limits-on-comic_git)
+* [Can I host smut/classy erotica/get-rich-quick scheme/something illegal with comic_git?](#can-i-host-smutclassy-eroticaget-rich-quick-schemesomething-illegal-with-comic_git)
+* [I just realized that people can see pages before they are posted to my website by going to my GitHub repository! Can I make my GitHub repository private and still publish my website to GitHub Pages?](#i-just-realized-that-people-can-see-pages-before-they-are-posted-to-my-website-by-going-to-my-github-repository-can-i-make-my-github-repository-private-and-still-publish-my-website-to-github-pages)
+
 # I've installed GitHub Desktop. How do I use it to organize my comic files?
 
 GitHub Desktop is only used to publish your changes to GitHub, and thus to your website. All organization of your files will happen in the file browser on your PC (for Windows, that's File Explorer). However, comic_git makes this organization easy! Every comic page has its own folder, and every folder only needs a few files. See [Adding Comic Pages](Adding-Comic-Pages) for more information.
