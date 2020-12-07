@@ -5,7 +5,7 @@
 * [How do I test my website before publishing it on GitHub Pages?](#how-do-i-test-my-website-before-publishing-it-on-github-pages)
 * [How do I change my comic URL/my GitHub username/the name of my webcomic repository?](#how-do-i-change-my-comic-urlmy-github-usernamethe-name-of-my-webcomic-repository)
 * [I'm reading through comic_git's template files trying to understand how it works, but these files are too confusing!](#im-reading-through-comic_gits-template-files-trying-to-understand-how-it-works-but-these-files-are-too-confusing)
-* [I don't want my webcomic's home page to be the latest comic. How do I change that?](#i-dont-want-my-webcomics-home-page-to-be-the-latest-comic-how-do-i-change-that
+* [I don't want my webcomic's home page to be the latest comic. How do I change that?](#i-dont-want-my-webcomics-home-page-to-be-the-latest-comic-how-do-i-change-that)
 * [Are there any size/traffic limits on comic_git?](#are-there-any-sizetraffic-limits-on-comic_git)
 * [Can I host smut/classy erotica/get-rich-quick scheme/something illegal with comic_git?](#can-i-host-smutclassy-eroticaget-rich-quick-schemesomething-illegal-with-comic_git)
 * [I just realized that people can see pages before they are posted to my website by going to my GitHub repository! Can I make my GitHub repository private and still publish my website to GitHub Pages?](#i-just-realized-that-people-can-see-pages-before-they-are-posted-to-my-website-by-going-to-my-github-repository-can-i-make-my-github-repository-private-and-still-publish-my-website-to-github-pages)
