@@ -236,7 +236,7 @@ After that, go to your **Settings** page, and scroll all the way to the bottom t
 
 This will pop up a dialog asking you to select Public or Private. 
 
-<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change_visibility_dialog.png">
+<img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/change_visibility_dialog.png" width="400px">
 
 When you select Private, many scary warnings will pop up underneath, the most disturbing of which is "You will permanently lose all pages published from this repository." This just means that the copy of your website that's currently uploaded to GitHub Pages will be deleted, and you'll just need to reenable [Publishing to GitHub Pages](Publishing-to-GitHub-Pages) afterwards. However, this means you should go through this process when you're unlikely to have many people trying to read your comic.
 
