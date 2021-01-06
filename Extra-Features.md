@@ -4,6 +4,7 @@
 * [Adding an RSS feed](#adding-an-rss-feed)
 * [Google Analytics](#google-analytics)
 * [Transcripts](#transcripts)
+* [Themes](#themes)
 
 In previous pages, you've walked through how to make a very basic webcomic website using comic_git. However, comic_git supports many other features that are not described in the basic instructions. Some of these features were described in [Editing your Comic Info](Editing-your-Comic-Info) when the comic_info.ini file was described. More complex features are described below.
 
@@ -78,5 +79,9 @@ For example, if you want to add an English transcript to your comic, you simply 
 Transcript files support [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML syntax.
 
 For more options, like disabling transcripts, changing the transcripts folder, and the default language, see the [Editing your Comic Info](Editing-your-Comic-Info#transcripts) page.
+
+# Themes
+
+TBC
 
 [← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
