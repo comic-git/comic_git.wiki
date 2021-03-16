@@ -72,4 +72,6 @@ However, if you wish to make use of the true power of comic_git, you'll want to 
 
 The easiest way to make your own Jinja template is to copy an existing template file like `comic.tpl`, rename it, edit it to what you like, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. 
 
+For more information on the details of Jinja and the variables available to your templates when they're built, see [Advanced Tips](Advanced-Tips#the-power-of-jinja2).
+
 [← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
