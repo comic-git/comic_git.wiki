@@ -1,6 +1,6 @@
 [← Customizing your Website](Customizing-your-Website) | [Extra Features →](Extra-Features)
 
-So you've made some changes some files in your comic. Maybe you changed the comic name, or uploaded some comic files. You are ready to publish your changes to the web! This page will walk you through uploading any changes you've made to GitHub.
+So you've made some changes to some files in your comic. Maybe you changed the comic name, or uploaded some comic files. You are ready to publish your changes to the web! This page will walk you through uploading any changes you've made to GitHub.
 
 > :information_source: Note
 >
