@@ -175,7 +175,7 @@ See [Adding an RSS Feed](Extra-Features#Adding-an-RSS-Feed)
 
 ### Enable transcripts
 
-If set to True, comic_git will attempt to create a Transcripts section below every comic that has transcripts files provided for it. A transcript file is a text file with the name of the language as its filename, e.g. `English.txt`. The transcript file can contain plain text, unicode (for those fancy accents and non-roman alphabets) and HTML tags.
+If set to True, comic_git will attempt to create a Transcripts section below every comic that has transcripts files provided for it. A transcript file is a text file with the name of the language as its filename, e.g. `English.txt`. The transcript file can contain plain text, unicode (for those fancy accents and non-roman alphabets), HTML tags, and Markdown.
 
 ### Transcripts folder
 
