@@ -52,7 +52,7 @@ When you're done, save and close `info.ini`.
 
 > :information_source: **Scheduled Posts**
 > 
-> Any comic with a Post Date set in the future (according to the [Timezone](Editing-your-Comic-Info#timezone) you have set in your comic_info.ini file) will be "scheduled" for later, meaning it will not be published at that point in time. By default, comic_git automatically reruns every morning at 8am UTC to publish any scheduled posts that might need to be created. See the [Scheduled Posts](Advanced-Tips#scheduled-posts) for more information, including how to change when comic_git rechecks the scheduled posts.
+> Any comic with a Post Date set in the future (according to the [Timezone](Editing-your-Comic-Info#timezone) you have set in your comic_info.ini file) will be "scheduled" for later, meaning it will not be published at that point in time. By default, comic_git automatically reruns every morning at 8am UTC to publish any scheduled posts that might need to be created. See the [Scheduled Posts](Advanced-Tips#scheduled-posts) section for more information, including how to change when comic_git rechecks the scheduled posts.
 
 # News Post
 
