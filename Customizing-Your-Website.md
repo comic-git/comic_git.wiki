@@ -36,7 +36,7 @@ Next, open up `your_content/colors_and_layout/your_stylesheet.css` and put the f
 @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 ```
 
-After that, that font is accessible by any of the CSS styles in `your_stylesheet.css`! You can apply it to the all text in your <body> tag, for example (that's the main text on your website):
+After that, that font is accessible by any of the CSS styles in `your_stylesheet.css`! You can apply it to all the text in your &lt;body&gt; tag, for example (that's the main text on your website):
 
 ```
 body {
