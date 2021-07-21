@@ -308,7 +308,7 @@ Assuming you want to create your own Jinja2 templates (see [Customizing Your Web
 * **google_analytics_id**: Your Google Analytics Tracking ID, as defined in the `[Google Analytics]` section of the `comic_info.ini` file. If it's not defined, this value will be an empty string.
 * **page_title**: The title of the page, as defined in the `[Pages]` section of the `comic_info.ini` file. See [this page](Editing-your-Comic-Info#pages) for more information.
 
-In addition to the above information, the information for the most recent comic page is also passed to every template as its built. The values below are specific to that comic page, and can be used for things like creating a landing page that shows the first comic image or even just the title and post date. This is also the same data provided in each `comic_dict` object in the `storylines` variable, described above.
+In addition to the above information, the information for the most recent comic page is also passed to every template as it's built. The values below are specific to that comic page, and can be used for things like creating a landing page that shows the first comic image or even just the title and post date. This is also the same data provided in each `comic_dict` object in the `storylines` variable, described above.
 
 * **page_name**: The unique identifier for the given comic page. This matches the name of the folder the comic is in, and the value in the URL for that comic page, e.g. `001` in `https://ryanvilbrandt.github.io/comic_git/comic/001/`
 * **filename**: The filename for the comic image file, as defined in the comic's `info.ini` file.
