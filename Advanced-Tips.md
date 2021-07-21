@@ -170,7 +170,7 @@ The very first option on the right will show your repo name. Click in the text b
 
 # Moving to a Custom Domain
 
-At some point, you will likely want to your reader to not having to visit github.io to view your comic, but rather provide your own customer URL. Fortunately, GitHub Pages supports this! 
+At some point, you will likely want to your reader to not having to visit github.io to view your comic, but rather provide your own custom URL. Fortunately, GitHub Pages supports this! 
 
 ## Change your GitHub Pages Settings
 
