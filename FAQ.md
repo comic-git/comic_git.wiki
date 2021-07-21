@@ -30,7 +30,7 @@ The easiest way is to [build your website on your own computer](Advanced-Tips#bu
 
 The templates in `src/templates/` make use of a somewhat advanced feature of Jinja2 that lets them "extend" the base.tpl template. This makes it easier for me to manage and update these files for core comic_git, but can make them difficult for Jinja2 novices to understand and edit if they want to make more complicated changes to their website than the base comic_git functions allow.
 
-I've included simplified version of the comic.tpl file at `src/extras/comic_minimal.tpl` for anyone who wants to edit their comic page and start from a cleaner slate. This same file can also be used to create other custom pages by replacing everything in the `container` div and writing either plain HTML or your own Jinja2 template. Though if you do that, I request that you please keep the `powered-by` div at the bottom so people know how to make their own cool web comics just like you did. 😃
+I've included a simplified version of the comic.tpl file at `src/extras/comic_minimal.tpl` for anyone who wants to edit their comic page and start from a cleaner slate. This same file can also be used to create other custom pages by replacing everything in the `container` div and writing either plain HTML or your own Jinja2 template. Though if you do that, I request that you please keep the `powered-by` div at the bottom so people know how to make their own cool web comics just like you did. 😃
 
 # I don't want my webcomic's home page to be the latest comic. How do I change that?
 
