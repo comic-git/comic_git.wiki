@@ -16,7 +16,7 @@ I've put the most basic and (hopefully) easy to understand settings in this file
 
 If you wish to change more complex things like the spacing between different elements in your website, you can look at `/src/css/style.css`. This contains all the style definitions that are less clear-cut or changing them and making them look good takes a lot of trial and error.
 
-If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the files in the `src/views/` directory directly. These are what's called [Jinja2 templates](https://jinja.palletsprojects.com/en/2.11.x/templates/), and they're used by the comic_git Python script to generate the HTML files you see when your website is fully published. 
+If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! However, that will require editing the files in the `src/views/` directory directly. These are what's called [Jinja2 templates](https://jinja.palletsprojects.com/en/2.11.x/templates/), and they're used by the comic_git Python script to generate the HTML files you see when your website is fully published. See the [Advanced Tips](https://github.com/ryanvilbrandt/comic_git/wiki/Advanced-Tips#the-power-of-jinja2) section for more information on how to edit these templates.
 
 # Adding a New Font
 
