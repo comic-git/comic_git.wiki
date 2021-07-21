@@ -240,7 +240,7 @@ This will pop up a dialog asking you to select Public or Private.
 
 When you select Private, many scary warnings will pop up underneath, the most disturbing of which is "You will permanently lose all pages published from this repository." This just means that the copy of your website that's currently uploaded to GitHub Pages will be deleted, and you'll just need to reenable [Publishing to GitHub Pages](Publishing-to-GitHub-Pages) afterwards. However, this means you should go through this process when you're unlikely to have many people trying to read your comic.
 
-To finish converting your repo to a private one, type your username and repo name into the text box at the bottom of the dialog and click the "I understand, change repository visibility." button to confirm. Then reenable GitHub Pages on your repository, and you're done!
+To finish converting your repo to a private one, type your username and repo name into the text box at the bottom of the dialog and click the "I understand, change repository visibility." button to confirm. Then [reenable GitHub Pages on your repository](https://github.com/ryanvilbrandt/comic_git/wiki/Publishing-to-GitHub-Pages), and you're done!
 
 # Changing Archive Headers to Banner Images
 
