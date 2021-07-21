@@ -310,7 +310,7 @@ Assuming you want to create your own Jinja2 templates (see [Customizing Your Web
 
 In addition to the above information, the information for the most recent comic page is also passed to every template as its built. The values below are specific to that comic page, and can be used for things like creating a landing page that shows the first comic image or even just the title and post date. This is also the same data provided in each `comic_dict` object in the `storylines` variable, described above.
 
-* **page_name**: The unique identifier for the given comic page. This matches name of the folder the comic is in, and the value in the URL for that comic page, e.g. `001` in `https://ryanvilbrandt.github.io/comic_git/comic/001/`
+* **page_name**: The unique identifier for the given comic page. This matches the name of the folder the comic is in, and the value in the URL for that comic page, e.g. `001` in `https://ryanvilbrandt.github.io/comic_git/comic/001/`
 * **filename**: The filename for the comic image file, as defined in the comic's `info.ini` file.
 * **comic_path**: The path of the comic image file, of the format `your_content/comics/<page_name>/<filename>`.
 * **thumbnail_path**: The path to find the thumbnail of the comic image, if it exists. See [this page](https://github.com/ryanvilbrandt/comic_git/wiki/Editing-your-Comic-Info#use-thumbnails) for more information.
