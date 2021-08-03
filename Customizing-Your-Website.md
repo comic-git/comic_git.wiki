@@ -1,10 +1,10 @@
 [← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
 
-# Creating a Banner Image
+# Editing Your Comic's Homepage
 
-The first thing your users see when they come to your website is the banner at the top of the screen. You should probably make one of your own. When you do, save it as a PNG, name it "banner.png", and copy it into the `your_content/images/` folder. That filename is case-sensitive, so make sure you name it exactly that.
+By default, comic_git comes with a landing page that is more useful for people visiting comic_git itself rather than your personal webcomic. One of the first things you'll want to do is edit this page to your preferred message for new visitors.
 
-This `images` folder is for your own personal use. It's recommended that you put any images here that you want to use in other parts of your website, like a cast page or your text posts.
+To do so, open up `your_content/home page.txt` in any text editor. You can include any HTML here that you want, though it's recommended you provide links to both your first and last pages of your comic at least.
 
 # Editing the Colors and Layout of your Website
 
@@ -47,6 +47,12 @@ You can also use font files that you have downloaded or created. For example, if
 ```
 @import url('../../../fonts/Roboto.ttf');
 ```
+
+# Creating a Banner Image
+
+The first thing your users see when they come to your website is the banner at the top of the screen. You should probably make one of your own. When you do, save it as a PNG, name it "banner.png", and copy it into the `your_content/images/` folder. That filename is case-sensitive, so make sure you name it exactly that.
+
+This `images` folder is for your own personal use. It's recommended that you put any images here that you want to use in other parts of your website, like a cast page or your text posts.
 
 # Adding Text Before or After Each Comic Post
 
