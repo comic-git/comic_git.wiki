@@ -54,7 +54,7 @@ To let other websites access your feed.xml file, you need to set a Theme for you
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/advanced_tips/choose_a_theme.png"></kbd><br>
 
-It doesn't matter what theme you choose, as it is not used by comic_git, but for some weird reason GitHub Pages requires it anyways to properly serve your feed.xml file.
+This choice is unrelated to the [Theme](#themes) you chose in the comic_info.ini file, if any. It doesn't matter what theme you choose, as it is not used by comic_git, but for some weird reason GitHub Pages requires it anyways to properly serve your feed.xml file.
 
 ## Add a way for users to subscribe to your feed
 
@@ -82,6 +82,22 @@ For more options, like disabling transcripts, changing the transcripts folder, a
 
 # Themes
 
-TBC
+The default layout and features of comic_git are intended to appeal to as many people as possible, but if you really get into customizing your website to fit your needs, you'll probably want to modify the pages themselves, or even add extra pages. This is where themes come in.
+
+comic_git has a default theme, which can be found at `/your_content/themes/default/`. Initially, this folder contains just the `stylesheet.css` file in the `css` directory, which defines things like the colors and fonts of your website, and the `index.tpl` file in the `templates` directory, which defines the text shown on the website's homepage. However, this folder can be used to make even bigger changes to your website.
+
+## Editing Existing Pages
+
+Let's say you wanted to edit the layout of your comic pages. Perhaps to do something like... I don't know... put a Hypno Toad gif between the Previous and Next links. Whatever, man, it's your web comic. Do what you want.
+
+To do this, you'll want to find the template file for this page in `/src/templates/`. Then find the file you want to change (for comic pages it's comic.tpl, for the archive page it's archive.tpl, etc). Create a `templates` folder in the `/your_content/themes/default/` directory, and copy that file there. You can then make any edits to that file, and it will override the file in `/src/templates/`. 
+
+Doing so is relatively easy. The simplest method is to create a regular page out of HTML, place it in the `src/templates/` directory, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = Cast Page`.
+
+However, if you wish to make use of the true power of comic_git, you'll want to make a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful tool that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
+
+The easiest way to make your own Jinja template is to copy an existing template file like `comic.tpl`, rename it, edit it to what you like, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. 
+
+For more information on the details of Jinja and the variables available to your templates when they're built, see [Advanced Tips](Advanced-Tips#the-power-of-jinja2).
 
 [← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
