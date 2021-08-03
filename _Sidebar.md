@@ -15,8 +15,8 @@
 * [Extra Features](Extra-Features)
   * [Adding Social Media Previews](Extra-Features#Adding-Social-Media-Previews)
   * [Adding an RSS feed](Extra-Features#Adding-an-RSS-Feed)
-  * [Google Analytics](#google-analytics)
-  * [Transcripts](#transcripts)
+  * [Google Analytics](Extra-Features#google-analytics)
+  * [Transcripts](Extra-Features#transcripts)
 * [Advanced Tips](Advanced-Tips)
 
 ***
