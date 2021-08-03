@@ -111,9 +111,7 @@ This is another special section without pre-defined options. This section tells 
 
 ### Use thumbnails
 
-When this value is False, the Archive page will display all the comics in your archive in an [unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul), broken up by storyline. When this value is True, the Archive page will display all the comics in your archive in a grid of comic thumbnails.
-
-When looking for thumbnails, the Archive page look for a thumbnail image by the name of "thumbnail.jpg".
+When this value is False, the Archive page will display all the comics in your archive in an [unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul), broken up by storyline. When this value is True, the Archive page will display all the comics in your archive in a grid of comic thumbnails. When looking for thumbnails, the Archive page look in each comic directory for a thumbnail image by the name of `thumbnail.jpg`
 
 You can either create your own thumbnails, or use comic_git's built-in thumbnail generation, described in the [Image Reprocessing] section below.
 
