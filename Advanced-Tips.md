@@ -300,11 +300,13 @@ Assuming you want to create your own Jinja2 templates (see [Customizing Your Web
 * **comic_title**: The comic name, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
 * **comic_author**: The comic name, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
 * **comic_description**: The comic description, as defined in the `[Comic Info]` section of the `comic_info.ini` file.
+* **theme**: The name of the current theme that's in use.
 * **comic_url**: The URL of the homepage of your website, e.g. https://ryanvilbrandt.github.io/comic_git/. See [Changing You Website URL](Advanced-Tips#changing-your-website-url) for information about changing this value, or you can host your webcomic from a [custom domain](#moving-to-a-custom-domain).
 * **base_dir**: The base directory for your comic, aka your repository name while you're hosting from a GitHub Pages URL. It is important that all URLs that reference the root directory of your website use this variable, or have the correct root directory hardcoded in the template file.
 * **links**: The list of links that make up the Links Bar on your website, partially defined by the `[Links Bar]` section of the `comic_info.ini` file. This is a list of dictionaries, each with the format `{"name": "<link name>", "url": "<link url>"}`
 * **use_thumbnails**: The boolean value of the `Use thumbnails` option, and defined in the `[Archive]` section of the `comic_info.ini` file.
 * **storylines**: A dictionary of all the comics in the archive, grouped by their `Storyline` value as defined in their `info.ini` files. Any comics without a Storyline value are put into the "Uncategorized" storyline. The dictionary has the format `{"<storyline>": [<comic_dict>, <comic_dict>, <comic_dict>, ...]}`, and each comic is a dictionary of all the values comic_git needs to build a comic page, and then some. See the next bulleted list for a description of that.
+* **home_page_text**: The text contained in the `/your_content/home_page.txt` file. It is used by the default index.tpl file provided with comic_git.
 * **google_analytics_id**: Your Google Analytics Tracking ID, as defined in the `[Google Analytics]` section of the `comic_info.ini` file. If it's not defined, this value will be an empty string.
 * **page_title**: The title of the page, as defined in the `[Pages]` section of the `comic_info.ini` file. See [this page](Editing-your-Comic-Info#pages) for more information.
 
