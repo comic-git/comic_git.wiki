@@ -12,11 +12,9 @@ I did my best at making the default color scheme of comic_git as appealing to as
 
 To change the colors of your website, you will want to edit the file `your_content/themes/default/css/stylesheet.css`. This is a CSS file, and it is where things like text color, background color, font type, font style, and general layout of a website are defined. You can even define the width/height of your comic images here (by default, the comic images grow to fit the site width automatically while keeping their aspect ratio).
 
-I've put the most basic and (hopefully) easy to understand settings in this file, and described what each does with a comment. Feel free to change these values to your heart's content, as it will be very hard to break your website by changing this file. Worst case, deleting this file will cause your browser to use the default colors for everything, which won't look horrible.
+I've put the most basic and (hopefully) easy to understand settings in this file, and described what each does with a comment. Feel free to change these values to your heart's content, as it will be very hard to break your website by changing this file. In the worst case, deleting this file will cause your browser to use its default colors for everything, which won't look too horrible.
 
-If you wish to change more complex things like the spacing between different elements in your website, you can look at `/src/css/advanced_stylesheet.css`. This contains all the style definitions that are less clear-cut or changing them and making them look good takes a lot of trial and error.
-
-If you wish to drastically change the layout of the page, like place items in a more horizontal pattern, or move the navigation bar above the comic page, you can do that too! See [Themes](extra-features#themes) for more information.
+If you wish to change more complex things like the spacing between different elements in your website, you can look at `/src/css/advanced_stylesheet.css` for guidance. This contains all the style definitions that are less clear-cut or changing them and making them look good takes a lot of trial and error. If you wish to change any of these values, I recommend moving them over to `stylesheet.css` and changing them there, where they will take priority over the values in `advanced_stylesheet.css`. This will allow you to more easily apply future updates of comic_git later.
 
 # Adding a New Font
 
