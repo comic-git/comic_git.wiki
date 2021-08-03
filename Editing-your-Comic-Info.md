@@ -24,6 +24,7 @@ Each of the sections and their options are described in more detail below.
   * [Comic domain](#comic-domain-optional)
   * [Comic subdirectory](#comic-subdirectory-optional)
   * [Use https when building comic URL](#use-https-when-building-comic-URL-optional)
+  * [Theme](#theme-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -96,6 +97,12 @@ Examples: `comic_git`, `tamberlane`
 ### Use https when building comic URL (optional)
 
 If you are building your website locally, or you've set up a custom domain, setting this to `True` will force any URLs pointing to your website to use `https://` instead of `http://`.
+
+### Theme (optional)
+
+The name of the theme to use for your site. If not included or left blank, comic_git will use the default theme.
+
+For more information, see [Themes](Extra-Features#themes).
 
 ## [Pages]
 
