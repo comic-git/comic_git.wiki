@@ -13,10 +13,12 @@
   * [Customizing Your Website](Customizing-Your-Website)
   * [Uploading your Changes](Uploading-your-Changes)
 * [Extra Features](Extra-Features)
+  * [Themes](Extra-Features#themes)
   * [Adding Social Media Previews](Extra-Features#Adding-Social-Media-Previews)
   * [Adding an RSS feed](Extra-Features#Adding-an-RSS-Feed)
   * [Google Analytics](Extra-Features#google-analytics)
   * [Transcripts](Extra-Features#transcripts)
+  * [Extra Comics](Extra-Features#extra-comics)
 * [Advanced Tips](Advanced-Tips)
 
 ***
