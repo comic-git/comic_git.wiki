@@ -90,14 +90,22 @@ comic_git has a default theme, which can be found at `/your_content/themes/defau
 
 Let's say you wanted to edit the layout of your comic pages. Perhaps to do something like... I don't know... put a Hypno Toad gif between the Previous and Next links. Whatever, man, it's your web comic. Do what you want.
 
-To do this, you'll want to find the template file for this page in `/src/templates/`. Then find the file you want to change (for comic pages it's comic.tpl, for the archive page it's archive.tpl, etc). Create a `templates` folder in the `/your_content/themes/default/` directory, and copy that file there. You can then make any edits to that file, and it will override the file in `/src/templates/`. 
+To do this, you'll want to find the template file for this page in `/src/templates/`. Then find the file you want to change (for comic pages it's comic.tpl, for the archive page it's archive.tpl, etc). Create a `templates` folder in the `/your_content/themes/default/` directory, and copy that file there. You can then make any edits to that file, and it will override the file in `/src/templates/`. You can then edit this file in any text editor.
 
-Doing so is relatively easy. The simplest method is to create a regular page out of HTML, place it in the `src/templates/` directory, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = Cast Page`.
+This file is what's called a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful tool that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
 
-However, if you wish to make use of the true power of comic_git, you'll want to make a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful tool that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
+I recommend using Jinja templates whenever you're making pages for your website, as they provide a lot of flexibility and power that you won't get from normal HTML pages. For more information on the details of Jinja and the variables available to your templates when they're built, see [Advanced Tips](Advanced-Tips#the-power-of-jinja2).
 
-The easiest way to make your own Jinja template is to copy an existing template file like `comic.tpl`, rename it, edit it to what you like, and [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. 
+However, if you prefer to not mess with Jinja templates for your first attempt at editing your website, that's fine, too! comic_git also allows plain HTML files. Instead of creating a *.tpl file in the `/your_content/themes/default/templates/` directory, make an *.html file instead. The easiest way to start is to go to the page you want to edit in your web browser, right click on the page, go to "View Source", and just copy all that text into the *.html file. 
 
-For more information on the details of Jinja and the variables available to your templates when they're built, see [Advanced Tips](Advanced-Tips#the-power-of-jinja2).
+Creating HTML files is NOT recommended for most pages that have content that will change as you update the rest of your website, like comic pages, the archive page, and tagged pages. Jinja template files are required to keep these pages up-to-date whenever the website is built. However, using HTML files will usually be just fine when adding new pages to your website, as described in the next section.
+
+## Adding New Pages
+
+Adding new pages to your website beyond what's already provided by comic_git is very similar to editing existing pages, with a few small changes. You'll usually want to start with copying an existing template or HTML file to use as a starting point, but give it its own unique name. You will also want to put it in the `/your_content/themes/default/templates/` directory. Then, you will need to [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = Cast Page`.
+
+# Extra Comics
+
+TBC
 
 [← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
