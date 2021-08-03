@@ -108,7 +108,7 @@ For more information, see [Themes](Extra-Features#themes).
 
 This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. If you wish to remove a default web page like tagged pages or the Latest page, delete that line from this section.
 
-For more info on adding pages to your website, , see [Themes](Extra-Features#themes).
+For more info on adding pages to your website, see [Themes](Extra-Features#themes).
 
 ## [Links Bar]
 
