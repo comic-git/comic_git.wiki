@@ -24,7 +24,6 @@ Each of the sections and their options are described in more detail below.
   * [Comic domain](#comic-domain-optional)
   * [Comic subdirectory](#comic-subdirectory-optional)
   * [Use https when building comic URL](#use-https-when-building-comic-URL-optional)
-  * [Delete scheduled posts](#delete-scheduled-posts-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -101,20 +100,6 @@ Examples: `comic_git`, `tamberlane`
 
 If you are building your website locally, or you've set up a custom domain, setting this to `True` will force any URLs pointing to your website to use `https://` instead of `http://`.
 
-### Delete scheduled posts
-
-When comic_git encounters a comic with a Post Date set in the future, it will not generate an HTML file for that particular comic. However, if someone understands the layout of comic_git and can guess the pattern you use for naming your comic pages, they can navigate to and pull down things like your comic image file and the meta data that goes with it (e.g., alt text, text post) before the comic is supposed to go live.
-
-When the comic_git build script is run on GitHub, it's run with the command line argument `--delete-scheduled-posts`, which means the folders (and all image and data files in the folders) for your scheduled posts will be deleted when built on GitHub. If you [build your website locally](Advanced-Tips#building-your-website-on-your-own-pc) and wish to delete these files when running build_site.py, you can either set this option in comic_info.ini, or use the `--delete-scheduled-posts` command line argument.
-
-For more information about scheduled posts, like when comic_git automatically rebuilds your website, see the [Advanced Tips](Advanced-Tips#scheduled-posts) page.
-
-> ℹ️ Hiding Your Scheduled Posts
-> 
-> Despite the scheduled post protection above, any scheduled posts you want to hide from the public are still available to anyone who visits your GitHub page, if they know where to look. If you wish to make your scheduled posts completely hidden from the general public, you will need to set your repository to Private by clicking the **Change Visibility** button in your GitHub settings for your repository. 
-> 
-> To make your repository private AND publish it to GitHub Pages, though, you will need to upgrade to [GitHub Pro](https://github.com/account/upgrade). However, this cost is lower than most other hosting options out there ($4/month vs Squarespace's $12/month), so I would suggest this is not a big downside.
-
 ## [Pages]
 
 This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. If you wish to remove a default web page like tagged pages or the Latest page, delete that line from this section.
@@ -143,29 +128,15 @@ This is the format that post dates will be displayed in when `Use thumbnails` is
 
 ### Create thumbnails
 
-If set to True, thumbnails will be generated for each comic page. They'll be named the same as the comic page, except replacing the normal file extension with `_thumbnail.jpg`. For example, a thumbnail for `Page_197.png` will be found in the same folder with the name `Page_197_thumbnail.jpg`.
+If set to True, thumbnails will be generated for each comic page, named `thumbnail.jpg`.
 
 ### Thumbnail size
 
 The size of the thumbnail to be generated. This can be either a width/height pair in pixels like `100, 36` or a percentage of the size of the original image like `10%`.
 
-### Create low-quality versions of images
-
-If set to True, lower quality versions of each comic page will be generated. They'll be named the same as the comic page, except adding `_low_quality` before the file extension, and possibly using a new file extension depending on what you have set for "Low-quality file type" below. For example, a low quality version of `Page_197.png` will be found in the same folder with the possible name `Page_197_low_quality.jpg`.
-
-*Note: Not yet in use.*
-
-### Low-quality file type
-
-The file type to use for the low quality version of the image. All major image formats are supported, like PNG, JPG, and GIF. JPG is recommended, as it provides the lowest file sizes without sacrificing too much image quality.
-
-### Low-quality DPI
-
-The [DPI](https://en.wikipedia.org/wiki/Dots_per_inch) to use for the low quality version of the image. A lower value means a lower quality image, but a smaller file size.
-
 ### Overwrite existing images
 
-If this is set to False, and a thumbnail or low quality image file already exists in the comic page's folder, comic_git will not attempt to recreate the thumbnail/low quality image. If set to True, comic_git will always attempt to generate a thumbnail or low quality image, assuming creating these files is enabled via one of the options above.
+If this is set to False, and a thumbnail already exists in the comic page's folder, comic_git will not attempt to recreate the thumbnail. If set to True, comic_git will always attempt to generate a thumbnail, assuming creating these files is enabled via one of the options above.
 
 ## [RSS Feed]
 
