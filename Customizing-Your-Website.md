@@ -68,6 +68,12 @@ comic_git comes with a favicon already created and configured. It's recommended 
 
 Once the favicon is generated, make sure it's named `favicon.ico` and replace the file of the same name with that one in the root directory of your website. Then, you're done!
 
+# Changing the Navigation Icons
+
+By default, comic_git uses icons for the First, Previous, Next, and Latest comic links on every comic page. You can [disable these icons in your comic_info.ini](Editing-your-Comic-Info#use-images-in-navigation-bar) and just use text links instead, or you can replace these icons with any images you want.
+
+Just replace any of the images in `your_content/images/navigation_icons/` with ones you want, and they will be used when building the comic pages. make sure to provide both "enabled" and "disabled" images. The "enabled" images will be used when the links can be clicked, and the "disabled" images will be used when they cannot, like when you're at the first or last comic in the list.
+
 # Other Changes
 
 To make further changes to your website, like adding your own pages or changing the HTML of existing pages, see [Themes](extra-features#themes).
