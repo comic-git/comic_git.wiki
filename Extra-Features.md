@@ -114,6 +114,72 @@ For more options, like disabling transcripts, changing the transcripts folder, a
 
 # Extra Comics
 
-TBC
+One frequently requested feature is the ability to support multiple comics on one website. comic_git supports that with the "Extra Comics" feature! This can be used for hosting your main comic and side comics, or even setting up things like a fanart galley. An "extra comic" will function exactly like the main comic, with all the same features available for you to make use of. It can be themed, designed, and managed completely independently from your main comic, while still hosted in the same repository.
+
+## Adding Extra Comic Pages
+
+To create an extra comic, the first thing you'll want to do is create the folder for your extra comic in the `your_content` directory.
+
+![]()
+
+Then, create a `comics` folder within that directory.
+
+![]()
+
+Then, create the individual comics folders within `comics` as described in [Adding Comic Pages](Adding-Comic-Pages)
+
+![]()
+
+Last, open up the `your_content/comic_info.ini` file and add the "Extra comics" option under [Comic Settings]. Set the value to the name of the folder you created in the first step. This is case-sensitive, so be sure not to add random capital letters.
+
+![]()
+
+You may also want to add a link to your extra comic from the links bar.
+
+![]()
+
+And you're done! Push your changes to GitHub, and your extra comic will be available to browse! 
+
+To start with, the only pages published for your extra comic are the comic pages themselves. No home page, no archive page, etc. That means when you link to your extra comic, you'll want to link directly to the comic pages. So, for example, linking to the first page in the extra comic in the images above would be `/sidestory/comic/001` or `http://<your username>.github.io/<your repo name>/sidestory/comic/001/#comic-page`.
+
+## Adding More Pages to your Extra Comic
+
+One of the first things you'll probably want to do is add a home page to your extra comic, and possibly an archive page as well, so people can browse it just like your main comic. To do that, you'll need to add a comic_info.ini file to your extra comics folder. If you like, you can copy the comic_info.ini file from your main comic into this folder to start.
+
+![]()
+
+Next, open up the comic_info.ini file in a text editor and add a [Pages] section, along with the pages you want your extra comic to support. See the [Pages section of Editing your Comic Info](Editing-your-Comic-Info#pages) for more information on this section.
+
+![]()
+
+If you're adding an index page, like in the above example, and you're still using the default index.tpl that comes with comic_git, you'll need to put a `home page.txt` file in your extra comic folder as well, just like your main comic.
+
+![]()
+
+## Changing the Links Bar for your Extra Comic
+
+You may have noticed at this point that the Links Bar above your comic but below the comic banner is the same as on your main website. You may want a links bar that's unique for your extra comic. If you do, setting that up is easy. Just edit the `comic_info.ini` file for your extra comic to have its own Links Bar section.
+
+![]()
+
+All links are relative to your whole website, so to link to pages in your extra comic, you will need to start the link using the extra comic's directory name.
+
+## Changing your Extra Comic's Settings
+
+By default, your extra comics inherit all the settings from your main comic. This includes all the settings found in the `comic_info.ini` file, like whether or not to use thumbnails for your archive page, the date formats, and your Google Analytics ID.
+
+If you want to change any of these values for your extra comic, you just need to add that change to your extra comic's `comic_info.ini` file.
+
+![]()
+
+## Changing your Extra Comic's Theme
+
+In addition to changing the comic_git specific settings of your extra comic, you may want to change things like the colors or font of your extra comic, to differentiate it from your main comic. To do so, you'll want to create a new [Theme](#themes), and then assign that theme to your extra comic in the `comic_info.ini` file.
+
+![]()
+
+## Multiple Extra Comics
+
+comic_git supports multiple extra comics! Just create multiple folders, one for each extra comic, as described in this section. Then add all the folder names to the "Extra comics" option in a comma separated list, like so: `Extra comics = sidestory, backstory, fanart_gallery`
 
 [← Uploading your Changes](Uploading-Your-Changes) | [Advanced Tips →](Advanced-Tips)
