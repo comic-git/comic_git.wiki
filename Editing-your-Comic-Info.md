@@ -21,10 +21,12 @@ Each of the sections and their options are described in more detail below.
 * [Comic Settings](#comic-settings)
   * [Date format](#date-format)
   * [Timezone](#timezone)
+  * [Use images in navigation bar](#use-images-in-navigation-bar)
   * [Comic domain (optional)](#comic-domain-optional)
   * [Comic subdirectory (optional)](#comic-subdirectory-optional)
   * [Use https when building comic URL (optional)](#use-https-when-building-comic-URL-optional)
   * [Theme (optional)](#theme-optional)
+  * [Extra Comics (optional)](#extra-comics-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -107,6 +109,10 @@ If you are building your website locally, or you've set up a custom domain, sett
 The name of the theme to use for your site. If not included or left blank, comic_git will use the default theme.
 
 For more information, see [Themes](Extra-Features#themes).
+
+### Extra Comics (optional)
+
+A comma-separated list of any extra comics hosted on your site. For more information, see [Extra Comics](Extra-Features#extra-comics).
 
 ## [Pages]
 
