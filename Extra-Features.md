@@ -112,7 +112,7 @@ One frequently requested feature is the ability to support multiple comics on on
 
 ## Adding Extra Comic Pages
 
-To create an extra comic, the first thing you'll want to do is create the folder for your extra comic in the `your_content` directory.
+To create an extra comic, the first thing you'll want to do is create the folder for your extra comic in the `your_content` directory. You can name this folder whatever you want, but keep in mind that the name will define what the URL for your extra comic will be.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory.png"></kbd><br>
 
