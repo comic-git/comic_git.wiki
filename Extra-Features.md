@@ -120,23 +120,23 @@ One frequently requested feature is the ability to support multiple comics on on
 
 To create an extra comic, the first thing you'll want to do is create the folder for your extra comic in the `your_content` directory.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory.png"></kbd><br>
 
 Then, create a `comics` folder within that directory.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory_comics_folder.png"></kbd><br>
 
 Then, create the individual comics folders within `comics` as described in [Adding Comic Pages](Adding-Comic-Pages)
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory_individual_comics.png"></kbd><br>
 
 Last, open up the `your_content/comic_info.ini` file and add the "Extra comics" option under [Comic Settings]. Set the value to the name of the folder you created in the first step. This is case-sensitive, so be sure not to add random capital letters.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory_to_comic_info.png"></kbd><br>
 
 You may also want to add a link to your extra comic from the links bar.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/add_sidestory_link.png"></kbd><br>
 
 And you're done! Push your changes to GitHub, and your extra comic will be available to browse! 
 
@@ -146,21 +146,21 @@ To start with, the only pages published for your extra comic are the comic pages
 
 One of the first things you'll probably want to do is add a home page to your extra comic, and possibly an archive page as well, so people can browse it just like your main comic. To do that, you'll need to add a comic_info.ini file to your extra comics folder. If you like, you can copy the comic_info.ini file from your main comic into this folder to start.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_comic_info.png"></kbd><br>
 
 Next, open up the comic_info.ini file in a text editor and add a [Pages] section, along with the pages you want your extra comic to support. See the [Pages section of Editing your Comic Info](Editing-your-Comic-Info#pages) for more information on this section.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_comic_info_pages.png"></kbd><br>
 
 If you're adding an index page, like in the above example, and you're still using the default index.tpl that comes with comic_git, you'll need to put a `home page.txt` file in your extra comic folder as well, just like your main comic.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_home_page.png"></kbd><br>
 
 ## Changing the Links Bar for your Extra Comic
 
 You may have noticed at this point that the Links Bar above your comic but below the comic banner is the same as on your main website. You may want a links bar that's unique for your extra comic. If you do, setting that up is easy. Just edit the `comic_info.ini` file for your extra comic to have its own Links Bar section.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_comic_info_links_bar.png"></kbd><br>
 
 All links are relative to your whole website, so to link to pages in your extra comic, you will need to start the link using the extra comic's directory name.
 
@@ -170,13 +170,13 @@ By default, your extra comics inherit all the settings from your main comic. Thi
 
 If you want to change any of these values for your extra comic, you just need to add that change to your extra comic's `comic_info.ini` file.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_comic_info_archive_setting.png"></kbd><br>
 
 ## Changing your Extra Comic's Theme
 
 In addition to changing the comic_git specific settings of your extra comic, you may want to change things like the colors or font of your extra comic, to differentiate it from your main comic. To do so, you'll want to create a new [Theme](#themes), and then assign that theme to your extra comic in the `comic_info.ini` file.
 
-![]()
+<kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/extra_features/sidestory_comic_info_theme.png"></kbd><br>
 
 ## Multiple Extra Comics
 
