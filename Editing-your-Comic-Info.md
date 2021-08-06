@@ -78,6 +78,10 @@ The timezone for all the dates in your comic. This is important for when comic_g
 
 All timezones found in the "TZ database name" column on [this page](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) are allowed.
 
+### Use images in navigation bar
+
+When set to `true`, this will replace the First, Previous, Next, and Latest navigation links on the comic pages with the icons found at `your_content/images/navigation_icons/`. You can change which icons are used by replacing these files with your own, or change this setting to `false` to just use text links.
+
 ### Comic domain (optional)
 
 If you are building your website locally, and you haven't configured a custom domain, you must set this so that comic_git knows what domain to use to build the URL to link to your comic, for the purposes of things like your RSS feed and your social media preview links. For more details, see [Building your Website on your own PC](Advanced-Tips#building-your-website-on-your-own-pc).
