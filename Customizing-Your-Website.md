@@ -10,7 +10,7 @@ To do so, open up `your_content/home page.txt` in any text editor. You can inclu
 
 I did my best at making the default color scheme of comic_git as appealing to as many people as possible, but you will most likely want to change the color scheme to suit your own tastes and better reflect the art of the comic you're creating.
 
-To change the colors of your website, you will want to edit the file `your_content/themes/default/css/stylesheet.css`. This is a CSS file, and it is where things like text color, background color, font type, font style, and general layout of a website are defined. You can even define the width/height of your comic images here (by default, the comic images grow to fit the site width automatically while keeping their aspect ratio).
+To change the colors of your website, you will want to edit the file `your_content/themes/default/css/stylesheet.css`. This is a [CSS file](https://www.codecademy.com/learn/learn-css), and it is where things like text color, background color, font type, font style, and general layout of a website are defined. You can even define the width/height of your comic images here (by default, the comic images grow to fit the site width automatically while keeping their aspect ratio).
 
 I've put the most basic and (hopefully) easy to understand settings in this file, and described what each does with a comment. Feel free to change these values to your heart's content, as it will be very hard to break your website by changing this file. In the worst case, deleting this file will cause your browser to use its default colors for everything, which won't look too horrible.
 
