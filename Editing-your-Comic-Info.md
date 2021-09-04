@@ -66,7 +66,7 @@ A short, one-sentence description of your web comic. This will show up in your R
 
 This is the date format that all your comic Post dates will be in. By default, they're similar to `July 20, 1969`. It's necessary that all Post dates use the same format, so that comic_git knows how to organize your posts chronologically.
 
-The following table is a list of common date format strings. You can copy/paste any of these into the **Date format** option to change what date format to use in your comic files. (See [Adding Comic Pages](Adding-Comic-Pages)) for more info on setting the Post dates for your comics)
+The following table is a list of common date format strings. You can copy/paste any of these into the **Date format** option to change what date format to use in your comic files. (See [Adding Comic Pages](Adding-Comic-Pages) for more info on setting the Post dates for your comics)
 
 | Format string         | Example                   |
 | --------------------- | ------------------------- |
