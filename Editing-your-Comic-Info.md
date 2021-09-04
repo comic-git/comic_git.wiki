@@ -27,6 +27,8 @@ Each of the sections and their options are described in more detail below.
   * [Use https when building comic URL (optional)](#use-https-when-building-comic-URL-optional)
   * [Theme (optional)](#theme-optional)
   * [Extra Comics (optional)](#extra-comics-optional)
+  * [Banner image (optional)](#banner-image-optional)
+  * [Auto-detect comic images (optional)](#auto-detect-comic-images-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -39,8 +41,8 @@ Each of the sections and their options are described in more detail below.
 * [RSS Feed](#rss-feed)
 * [Transcripts](#transcripts)
   * [Enable transcripts](#enable-transcripts)
-  * [Transcripts folder](#transcripts-folder)
   * [Default language](#default-language)
+  * [Transcripts folder (optional)](#transcripts-folder-optional)
 * [Google Analytics](#google-analytics)
   * [Tracking ID](#tracking-id)
 
@@ -114,6 +116,22 @@ For more information, see [Themes](Extra-Features#themes).
 
 A comma-separated list of any extra comics hosted on your site. For more information, see [Extra Comics](Extra-Features#extra-comics).
 
+### Banner image (optional)
+
+This option tells comic_git where to go to find the banner image for the comic, that big image that goes at the top of every page in the default comic_git website layout. The default value for this option is `/your_content/images/banner.png`.
+
+### Auto-detect comic images (optional)
+
+By default, comic_git relies on the `Filename` option provided in each comic's info.ini file to know what image file to use for the comic page (see [Adding Comic Pages](Adding-Comic-Pages#page-info)). If the `Filename` is not provided in this case, comic_git will raise an error and fail to build your website.
+
+If this option is set to True, and `Filename` is missing from the comic's info.ini file, comic_git will look in the comic page's directory for any image files. If it finds only one image file (aside from `thumbnail.jpg`), it will assume that is the image file it should use for the comic page. If there are no image files in the directory, or more than one image file in the directory, comic_git will raise an error.
+
+If you never store more than one image in a comic page's directory, this is a useful option to set, because it will save you the trouble of updating the `Filename` of your info.ini file every time you upload a new comic page.
+
+If you wish to store multiple image files in a comic page's directory, you can define `Filename` in just that comic's info.ini file, and comic_git will use that value instead of attempting to auto-detect the image.
+
+Image files are any files with the following extensions: jpg, jpeg, png, tif, tiff, gif, bmp, webp, webv, svg, eps
+
 ## [Pages]
 
 This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. If you wish to remove a default web page like tagged pages or the Latest page, delete that line from this section.
@@ -160,13 +178,13 @@ See [Adding an RSS Feed](Extra-Features#Adding-an-RSS-Feed)
 
 If set to True, comic_git will attempt to create a Transcripts section below every comic that has transcripts files provided for it. A transcript file is a text file with the name of the language as its filename, e.g. `English.txt`. The transcript file can contain plain text, unicode (for those fancy accents and non-roman alphabets), HTML tags, and Markdown.
 
-### Transcripts folder
-
-If this value is empty, comic_git will search in each comic folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts. If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`.
-
 ### Default language 
 
 If defined, any transcript *.txt file will be moved to the top of the list of transcripts, and thus will automatically be loaded whenever the comic page is loaded. The default value for this is "English".
+
+### Transcripts folder (optional)
+
+If this option is not provided, comic_git will search in each comic folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts. If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`.
 
 ## [Google Analytics]
 
