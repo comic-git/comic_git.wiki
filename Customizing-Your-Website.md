@@ -54,6 +54,8 @@ The first thing your users see when they come to your website is the banner at t
 
 This `images` folder is for your own personal use. It's recommended that you put any images here that you want to use in other parts of your website, like a cast page or your text posts.
 
+If you wish to provide a different file for your banner, for example as a JPG instead of a PNG, you can set your banner image filepath to whatever you like using the [Banner image](Editing-your-Comic-Info#banner-image-optional) option in your comic_info.ini file.
+
 # Adding Text Before or After Each Comic Post
 
 Each comic page allows for its own text post to accompany the comic below the image. However, you may prefer if every comic page was accompanied by some common text, like a plea to your readers to support you on Patreon. Fortunately, comic_git supports this out of the box.
