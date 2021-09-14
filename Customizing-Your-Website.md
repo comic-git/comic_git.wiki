@@ -62,6 +62,8 @@ Each comic page allows for its own text post to accompany the comic below the im
 
 To add some text that will show up before every comic post, add a `before post text.txt` file to the `your_content` directory. To add some text that will show up before every comic post, add an `after post text.txt` file to the `your_content` directory. Both files support both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting.
 
+The filenames `before post text.html` and `after post text.html` are also accepted.
+
 # Adding a Favicon to Your Website
 
 Look at the tab for this webpage in your browser right now. You see that black circle with a cat silhouette in the middle? That's called a favicon. It helps users distinguish between different browser tabs at a glance.
