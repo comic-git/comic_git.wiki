@@ -29,6 +29,7 @@ Each of the sections and their options are described in more detail below.
   * [Extra Comics (optional)](#extra-comics-optional)
   * [Banner image (optional)](#banner-image-optional)
   * [Auto-detect comic images (optional)](#auto-detect-comic-images-optional)
+  * [Show Uncategorized comics (optional)](#show-uncategorized-comics-optional)
 * [Pages](#pages)
 * [Links Bar](#links-bar)
 * [Archive](#archive)
@@ -42,6 +43,7 @@ Each of the sections and their options are described in more detail below.
 * [Transcripts](#transcripts)
   * [Enable transcripts](#enable-transcripts)
   * [Default language](#default-language)
+  * [Load transcripts from comic folder (optional)](#load-transcripts-from-comic-folder-optional)
   * [Transcripts folder (optional)](#transcripts-folder-optional)
 * [Google Analytics](#google-analytics)
   * [Tracking ID](#tracking-id)
@@ -132,6 +134,10 @@ If you wish to store multiple image files in a comic page's directory, you can d
 
 Image files are any files with the following extensions: jpg, jpeg, png, tif, tiff, gif, bmp, webp, webv, svg, eps
 
+### Show Uncategorized comics (optional)
+
+By default, if you don't give a comic page a `Storyline` value in its info.ini file, it will be placed in an "Uncategorized" section in your Archive page below all your other comic pages. If you wish for these Uncategorized pages to just not show up on your Archive page, set this value to `False`.
+
 ## [Pages]
 
 This is a special section without pre-defined options. This section tells comic_git what extra web pages beyond the standard comic pages to build. To the left of the equals sign is the template file name to use, to the right is the title of the page once it's built. If you wish to remove a default web page like tagged pages or the Latest page, delete that line from this section.
@@ -162,7 +168,7 @@ If set to True, thumbnails will be generated for each comic page, named `thumbna
 
 ### Thumbnail size
 
-The size of the thumbnail to be generated. This can be either a width/height pair in pixels like `100, 36` or a percentage of the size of the original image like `10%`.
+The size of the thumbnail to be generated. This can be a width/height pair in pixels like `100, 36`, a percentage of the size of the original image like `10%`, a set height in pixels (`100h`), or a set width in pixels (`100w`). For the latter two options, comic_git will keep the aspect ratio of the original image the same, adjusting to fit just your defined height or width.
 
 ### Overwrite existing images
 
@@ -182,9 +188,15 @@ If set to True, comic_git will attempt to create a Transcripts section below eve
 
 If defined, any transcript *.txt file will be moved to the top of the list of transcripts, and thus will automatically be loaded whenever the comic page is loaded. The default value for this is "English".
 
+### Load transcripts from comic folder (optional)
+
+If this setting is `True`, comic_git will search in each comic page's folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts for that comic page. The default value for this is `True`.
+
 ### Transcripts folder (optional)
 
-If this option is not provided, comic_git will search in each comic folder for any *.txt files (except for post.txt) and any it finds it will add to the list of available transcripts. If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`.
+If you wish to move the transcripts to their own folder, you can define that folder here. Each page must have a separate folder that matches the comic folder name. For example, if you set the transcripts folder to be `your_content/transcripts`, then the transcript files for `Page 197` should be found at `your_content/transcripts/Page 197/`. This path is always relative to the root of the repository. 
+
+Both this setting and "Load transcripts from comic folder" can be set, so you can have transcripts in both places. In that case, transcript files in your custom transcripts folder will be used instead of transcript files in your comic folder, if they share the same name.
 
 ## [Google Analytics]
 
