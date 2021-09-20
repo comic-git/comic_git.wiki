@@ -349,26 +349,49 @@ Some parts of comic_git can be customized simply by editing config files or crea
 
 In short, Code Hooks are Python functions that you can write yourself that, if present when comic_git builds your site, will be run in the middle of site building logic, and can affect how that script runs, what values are provided to templates when they build, and more.
 
-To add code hooks to your build, simply create a `scripts` folder inside your theme directory (if you're not using a theme, put it in the `default` theme directory). Then, copy the example file from `src/extras/hooks.py` into that folder.
+To add code hooks to your build, simply create a `scripts` folder inside your theme directory (if you're not using a theme, put it in the `default` theme directory). Then, copy the example file from `src/extras/hooks.py` into that folder. You can edit the functions in this file to do anything you want, including calling other Python scripts elsewhere in your repository. 
+
+> :warning: **Do Not Change The Working Directory**
+> 
+> The working directory for any running scripts in comic_git is the repository root. Please don't change this, or you risk breaking other things.
+
+## List of available hooks
 
 There is a small list of Code Hooks that are supported, and all of them are present in the example `hooks.py` file. They are as follows:
 
-## preprocess
+### preprocess
 
 Runs immediately after the main comic's comic_info.ini file is loaded. Can be used to do any miscellaneous setup you might want before the comic starts to build.
 
-## extra_global_values
+### extra_global_values
 
 Returns a dictionary of values that will be added to the global values sent to all templates when they're built. For example, if you've created new templates that require more variables to be passed in from the script than is normally given by comic_git (like a list of Patrons), this is where you will want to add those variables.
 
-## build_other_pages
+### build_other_pages
 
 This function is called after all other HTML files are built. You can use this function to build whatever additional HTML files you may want, using the utils.write_to_template() function. Generally, for adding new pages to your website, it's recommended that you use the [Pages](Editing-your-Comic-Info#pages) section of your comic_info.ini file. But if you have a bunch of pages that need to be built dynamically, like individual cast pages for each of your characters, this is where you will want to set that up.
 
-## postprocess
+### postprocess
 
 Runs at the very end of the comic_git build process. Can be used to do any miscellaneous cleanup you might need.
 
-Do you have ideas for other code hooks you'd like to see added to comic_git? Please let me know by clicking the "Issues" tab at the top of this page and leaving your suggestion there!
+> :information_source: **Additional hooks**
+> 
+> Do you have ideas for other code hooks you'd like to see added to comic_git? Please let me know by clicking the "Issues" tab at the top of this page and leaving your suggestion there!
+
+## Third-Party library support
+
+If you're writing additional code for comic_git, you will likely want to make use of Python's extensive third-party library options. And you can do that! But you will need to do a little more setup.
+
+For any `hooks.py` script that makes use of additional third-party libraries above and beyond what comic_git already uses, you'll need to create a `requirements.txt` file in the same folder. The package name for each third-party library you need should be added on a separate line in this file. For example, you can see the packages included in the base requirements file at `src/scripts/requirements.txt`:
+
+```
+Jinja2
+Pillow
+markdown2
+pytz
+```
+
+Any requirements you provide in any themes used by your main comic or extra comics will be auto-magically loaded and installed when the GitHub action is run, before the site is built. If you are not using a theme that contains a `requirements.txt` file, that file will not be loaded and the packages within it will not be installed.
 
 [← Extra Features](Extra-Features) | [FAQ →](FAQ)
