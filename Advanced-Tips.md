@@ -9,6 +9,7 @@
 * [Changing Archive Headers to Banner Images](#changing-archive-headers-to-banner-images)
 * [Scheduled Posts](#scheduled-posts)
 * [The Power of Jinja2](#the-power-of-jinja2)
+* [Code Hooks](#code-hooks)
 
 The tips and instructions given below are very useful for doing work on your website, but require more than the basic level of technical knowledge that's been required up to this point. You will need to be comfortable using unfamiliar programs or running Python scripts. However, I've worked to make the instructions below as friendly, clear, and painless as possible, and you will hopefully get great benefit from them if you put in the effort.
 
@@ -339,5 +340,35 @@ In addition to the above information, the information for the most recent comic 
 * **tags**: A list of the comic's Tags, as defined in the comic's `info.ini` file.
 * **post_html**: The contents of the `post.txt` file for the current comic, after being run through a Markdown parser to make it pure HTML.
 * **transcripts**: A dictionary of the transcripts for this comic, of the format `{"<language>": "<transcript text>"}`. See [this page](Extra-Features#transcripts) for more info.
+
+If you want to add your own custom variables to the list of global variables, you can! See [Code Hooks](code-hooks)
+
+# Code Hooks
+
+Some parts of comic_git can be customized simply by editing config files or creating new templates. But there are a small number of customization options that are more complex than that, or lend themselves towards a more generalized solution that gives the user maximum flexibility. For those options, comic_git provides Code Hooks.
+
+In short, Code Hooks are Python functions that you can write yourself that, if present when comic_git builds your site, will be run in the middle of site building logic, and can affect how that script runs, what values are provided to templates when they build, and more.
+
+To add code hooks to your build, simply create a `scripts` folder inside your theme directory (if you're not using a theme, put it in the `default` theme directory). Then, copy the example file from `src/extras/hooks.py` into that folder.
+
+There is a small list of Code Hooks that are supported, and all of them are present in the example `hooks.py` file. They are as follows:
+
+## preprocess
+
+Runs immediately after the main comic's comic_info.ini file is loaded. Can be used to do any miscellaneous setup you might want before the comic starts to build.
+
+## extra_global_values
+
+Returns a dictionary of values that will be added to the global values sent to all templates when they're built. For example, if you've created new templates that require more variables to be passed in from the script than is normally given by comic_git (like a list of Patrons), this is where you will want to add those variables.
+
+## build_other_pages
+
+This function is called after all other HTML files are built. You can use this function to build whatever additional HTML files you may want, using the utils.write_to_template() function. Generally, for adding new pages to your website, it's recommended that you use the [Pages](Editing-your-Comic-Info#pages) section of your comic_info.ini file. But if you have a bunch of pages that need to be built dynamically, like individual cast pages for each of your characters, this is where you will want to set that up.
+
+## postprocess
+
+Runs at the very end of the comic_git build process. Can be used to do any miscellaneous cleanup you might need.
+
+Do you have ideas for other code hooks you'd like to see added to comic_git? Please let me know by clicking the "Issues" tab at the top of this page and leaving your suggestion there!
 
 [← Extra Features](Extra-Features) | [FAQ →](FAQ)
