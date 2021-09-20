@@ -26,6 +26,8 @@ Creating HTML files is NOT recommended for most pages that have content that wil
 
 Adding new pages to your website beyond what's already provided by comic_git is very similar to editing existing pages, with a few small changes. You'll usually want to start with copying an existing template or HTML file to use as a starting point, but give it its own unique name. You will also want to put it in the `/your_content/themes/default/templates/` directory. Then, you will need to [add the file name](Editing-your-Comic-Info#pages) to the [Pages] section of your comic_info.ini file. For example, if you're creating a `cast.html` file, you should add the line `cast = Cast Page`.
 
+If you need to create a large number of pages that can change every time the website is built, like a cast page for each character, you may want to make use of the `build_other_pages` code hook. See [Code Hooks](Advanced-Tips#code-hooks) for more information.
+
 ## Creating Your Own Themes
 
 You may eventually want to not rely on just editing the default theme, but rather create your own. The benefit of creating your own theme is that you can easily switch between themes without having to delete or edit existing files.
