@@ -345,31 +345,31 @@ If you want to add your own custom variables to the list of global variables, yo
 
 # Code Hooks
 
-Some parts of comic_git can be customized simply by editing config files or creating new templates. But there are a small number of customization options that are more complex than that, or lend themselves towards a more generalized solution that gives the user maximum flexibility. For those options, comic_git provides Code Hooks.
+Some parts of comic_git can be customized simply by editing config files or creating new templates. For complex or broader customization options, comic_git provides Code Hooks.
 
-In short, Code Hooks are Python functions that you can write yourself that, if present when comic_git builds your site, will be run in the middle of site building logic, and can affect how that script runs, what values are provided to templates when they build, and more.
+In short, Code Hooks are Python functions that you can write yourself that, if present when comic_git builds your site, will be run in the middle of site building logic. They can affect how that script runs, what values are provided to templates when they build, and more.
 
-To add code hooks to your build, simply create a `scripts` folder inside your theme directory (if you're not using a theme, put it in the `default` theme directory). Then, copy the example file from `src/extras/hooks.py` into that folder. You can edit the functions in this file to do anything you want, including calling other Python scripts elsewhere in your repository. 
+To add Code Hooks to your build, simply create a `scripts` folder inside your theme directory (if you're not using a theme, put it in the `default` theme directory). Then, copy the example file from `src/extras/hooks.py` into that folder. You can edit the functions in this file to do anything you want, including calling other Python scripts elsewhere in your repository. 
 
 > :warning: **Do Not Change The Working Directory**
 > 
-> The working directory for any running scripts in comic_git is the repository root. Please don't change this, or you risk breaking other things.
+> In comic_git, the working directory is the repository root. Please don't change this, or you risk breaking other things.
 
 ## List of available hooks
 
-There is a small list of Code Hooks that are supported, and all of them are present in the example `hooks.py` file. They are as follows:
+A small list of Code Hooks are supported. All of them are present in the example `hooks.py` file as well as listed below:
 
 ### preprocess
 
-Runs immediately after the main comic's comic_info.ini file is loaded. Can be used to do any miscellaneous setup you might want before the comic starts to build.
+Runs immediately after the main comic's `comic_info.ini` file is loaded. Can be used to do any setup before the comic starts to build.
 
 ### extra_global_values
 
-Returns a dictionary of values that will be added to the global values sent to all templates when they're built. For example, if you've created new templates that require more variables to be passed in from the script than is normally given by comic_git (like a list of Patrons), this is where you will want to add those variables.
+Returns a dictionary that will be added to the global values sent to all templates when they're built. For example, if you've created a new template which programmatically displays a list of your patrons, you'll need to hook in a new variable. This is where you'd add that variable in.
 
 ### build_other_pages
 
-This function is called after all other HTML files are built. You can use this function to build whatever additional HTML files you may want, using the utils.write_to_template() function. Generally, for adding new pages to your website, it's recommended that you use the [Pages](Editing-your-Comic-Info#pages) section of your comic_info.ini file. But if you have a bunch of pages that need to be built dynamically, like individual cast pages for each of your characters, this is where you will want to set that up.
+This function is called after all other HTML files are built. You can use this function to build whatever additional HTML files you may want, using the `utils.write_to_template()` function. Generally it's recommended that you use the Pages section of your `comic_info.ini` file to add new pages to your site. However, if you're building pages dynamically, such as separate cast pages for each character, this is where you will call it.
 
 ### postprocess
 
