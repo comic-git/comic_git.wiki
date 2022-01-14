@@ -45,7 +45,7 @@ Edit the values in this file to match the comic you are uploading.
 * Set `Filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
 * Set `Alt text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, you can leave this value blank.
 * _Optional:_ Set `Storyline` to the name of the current chapter, book, section, or whatever else you use to separate out different parts of your webcomic. This is used when building the Archive page and Infinite Scroll page. If you delete this option or leave it blank, this page will just count as not having a storyline and won't show up on the Archive page.
-* _Optional:_ Set `Characters` to be a comma-separated list of characters on this page. Any character names here will turn into a hyerlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
+* _Optional:_ Set `Characters` to be a comma-separated list of characters on this page. Any character names here will turn into a hyperlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
 * _Optional:_ `Tags` works exactly like `Characters` but shows up in a different list on the comic page, so you may keep lists of characters on a page separate from miscellaneous tags, if you prefer. 
 
 When you're done, save and close `info.ini`.
@@ -53,6 +53,12 @@ When you're done, save and close `info.ini`.
 > :information_source: **Scheduled Posts**
 > 
 > Any comic with a Post Date set in the future (according to the [Timezone](Editing-your-Comic-Info#timezone) you have set in your comic_info.ini file) will be "scheduled" for later, meaning it will not be published at that point in time. By default, comic_git automatically reruns every morning at 8am UTC to publish any scheduled posts that might need to be created. See the [Scheduled Posts](Advanced-Tips#scheduled-posts) section for more information, including how to change when comic_git rechecks the scheduled posts.
+
+> ⚠️ **Invalid Tag Names**
+> 
+> Due to the way comic_git generates pages for tags and characters, there are some limitations on what characters you can use in your tags and character lists in the info.ini file. Please avoid using any of the following: `\ / : * ? " < > |`
+> 
+> As of comic_git 0.3.6, you can however include unicode in your info.ini files. If you look around, you can find some good unicode options to take the place of those characters if you need them.
 
 # News Post
 
