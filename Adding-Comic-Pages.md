@@ -45,7 +45,7 @@ Edit the values in this file to match the comic you are uploading.
 * Set `Filename` to be the filename of the comic image you just copied into this folder, without any of the directory path, but with the file extension.
 * Set `Alt text` to be the text that should show up when the user hovers their mouse over the comic image. If you don't want alt text, you can leave this value blank.
 * _Optional:_ Set `Storyline` to the name of the current chapter, book, section, or whatever else you use to separate out different parts of your webcomic. This is used when building the Archive page and Infinite Scroll page. If you delete this option or leave it blank, this page will just count as not having a storyline and won't show up on the Archive page.
-* _Optional:_ Set `Characters` to be a comma-separated list of characters on this page. Any character names here will turn into a hyperlink which will will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
+* _Optional:_ Set `Characters` to be a comma-separated list of characters on this page. Any character names here will turn into a hyperlink which will link to a list of pages with this character in them. You can delete or leave this option blank if you prefer.
 * _Optional:_ `Tags` works exactly like `Characters` but shows up in a different list on the comic page, so you may keep lists of characters on a page separate from miscellaneous tags, if you prefer. 
 
 When you're done, save and close `info.ini`.
