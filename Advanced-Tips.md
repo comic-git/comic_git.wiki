@@ -363,6 +363,14 @@ A small list of Code Hooks are supported. All of them are present in the example
 
 Runs immediately after the main comic's `comic_info.ini` file is loaded. Can be used to do any setup before the comic starts to build.
 
+### extra_page_info_processing
+
+Runs on every info.ini file that's processed, allowing you to do further custom processing to the page info. If you return any non-null value, it will use that in place of the page info that was passed into this hook.
+
+### extra_comic_dict_processing
+
+Runs on every comic data dict that's processed, allowing you to do further custom processing to the dict. If you return any non-null value, it will use that in place of the comic data dict that was passed into this hook.
+
 ### extra_global_values
 
 Returns a dictionary that will be added to the global values sent to all templates when they're built. For example, if you've created a new template which programmatically displays a list of your patrons, you'll need to hook in a new variable. This is where you'd add that variable in.
