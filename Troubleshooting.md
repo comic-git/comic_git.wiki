@@ -67,4 +67,10 @@ If you see a recent GitHub Pages deployment on this page but your website hasn't
 
 Here are instructions on how to do that in [Firefox](https://support.mozilla.org/en-US/kb/how-clear-firefox-cache), [Chrome](https://support.google.com/accounts/answer/32050), [Internet Explorer](https://support.microsoft.com/en-us/help/17438/windows-internet-explorer-view-delete-browsing-history), and [Microsoft Edge](https://support.microsoft.com/en-us/help/10607/microsoft-edge-view-delete-browser-history).
 
+# Check Your Published Branch
+
+If you've doublechecked everything in the above section, verified that your website is building properly, and verified that the GitHub Pages deployment has completed, but you're still not seeing your website, it may be that you've published the wrong branch. It's especially likely this is what's happened if you're seeing comic_git's README file when you load your website rather than a webpage.
+
+Go through the steps in [Publishing to GitHub Pages](Publishing-to-GitHub-Pages) and doublecheck that you're publishing to the `master` branch and not the `working` branch.
+
 [← FAQ](FAQ) | [Home →](Home)
