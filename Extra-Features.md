@@ -12,7 +12,7 @@ comic_git has a default theme, which can be found at `/your_content/themes/defau
 
 Let's say you wanted to edit the layout of your comic pages. Perhaps to do something like... I don't know... put a Hypno Toad gif between the Previous and Next links. Whatever, man, it's your web comic. Do what you want.
 
-To do this, you'll want to find the template file for this page in `/src/templates/`. Then find the file you want to change (for comic pages it's comic.tpl, for the archive page it's archive.tpl, etc). Create a `templates` folder in the `/your_content/themes/default/` directory, and copy that file there. You can then make any edits to that file, and it will override the file in `/src/templates/`. You can then edit this file in any text editor.
+To do this, you'll want to find the template file for this page in `/src/templates/`. Then find the file you want to change (for comic pages it's comic.tpl, for the archive page it's archive.tpl, etc). Create a `templates` folder in the `/your_content/themes/default/` directory, and copy that file there. You can then make any edits to that file, and it will override the file in `/src/templates/`. You can edit this file in any text editor.
 
 This file is what's called a [Jinja template](https://jinja.palletsprojects.com/en/2.11.x/templates/) file. Jinja is an incredibly powerful tool that lets you create files that can be converted into HTML files using for loops, if/else blocks, and variables acting as placeholders for values passed in by the comic_git script. I've done my best to comment the existing template files in the `src/templates` directory to help clarify how to use Jinja for anyone curious enough to go poking around. 
 
