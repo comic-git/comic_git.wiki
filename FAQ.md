@@ -5,7 +5,7 @@
 * [How do I test my website before publishing it on GitHub Pages?](#how-do-i-test-my-website-before-publishing-it-on-github-pages)
 * [How do I change my comic URL/my GitHub username/the name of my webcomic repository?](#how-do-i-change-my-comic-urlmy-github-usernamethe-name-of-my-webcomic-repository)
 * [I'm reading through comic_git's template files trying to understand how it works, but these files are too confusing!](#im-reading-through-comic_gits-template-files-trying-to-understand-how-it-works-but-these-files-are-too-confusing)
-* [I don't want my webcomic's home page to be the latest comic. How do I change that?](#i-dont-want-my-webcomics-home-page-to-be-the-latest-comic-how-do-i-change-that)
+* [I want my webcomic's home page to point to the latest comic. How do I change that?](#i-want-my-webcomics-home-page-to-point-to-the-latest-comic-how-do-i-change-that)
 * [Are there any size/traffic limits on comic_git?](#are-there-any-sizetraffic-limits-on-comic_git)
 * [Can I host smut/classy erotica/get-rich-quick scheme/something illegal with comic_git?](#can-i-host-smutclassy-eroticaget-rich-quick-schemesomething-illegal-with-comic_git)
 * [I just realized that people can see pages before they are posted to my website by going to my GitHub repository! Can I make my GitHub repository private and still publish my website to GitHub Pages?](#i-just-realized-that-people-can-see-pages-before-they-are-posted-to-my-website-by-going-to-my-github-repository-can-i-make-my-github-repository-private-and-still-publish-my-website-to-github-pages)
@@ -32,17 +32,17 @@ The templates in `src/templates/` make use of a somewhat advanced feature of Jin
 
 I've included a simplified version of the comic.tpl file at `src/extras/comic_minimal.tpl` for anyone who wants to edit their comic page and start from a cleaner slate. This same file can also be used to create other custom pages by replacing everything in the `container` div and writing either plain HTML or your own Jinja2 template. Though if you do that, I request that you please keep the `powered-by` div at the bottom so people know how to make their own cool web comics just like you did. 😃
 
-# I don't want my webcomic's home page to be the latest comic. How do I change that?
+# I want my webcomic's home page to point to the latest comic. How do I change that?
 
-I've created a sample, very simple landing page at `src/extras/index_home_page.tpl`. To use this page instead of your latest comic page as your website's home page, delete the existing `index.tpl` file in the `src/templates/` directory, copy `src/extras/index_home_page.tpl` into the `src/templates/` directory, and rename it to `index.tpl`. This file is very straightforward (compared to the rest of comic_git's template files) and should hopefully be enough to get you started with making your own custom home page!
+I've created a theme for this, so it is very easy to switch! Just change the [Theme](Editing-your-Comic-Info#theme-optional) setting in your comic_info.ini file to `homepage_is_latest_comic` and you're done! If you've edited the `default` or have created your own theme, just copy the file at `templates/index.tpl` in the `homepage_is_latest_comic` theme folder to a similar place in the theme you're using, e.g. `default/templates/index.tpl`.
 
 # Are there any size/traffic limits on comic_git?
 
 comic_git itself is highly performant. For a small webcomic, it will build the whole site in less than a second. For a major webcomic with over 200 pages, its build time has been known to range from 1 second to 10 seconds, depending on computer load at the time. In terms of serving the website, that is entirely reliant on the abilities of the web server comic_git is hosted on.
 
-However, GitHub Pages has [limits](https://docs.github.com/en/github/working-with-github-pages/about-github-pages#usage-limits) on how big and how popular your website can get. It's recommended you read their terms of use, but in short your website should stay under 1 GB in size, and shouldn't serve  more than 100 GB of data per month. If you go over those limits, my experience shows that GitHub will not bring down the hammer on you right away, but they may eventually reach out to you to discuss the situation. In the worst case, they will reserve the right to close down your repository. If that happens, fear not, because [there are other options](Advanced-Tips#hosting-comic_git-outside-of-github-pages) for how to host comic_git.
+However, GitHub Pages has [limits](https://docs.github.com/en/github/working-with-github-pages/about-github-pages#usage-limits) on how big and how popular your website can get. It's recommended you read their terms of use, but in short your website should stay under 1 GB in size, and shouldn't serve more than 100 GB of data per month. If you go over those limits, my experience shows that GitHub will not bring down the hammer on you right away, but they may eventually reach out to you to discuss the situation. In the worst case, they will reserve the right to close down your repository. If that happens, fear not, because [there are other options](Advanced-Tips#hosting-comic_git-outside-of-github-pages) for how to host comic_git.
 
-# Can I host smut/classy erotica/get-rich-quick scheme/something illegal with comic_git?
+# Can I host smut/classy erotica/get-rich-quick schemes/something illegal with comic_git?
 
 I cannot stop you from publishing any content you want with comic_git. Whatever you do with my software is your own choice, and I promise no liability or responsibility on my part for your actions while using it.
 
