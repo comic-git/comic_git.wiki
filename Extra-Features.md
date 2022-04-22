@@ -6,7 +6,7 @@ In previous pages, you've walked through how to make a very basic webcomic websi
 
 The default layout and features of comic_git are intended to appeal to as many people as possible, but if you really get into customizing your website to fit your needs, you'll probably want to modify the pages themselves, or even add extra pages. This is where themes come in.
 
-comic_git has a default theme, which can be found at `/your_content/themes/default/`. Initially, this folder contains just the `stylesheet.css` file in the `css` directory, which defines things like the colors and fonts of your website, and the `index.tpl` file in the `templates` directory, which defines the text shown on the website's homepage. However, this folder can be used to make even bigger changes to your website.
+comic_git has a default theme, which can be found at `/your_content/themes/default/`. Initially, this folder contains just the `stylesheet.css` file in the `css` directory, which defines things like the colors and fonts of your website. However, this folder can be used to make even bigger changes to your website.
 
 ## Editing Existing Pages
 
