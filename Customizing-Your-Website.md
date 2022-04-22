@@ -60,7 +60,7 @@ If you wish to provide a different file for your banner, for example as a JPG in
 
 Each comic page allows for its own text post to accompany the comic below the image. However, you may prefer if every comic page was accompanied by some common text, like a plea to your readers to support you on Patreon. Fortunately, comic_git supports this out of the box.
 
-To add some text that will show up before every comic post, add a `before post text.txt` file to the `your_content` directory. To add some text that will show up before every comic post, add an `after post text.txt` file to the `your_content` directory. Both files support both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting.
+To add some text that will show up **before** every comic post, add a `before post text.txt` file to the `your_content` directory. To add some text that will show up **after** every comic post, add an `after post text.txt` file to the `your_content` directory. Both files support both [Markdown](https://daringfireball.net/projects/markdown/syntax) and HTML formatting.
 
 The filenames `before post text.html` and `after post text.html` are also accepted.
 
