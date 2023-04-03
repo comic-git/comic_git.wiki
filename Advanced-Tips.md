@@ -81,7 +81,7 @@ There is some information that GitHub provides to comic_git that it needs to run
 Edit your comic_info.ini file to add two new options at the bottom of the [Comic Info] section.
 
 ```
-[Comic Info]
+[Comic Settings]
 ...
 Comic domain = https://username.github.io
 Comic subdirectory = repo_name
