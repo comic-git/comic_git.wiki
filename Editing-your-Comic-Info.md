@@ -10,7 +10,7 @@ When setting up your web comic, there are some important things you need to do t
 
 This file is a standard [INI file](https://en.wikipedia.org/wiki/INI_file) that you may have seen elsewhere, if you've ever edited config files for other programs. Its format is very simple: it consists of pairs of options and their values (e.g. `Title = Sample Comic`), and these options are separated into sections (e.g. `[Comic Info]`).
 
-Each of the sections and their options are described in more detail below.
+Each of the sections and their options are described in more detail below. Some of the options may not show up in the `comic_info.ini` that comes with comic_git. These are optional (and will have `(optional)` in the name), meaning if you don't define them in your `comic_info.ini` file, comic_git will assume these have a default value, as defined in the description for that option.
 
 **Quick Links**
 
