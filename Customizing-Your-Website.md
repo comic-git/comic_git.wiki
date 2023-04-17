@@ -1,5 +1,7 @@
 [← Adding Comic Pages](Adding-Comic-Pages) | [Uploading your Changes →](Uploading-your-Changes)
 
+This section covers additional steps on how to customize your website to suit your needs. If you're just looking to upload your current changes and seeing how it looks, you can go straight to [Uploading your Changes](Uploading-your-Changes).
+
 # Editing Your Comic's Homepage
 
 By default, comic_git comes with a landing page that is more useful for people visiting comic_git itself rather than your personal webcomic. One of the first things you'll want to do is edit this page to your preferred message for new visitors.
