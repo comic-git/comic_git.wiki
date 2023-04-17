@@ -171,7 +171,11 @@ The very first option on the right will show your repo name. Click in the text b
 
 # Moving to a Custom Domain
 
-At some point, you will likely want to host your comic from a custom domain, so your readers don't have to keep going to your github.io URL. Fortunately, GitHub Pages supports this! 
+At some point, you will likely want to host your comic from a custom domain, so your readers don't have to keep going to your github.io URL. Fortunately, GitHub Pages supports this! The sections below will walk you through setting up your custom domain to serve your comic.
+
+## Buy a Domain
+
+Unfortunately, comic_git can't offer free domain registration or help with registering a domain. You will first need to go through a [domain registrar](https://www.google.com/search?q=domain+registrar) to purchase the domain name you want to use. Once that's done, you can continue with the rest of these instructions.
 
 ## Change your GitHub Pages Settings
 
