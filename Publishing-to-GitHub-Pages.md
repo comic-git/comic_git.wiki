@@ -16,7 +16,7 @@ Scroll down to the **Workflow permissions** section, and select the **Read and w
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/workflow_permissions.png"></kbd><br>
 
-In the Settings sidebar again, select the **Pages** section. On that page, click on the dropdown under **Branch** and select **master**.
+In the Settings sidebar again, select the **Pages** section. On that page, click on the dropdown under **Branch** and select **master**. Then click the `Save` button.
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/settings_github_pages.png"></kbd><br>
 
