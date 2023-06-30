@@ -20,7 +20,7 @@ In the Settings sidebar again, select the **Pages** section. On that page, click
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/settings_github_pages.png"></kbd><br>
 
-Once you have that setting enabled, your repository will be automatically published to GitHub Pages! The publishing doesn't happen immediately, as GitHub needs to do some work in the background to make it happen. For this first time, the publishing process could take a few minutes. Go get a coffee, hit the can, call your mother... and when you come back, refresh your Settings page, and you should see a box at the top of the page that says **Your site is live at...** with a URL pointing to your new site!
+Once you have that setting enabled, your repository will be automatically published to GitHub Pages! The publishing doesn't happen immediately, as GitHub needs to do some work in the background to make it happen. For this first time, the publishing process could take a few minutes. Go get a coffee, hit the can, call your mother... and when you come back, refresh your Settings page, and you should see a box at the top of the page that says "Your site is live at..." with a URL pointing to your new site!
 
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/getting_started/github_pages_live.png"></kbd><br>
 
