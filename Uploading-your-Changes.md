@@ -2,7 +2,7 @@
 
 So you've made some changes to some files in your comic. Maybe you changed the comic name, or uploaded some comic files. You are ready to publish your changes to the web! This page will walk you through uploading any changes you've made to GitHub.
 
-> :information_source: Note
+> :information_source: **Note**
 >
 > The examples on this page assume all you've done is change the name of your comic in your `comic_info.ini`. The pictures will differ slightly depending on what changes you've done, and how many files you've changed.
 
@@ -26,7 +26,7 @@ Once named, you may also add a description if you like (but it is not required).
 
 When you are satisfied, click **Commit to working**. You can go to the History tab to see all your past commits, including the one you just created. The up arrow next to it means it hasn't been uploaded to GitHub yet.
 
-> :information_source: Reminder
+> :information_source: **Reminder**
 >
 > Make sure your "Current branch" is set to `working`, not `master`.
 
@@ -42,7 +42,7 @@ Sometimes it takes a few minutes for the changes to appear, so just be patient.
 
 You can [check the progress of your deployment](Troubleshooting#checking-the-progress-of-your-deployment) to GitHub Pages. Though even after that finishes, you may need to clear your browser cache to see the change. The easiest way to do this is with a force refresh (Ctrl+F5), or you may need to clear the cache in your browser's settings, or even just wait a minute for the cache to expire and your browser decides to pull the new changes down.
 
-> :information_source: Publishing Changes
+> :information_source: **Publishing Changes**
 >
 > Every time comic_git runs, it regenerates your website. It runs automatically whenever you upload changes to GitHub, but it also runs every morning at 8am UTC. See [Scheduled Posts](Advanced-Tips#scheduled-posts) for more information.
 
