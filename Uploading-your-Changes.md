@@ -26,6 +26,10 @@ Once named, you may also add a description if you like (but it is not required).
 
 When you are satisfied, click **Commit to working**. You can go to the History tab to see all your past commits, including the one you just created. The up arrow next to it means it hasn't been uploaded to GitHub yet.
 
+> :information_source: Reminder
+>
+> Make sure your "Current branch" is set to `working`, not `master`.
+
 <kbd><img src="https://raw.githubusercontent.com/ryanvilbrandt/comic_git/docs/docs/img/uploading_your_comic/committed.png"></kbd><br>
 
 Click **Push origin**. This is the action that actually uploads your changes to GitHub.
