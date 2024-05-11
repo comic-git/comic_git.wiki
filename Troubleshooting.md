@@ -73,4 +73,8 @@ If you've doublechecked everything in the above section, verified that your webs
 
 Go through the steps in [Publishing to GitHub Pages](Publishing-to-GitHub-Pages) and doublecheck that you're publishing to the `master` branch and not the `working` branch.
 
+# Check Your Current Branch
+
+Doublecheck that you are committing your changes to the `working` branch, not another branch like `master`, as described in [Uploading your Changes](Uploading-your-Changes).
+
 [← FAQ](FAQ) | [Home →](Home)
